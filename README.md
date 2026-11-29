@@ -1,5 +1,7 @@
 # Foresight: find tomorrow's tenders in today's documents
 
+Built by [@Broin5](https://github.com/Broin5) and [@evuray](https://github.com/evuray) as equal contributors.
+
 > **Judges, start here (nothing to install):** [the write-up](WRITEUP.md) · [the slide deck](Foresight_Viran_Challenge.pdf)
 >
 > To try the app, see [Run it](#run-it).
