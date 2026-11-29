@@ -1,0 +1,1461 @@
+--- page 1 ---
+Kaukajärven koulun sisäilmaan liittyvät
+jatkotutkimukset ja
+altistumisolosuhdearvio
+Tutkimusselostus 18.4.2024, päivitetty
+28.6.2024
+Päivitys koski altistumisolosuhdearviointia vesikatto- ja yläpohjarakenteiden tutkimusten
+jälkeen (raportti 28.6.2024). Nämä tutkimukset eivät aiheuttaneet muutoksia
+altistumisolosuhdearviointiin. Päivitetty teksti raportissa keltaisella
+
+
+Kaukajärven koulu
+Juvankatu 13
+33710 Tampere
+
+--- page 2 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                             Kaukajärven koulu
+                                                                                                      sivu 2 / 29
+
+
+Tiivistelmä
+Kohteeseen tehtiin aiemmin kosteus- ja rakennetekninen kuntotutkimus osana mahdollisen
+peruskorjauksen tarveselvitystä (Kosteus- ja rakennetekninen kuntotutkimus, tutkimusselostus
+19.2.2024 – päivitetty 10.6.2024, IdeaStructura Oy), jonka tulosten perusteella suositeltiin
+jatkotutkimuksena tarkentavia sisäilmaan liittyviä tutkimuksia. Kosteus- ja rakenneteknisen
+kuntotutkimuksen ja tässä esitettyjen sisäilmaan liittyvien jatkotutkimusten tulosten perusteella
+laadittiin altistumisolosuhteen arviointi, joka on myös esitetty tässä tutkimusselostuksessa.
+
+
+Merkkiainekokeet /ilmavuotojen tarkastelu
+Merkkiainekokeissa todettiin alapohja-ulkoseinä-liittymistä ilmavuotoa rakennuksen
+alkuperäisosilla (rakennusosat A-D) sekä laajennusosalla (rakennusosa E). Alapohjan ilmavuodot
+olivat merkittäviä erityisesti alapohja-pilariliittymissä, mutta ilmavuotoja todettiin myös
+alapohja-ulkoseinäliittymissä. Alapohjan epätiiviiden tekniikkakanaalien tarkastusluukkujen
+kautta on ilmeisiä ilmavuotoja sisäilmaan. Merkittävää ilmavuotoa havaittiin myös
+alkuperäisosan maanvastaisten seinien lämmöneristekerroksesta sisäilmaan.
+Mikrobivaurioituneista kevyistä ulkoseinärakenteista havaittiin merkkiainekokeissa runsaasti
+merkittäviä ilmavuotoja sisäilmaan rakennuksen alkuperäis- ja laajennusosilla.
+
+
+Kuitulaskeumamittaukset
+Rakennuksessa todettiin olevan kuitulähteitä erityisesti alakattorakenteissa ja putkieristeissä.
+LVISA-kuntotutkimuksessa (Raportti 5.4.2024, HepaConsulting Lukkari Oy) avoimia
+mineraalivillapintoja havaittiin olevan myös paikoin ilmanvaihtojärjestelmässä. Kohteeseen
+toteutettiin kuitulaskeumamittauksia eri ilmanvaihdon palvelualueilta ja eri puolilta rakennusta.
+Asumisterveysasetuksen toimenpideraja 0,2 kuitua/cm2 ylittyi vain ruokalan osalta mittavirhe
+(30 %) alentavasti huomioituna. Kuitenkin on huomioitavaa, että lähes jokaisessa tilassa esiintyi
+kuituja, vaikka toimenpideraja (0,2 kuitua/cm2) ei ylittynytkään.
+
+
+Altistumisolosuhdearvio
+Altistumisolosuhteen arvioinnin piiriin kuuluu säännöllisessä käytössä olevat tilat. Esimerkiksi
+varastotilat tai vastaavat tilat eivät kuulu altistumisolosuhteen arviointiin.
+
+
+Arvio altistumisen todennäköisyydestä
+               1. kerros
+           -    Rakennuksen 1. kerroksen yksittäisissä tiloissa 131C, 125C, 100A, 120A, 117A,
+                131E ja 126E altistumisolosuhteen arvioidaan olevan erittäin todennäköinen
+           -    Muissa kuin edellä mainituissa 1. kerroksen tiloissa, altistumisolosuhteen
+                arvioidaan olevan yleisesti 1. kerroksen tiloissa todennäköinen
+
+
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN          IdeaStructura Oy  y-tunnus: 2424612-8
+                                                                 Viinikankatu 47 www.ideastructura.com
+                                                                    33800 Tampere
+
+--- page 3 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                        Kaukajärven koulu
+                                                                                                 sivu 3 / 30
+
+           2. kerros
+           -   A-osan 2. kerroksen aulatiloissa altistumisolosuhteen arvioidaan olevan erittäin
+               todennäköinen ja ruokalassa todennäköinen
+           -   A-osan keittiössä altistumisolosuhteen arvioidaan olevan mahdollinen ja
+               opettajanhuoneessa epätodennäköinen
+           -   B-osan 2. kerroksen tiloissa altistumisolosuhteen arvioidaan olevan yleisesti
+               todennäköinen, mutta tiloissa 244B ja 261B altistumisolosuhteen arvioidaan
+               olevan vain mahdollinen
+           -   Rakennuksen 2. kerroksen C- ja D-osalla altistumisolosuhteen arvioidaan olevan
+               mahdollinen
+
+
+       3. kerros
+          -    Rakennuksen 3. kerroksen tilojen altistumisolosuhteen arvioidaan olevan
+               epätodennäköinen
+
+
+Toimenpide-ehdotukset
+Koulun alkuperäisosa (rakennusosat A-D)
+Jotta tavanomaisesta poikkeava altistumisolosuhde saataisiin laskettua tasolle mahdollinen,
+tulisi koulun alkuperäisosalla tehdä vähintään seuraavia toimenpiteitä (huom! tässä esitetyt
+toimenpiteet on tarkoitettu vain ns. käyttöä turvaaviksi toimenpiteiksi, jolla tilojen käyttö
+saadaan jatkettua eteenpäin määritetty arvioitu aika):
+
+
+   •   Alapohjan pilariliittymien tiivistyskorjaus maaperäyhteyden katkaisemiseksi
+   •   Alapohjan läpivientien tiivistäminen
+           o   Käytännössä tarkoittaa kyseisillä alueilla alapohja-ulkoseinä-liittymän tiivistystä
+               kauttaaltaan
+   •   Luokkatilojen vesipisteiden kohdalla olevien pystykotelorakenteiden tiivistys
+   •   Maanvastaisten seinien tiiviyden parantaminen
+   •   1.kerroksen lattialuukkujen tiiviyden parantaminen ja tekniikkatunnelista käyttötiloihin
+       olevien avoimien ilmavuotoreittien tiivistäminen sekä varmistaminen, että
+       tekniikkatunneli ja siitä edelleen lähtevät tekniikkakanaalit ovat alipaineisia sisäilmaan
+       nähden. Painesuhteiden jatkuvatoiminen seurantamittaus
+   •   1.kerroksen niiden tilojen alapohja-seinäliittymien tiivistäminen, joissa on valupaperissa
+       todettu poikkeavia mikrobilöydöksiä
+   •   1. ja 2.kerroksen kevyiden ulkoseinärakenteiden tiiviyden parantaminen (vaihtoehtoisesti
+       vauriokohtien korjaus)
+   •   1.kerroksen väestönsuojan yläpuolisen tilan eriyttäminen käyttötiloista tiiviyttä
+       parantavilla toimenpiteillä ja väestönsuojan yläpuolisen tilan koneellinen alipaineistus
+       mahdollisuuksien mukaan
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN          IdeaStructura Oy  y-tunnus: 2424612-8
+                                                                 Viinikankatu 47 www.ideastructura.com
+                                                                 33800 Tampere
+
+--- page 4 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                         Kaukajärven koulu
+                                                                                                  sivu 4 / 30
+
+   •   2.kerroksen A-osan tuulikaapin 201A jatkokorjaukset nyt tehtyjen korjaustenkin jälkeisen
+       todetun mikrobiperäisen hajun takia, jos alustatilan alipaineistaminen ei ole riittävä
+       toimenpide
+          o   Alustatilan ja käyttötilan välisen painesuhteiden jatkuvatoiminen mittaus
+              alipaineistuksen toimivuuden varmistamiseksi
+   •   Alakattotilojen sisällä olevien kuitulähteiden poistaminen/pinnoittaminen
+          o   Koskee erityisesti ruokalan alakattoa
+   •   B-osan vanhojen akustolevyjen poisto
+   •   Osassa tiloja todetun liiallisen alipaineisuuden poistaminen ilmanvaihdon
+       tasapainotuksella ja paine-erojen seuranta jatkutoimisilla mittauksilla
+
+
+
+Koulun laajennusosa (rakennusosa E)
+Jotta tavanomaisesta poikkeava altistumisolosuhde saataisiin laajennusosalla laskettua tasolle
+mahdollinen, tulisi tiloissa tehdä vähintään seuraavia toimenpiteitä (huom! tässä esitetyt
+toimenpiteet on tarkoitettu vain ns. käyttöä turvaaviksi toimenpiteiksi, jolla tilojen käyttö
+saadaan jatkettua eteenpäin määritetty arvioitu aika):
+   •   Alapohja-ulkoseinä-liittymien tiiviyden parantaminen
+   •   Alapohjan pilariliittymien tiiviyden parantaminen
+   •   Ikkunoiden välissä olevien kevyiden ulkoseinärakenteiden tiivistäminen tai
+       vaihtoehtoisesti uusiminen, niiltä osin kun ei ole vielä uusittu
+   •   Kevyiden ulkoseinärakenteiden tiiviyden parantaminen tai vaihtoehtoisesti uusiminen
+       tiloissa 211E ja 219E
+   •   Lattialuukun tiivistäminen ja lattian allaolevan teknikkakanaalin alipaineistaminen
+       käyttötilohin nähden sekä painesuhteiden jatkuvatoiminen seuranta
+
+
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN           IdeaStructura Oy  y-tunnus: 2424612-8
+                                                                  Viinikankatu 47 www.ideastructura.com
+                                                                  33800 Tampere
+
+--- page 5 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                    Kaukajärven koulu
+                                                                                             sivu 5 / 30
+
+Tilaaja                 Tampereen Tilapalvelut Oy
+
+                        Yht. hlöt:
+                        Kiinteistömanageri Joonas Nikula
+                        041 730 0617
+                        joonas.nikula@tilapa.fi
+
+                        Sisäilma-asiantuntija Laura Pyykkö
+                        044 4309 632
+                        laura.pyykko@tilapa.fi
+
+Tilattu työ             Kosteus- ja rakenneteknisen kuntotutkimuksen jälkeiset sisäilmaan
+                        liittyvät jatkotutkimukset ja rakennuksen altistumisolosuhteen arvion
+                        laatiminen
+
+Kohde                   Kaukajärven koulu
+                        Juvankatu 13
+                        33710 Tampere
+
+Ajankohta               Kenttätutkimukset 3/2024
+                        Kosteus- ja rakenneteknisen tutkimuksen vesikatto- ja
+                        yläpohjarakenteiden tutkimukset toukokuussa 2024 (päivitetty raportti
+                        28.6.2024)
+
+
+Tekijä                  Ideastructura Oy
+                        Viinikankatu 47, 33800 Tampere
+
+                        Tutkijat:
+                        Harri Karvonen, RI, KVKT, RTA
+                        050 439 4837
+                        harri.karvonen@ideastructura.com
+
+                        Salla Tuulos-Tikka, DI, RTA
+                        050 533 3505
+                        salla.tuulos-tikka@ideastructura.com
+
+                        Joonas Ketko, DI
+                        050 548 9940
+                        joonas.ketko@ideastructura.com
+
+                        Tutkija ja tutkimuksista vastaava:
+                        Kimmo Lähdesmäki, DI, RTA
+                        050 384 5538
+                        kimmo.lahdesmaki@ideastructura.com
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN      IdeaStructura Oy  y-tunnus: 2424612-8
+                                                             Viinikankatu 47 www.ideastructura.com
+                                                             33800 Tampere
+
+--- page 6 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                                Kaukajärven koulu
+                                                                                                         sivu 6 / 30
+
+
+
+Sisällysluettelo
+ Tiivistelmä .................................................................................................... 2
+1 Kohteen yleiskuvaus ...................................................................................... 7
+ 1.1     Lähtökohta tutkimukselle .......................................................................... 8
+ 1.2     Tutkimusten tavoite ja rajaus ..................................................................... 8
+2 Lähtötiedot ................................................................................................ 9
+3 Tutkimusmenetelmät ...................................................................................10
+4 Merkkiainekokeet ilmavuotoreittien selvittämiseksi ...............................................11
+ 4.1     Tutkimuksissa todetut mikrobivauriot ...........................................................11
+ 4.2     Suoritetut merkkiainekokeet rakennusosioittain ..............................................12
+              Rakennuksen alkuperäisosa ..................................................................12
+              Rakennuksen laajennusosa ..................................................................17
+ 4.3     Johtopäätökset ja toimenpide-ehdotukset .....................................................19
+5 Sisäilman teolliset mineraalivillakuidut ..............................................................21
+ 5.1     Kuitulähteet .........................................................................................21
+ 5.2     Kuitulaskeumanäytteet ............................................................................21
+ 5.3     Johtopäätökset ja toimenpide-ehdotukset .....................................................23
+6 Altistumisolosuhteen arviointi ja toimenpide-ehdotukset .........................................24
+ 6.1     Altistumisolosuhteen arviointi (päivitys 28.6.2024) ...........................................24
+              Yleistä altistumisolosuhteen arvioinnista ja altistumisarvioinnin osa-alueet ........24
+              Arvio altistumisen todennäköisyydestä – rakennuksen alkuperäisosa .................27
+              Arvio altistumisen todennäköisyydestä, laajennusosa ...................................28
+7 Päiväys ja allekirjoitukset ..............................................................................30
+
+
+Liitteet 1-3
+
+
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN                   IdeaStructura Oy  y-tunnus: 2424612-8
+                                                                          Viinikankatu 47 www.ideastructura.com
+                                                                          33800 Tampere
+
+--- page 7 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                      Kaukajärven koulu
+                                                                                               sivu 7 / 30
+
+
+
+
+1   Kohteen yleiskuvaus
+
+Tutkimuskohteena oleva Kaukajärven koulu on valmistunut alun perin 1970-luvun alussa ja se
+sijaitsee Kaukajärven kaupunginosassa osoitteessa Juvankatu 13 Tampere. Rakennus on
+betonirunkoinen. Koulurakennusta on laajennettu 1990-luvulla. Laajennusosalla
+alapohjarakenteena on maanvastainen betonilaatta alapuolisella lämmöneristeellä ja
+alkuperäisosalla alapohjarakenteena on ns. maanvastainen kaksoislaattarakenne.
+Yläpohjarakenteen kantavana rakenteena ovat teräsbetoni- ja ontelolaatat ja B-osalla
+kevytbetonilankut. Kattomuotona on sisäänpäin kallistettu vesikatto bitumikermikatteella.
+Vesikatossa on sisäpuolinen vedenpoisto.
+Rakennuksen ilmanvaihtojärjestelmänä on koneellinen tulo- ja poistoilmanvaihto ja
+lämmönjakotapana on vesikiertoinen patterilämmitys.
+
+
+
+
+    P
+
+
+
+Kuva 1. Kaukajärven koulu karttakuvassa (kuva a) sekä ilmakuvassa (kuva b). (kuvien lähde:
+paikkatietoikkuna.fi).
+
+
+Koulurakennus on jaettu viiteen eri rakennusosaan (A, B, C, D ja E) kuvan 2 mukaisesti, joista
+rakennusosat A-d ovat ns. alkuperäisosaa ja E-osa on 1990-luvulla valmistunut laajennusosa. A-
+osalla on kolme maanpäällistä kerrosta, C-, D- ja E-osilla on kaksi kerrosta ja B-osan on
+yksikerroksinen. 1- kerroksinen B-osa on samassa korkeusasemassa, kun muiden osien toiset
+kerrokset.
+
+
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN        IdeaStructura Oy  y-tunnus: 2424612-8
+                                                               Viinikankatu 47 www.ideastructura.com
+                                                               33800 Tampere
+
+--- page 8 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                      Kaukajärven koulu
+                                                                                               sivu 8 / 30
+
+
+
+
+               B
+                                                                            E
+
+
+
+
+                                           A
+
+
+
+
+           C                                                                    D
+
+
+
+
+Kuva 2. Rakennuksen 2. kerroksen pohjakuva ja sen osat.
+
+
+1.1 Lähtökohta tutkimukselle
+Kaukajärven kouluun suoritettiin kosteus- ja rakennetekninen kuntotutkimus vuoden 2023 ja
+2024 vaihteessa /15/, jossa todettiin rakennuksessa olevan mikrobivaurioituneita rakenteita sekä
+muita sisäilmanlaatuun vaikuttavia riskitekijöitä. Kuntotutkimuksen /15/ yhteydessä ei selvitetty
+mikrobivaurioiden mahdollista vaikutusta sisäilmaan.
+
+
+1.2 Tutkimusten tavoite ja rajaus
+Tämän tutkimuksen tavoitteena oli tuottaa rakennuksen altistumisolosuhteiden arvio sekä tehdä
+altistumisolosuhteen muodostamista varten tarvittavat jatkotutkimukset. Lopullinen
+altistumisolosuhde muodostetaan aikaisemman kuntotutkimuksen /15/, kouluun suoritetun
+teknisen tarkastuksen /16/, LVISA-kuntotutkimuksen /17/ sekä tässä tutkimuksessa tehtyjen
+jatkotutkimusten perusteella.
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN        IdeaStructura Oy  y-tunnus: 2424612-8
+                                                               Viinikankatu 47 www.ideastructura.com
+                                                               33800 Tampere
+
+--- page 9 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                         Kaukajärven koulu
+                                                                                                  sivu 9 / 30
+
+Tässä tutkimusselostuksessa esitetyistä tutkimuksista on ennen tutkimuksia sovittu tutkimusten
+sisältö, johon kuului rakenteiden ilmatiiveyden tarkastelua merkkiainekokein,
+kuitulaskeumanäytteiden otto ja kuitulähteiden kartoitus. Tutkimustulosten luotettavuus on
+riippuvainen mittauspisteiden edustavuudesta ja otosten laajuudesta, jolloin
+otantatutkimuksissa yleisesti käytettävillä havaintomäärillä tutkimuksiin sisältyy aina jonkin
+verran epävarmuutta. Kenttätutkimusten aistinvaraiset havainnot ovat subjektiivisia näkemyksiä.
+Lisäksi käytettyihin tutkimusmenetelmiin sisältyy epävarmuutta, joka tulee ottaa huomioon
+tulosten tulkinnassa.
+Jatkotutkimus sisältää altistumisolosuhteiden arvion lisäksi ehdotuksia korjaustoimenpiteistä.
+Altistumisolosuhdearvion yhteydessä on annettu ns. käyttöä turvaavia toimenpiteitä, joilla
+altistumisolosuhteen todennäköisyyttä voidaan laskea. Kunkin tutkimusaiheen lopussa on annettu
+tarkemmat korjaustoimenpide-ehdotukset, jotka sisältävät sekä käyttöä turvaavia toimenpiteitä
+että mahdollisesti myös laajempia korjausehdotuksia. Laajemmat korjausehdotukset on esitetty
+tarkemmin aikaisemmassa kuntotutkimuksessa /15/.
+Tutkimusta voidaan hyödyntää korjaussuunnitelmien laadinnassa. Annetut korjausehdotukset
+eivät ole rakennustöiden työselitys, vaan tilaajan tulee erikseen laadituttaa varsinainen
+korjaussuunnitelma.
+Tässä raportissa tutkimustulokset esitetään tutkimusaiheittain ja tarvittaessa näissä erikseen
+rakennusosittain.
+
+
+
+2   Lähtötiedot
+Näitä tutkimuksia tehtäessä käytössä oli alla lueteltuja asiakirjoja. Alla lueteltuihin asiakirjoihin,
+raportteihin tai lähteisiin tässä raportissa viitatessa käytetään alla olevaa numerointia:
+
+
+/1/ Rakenneleikkaukset alkuperäisosalta, Harry W. Schreck 1969
+/2/ Rakenneleikkaukset E-osalta, Harry W. Schreck & Heikki Hietula 1992
+/3/ Kuntotutkimus, Difina Oy 2016
+/4/ Tutkimusselostus hajuhaitasta C-porraskäytävässä, Dimen Oy 2018
+/5/ Kattokuntotarkastus, Tampereen Tilapalvelut Oy 2019
+/6/ Tilan 244B ulkoseinärakenteen kosteustekniset tutkimukset, Dimen Oy 2020
+/7/ Vesikaton huoltotarkastuksia, Katto tutka Oy 2020–2021
+/8/ Vesikaton PTS-kartoitus, Kattotutka Oy 2020
+/9/ Pohjapiirustukset, Tampereen Tilapalvelut Oy 2021
+/10/ Tilan 124C Tarkastusraportti, Werker Palvelut Oy 2022
+/11/ Sisäilman radonmittaus, STUK 2022
+/12/ Vesivahinkokorjauksen kohdekatselmus tilasta 132C, A-insinöörit 2022
+/13/ Sisäänkäynnin (tuulikaappi 201A C-osan länsiosalla) hajuhaitan selvitystoimenpiteet,
+Omakiinteistö Oy 2023/2024
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN           IdeaStructura Oy  y-tunnus: 2424612-8
+                                                                  Viinikankatu 47 www.ideastructura.com
+                                                                  33800 Tampere
+
+--- page 10 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                     Kaukajärven koulu
+                                                                                            sivu 10 / 30
+
+/14/ Rakennuksen asbesti- ja haitta-ainetutkimus, IdeaStructura Oy 2024
+
+/15/ Kosteus- ja rakennetekninen kuntotutkimus, IdeaStructura Oy 2024
+
+/16/ Tekninen tarkastus, IdeaStructura Oy 2024
+
+/17/ LVISA-kuntotutkimus, HEPAConsulting Lukkari Oy 2024
+
+/18/ Ohje työpaikkojen sisäilmasto-ongelmien selvittämiseen, Työterveyslaitos 2017
+
+
+
+
+3   Tutkimusmenetelmät
+Tutkimusmenetelminä käytettiin aistinvaraisten havaintojen lisäksi merkkiainekokeita ja
+kuitulaskeumanäytteiden ottoa. Lisäksi rakenteista otettiin materiaalinäytteitä
+mikrobianalysoitavaksi. Käytettyihin tutkimusmenetelmiin sisältyy epävarmuutta, joka tulee
+ottaa huomioon tulosten tulkinnassa. Liitteessä 1 on esitelty tarkemmin käytetyt
+tutkimusmenetelmät ja -laitteet ja niiden käyttöön liittyvä epävarmuustarkastelu.
+Kuitulaskeuman näytteenotto on tehty asumisterveysasetuksen soveltamisohjeistuksen
+mukaisesti. Kuitu- ja materiaalinäytteiden laboratorioanalyysit teetettiin Labroc Oy:n
+laboratoriossa.
+
+
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN       IdeaStructura Oy  y-tunnus: 2424612-8
+                                                              Viinikankatu 47 www.ideastructura.com
+                                                              33800 Tampere
+
+--- page 11 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                      Kaukajärven koulu
+                                                                                             sivu 11 / 30
+
+
+
+
+4   MERKKIAINEKOKEET ILMAVUOTOREITTIEN SELVITTÄMISEKSI
+
+4.1 Tutkimuksissa todetut mikrobivauriot
+Kouluun suoritetussa kosteus- ja rakenneteknisessä kuntotutkimuksessa /15/ on rakenteissa
+todettu mikrobivaurioita. Tarkemmat tutkimustulokset mikrobivaurioista on esitetty raportissa
+/15/, mutta tiivistetty yhteenveto todetuista mikrobivaurioista rakennusosioittain ja
+rakenneosittain on lueteltu alla:
+
+Rakennuksen alkuperäisosa:
+   - Alapohjan valupapereissa todettua mikrobikasvustoa väliseinäliittymässä
+   - E/D-osan aulassa kevyissä ulkoseinärakenteissa todettua mikrobikasvustoa ikkunoiden alla
+Rakennuksen E-osa:
+   - Luokan 126E kevyessä ulkoseinärakenteessa ikkunan välissä mikrobikasvustoa
+   - Luokan 219E kevyessä ulkoseinärakenteessa välissä mikrobikasvustoa ikkunan alla
+
+Jatkotutkimusten yhteydessä selvitettiin laajemmalla otannalla alapohjan betonilaatan ja
+seinien välissä olevan valupaperin kuntoa. Jatkotutkimuksissa otettiin rakennuksen
+alkuperäisosalta valupaperista yhteensä 4 materiaalinäytettä. Laboratorioanalyysin perusteella
+yhdessä näytteessä oli selvä mikrobikasvu materiaalissa. Materiaalinäytteiden
+näytteenottopaikat on esitetty liitteen 2 pohjakuvissa ja laboratorion analyysivastaukset
+liitteessä 3.
+
+Taulukko 1.
+ Näyte   Tila, rakenne                   Materiaali             Tulosten tulkinta
+ *M22    Tila 132C, alapohja             Valupaperi             Selvä mikrobikasvu materiaalissa
+ M24     Tila 127C, alapohja             Valupaperi             Ei mikrobikasvua materiaalissa
+ M25     Tila 117A, alapohja             Valupaperi             Selvä mikrobikasvu materiaalissa
+ M26     Tila 140D, alapohja             Valupaperi             Ei mikrobikasvua materiaalissa
+ M27     Tila 264B, alapohja             Valupaperi             Ei mikrobikasvua materiaalissa
+*näyte M22 on otettu kosteus- ja rakenneteknisten kuntotutkimusten yhteydessä tammikuussa
+2024
+
+
+Altistumisolosuhdearvion tekemistä varten selvitettiin merkkiainekokein mahdolliset
+ilmavuotoreitit mikrobivaurioituneista rakenteista ja alapohjasta sisäilmaan.
+
+
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN        IdeaStructura Oy  y-tunnus: 2424612-8
+                                                               Viinikankatu 47 www.ideastructura.com
+                                                               33800 Tampere
+
+--- page 12 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                     Kaukajärven koulu
+                                                                                            sivu 12 / 30
+
+
+
+
+4.2 Suoritetut merkkiainekokeet rakennusosioittain
+
+            Rakennuksen alkuperäisosa
+Rakennuksen alkuperäisosalla selvitettiin ilmavuotoreittejä mikrobivaurioituneista
+kevytrakenteisista ulkoseinärakenteista ja alapohjarakenteesta sisäilmaan. Aikaisemmassa
+tutkimuksessa /15/ havaittiin maanvastaisten seinärakenteiden sisältä maaperään/
+mikrobivaurioon viittaavaa hajua, joten myös maanvastaisten seinärakenteiden tiiviyttä
+tarkasteltiin merkkiainekokein. Merkkiainekokeiden aikana paine-ero ulkovaipan yli vaihteli
+välillä -4…-7 Pa. Alapohjaan nähden tilat olivat noin -0,4 Pa alipaineisia. Merkkiainekokeet
+tehtiin iv-järjestelmän muodostamassa käytönaikaisessa tilanteessa. Havainnot alkuperäisosan
+merkkiainekokeista on esitetty alla kuvissa tilakohtaisesti.
+
+
+Tila 127C
+
+
+
+
+Kuvat 3 a-b. a) Merkkiainekokeissa merkittävää ilmavuotoa pilarin kohdalta ja sähkökourun
+kohdalta. b) Ulkoseinä-alapohjaliittymässä ei havaittu ilmavuotoa. Saumassa
+liimamassa/kitti.
+
+
+
+
+Kuvat 4 a-b. a) Yleiskuva merkkiaineen syöttökohdalta. b) Vähäistä ilmavuotoa muovilistan
+takaa pilariliittymästä. Pilariliittymää on tiivistetty edellisen kuvan mukaisella massalla.
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN       IdeaStructura Oy  y-tunnus: 2424612-8
+                                                              Viinikankatu 47 www.ideastructura.com
+                                                              33800 Tampere
+
+--- page 13 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                    Kaukajärven koulu
+                                                                                           sivu 13 / 30
+
+Tila 131C
+
+
+
+
+Kuvat 5 a-d. a) Yleiskuva merkkiaineen syöttökohdasta. b) Merkittävää ilmavuotoa
+ulkoseinäliittymästä ja pilarin juuresta. c) Merkittävää ilmavuotoa havaittiin maanvastaisen
+seinän pilari- ja alapohjaliittymästä sekä sähkökourun kohdalta. d) Maanvastaisen seinän
+kuorimuurissa on halkeama, josta ilmavuoto on mahdollinen.
+
+
+
+
+Kuvat 6 a-b. a) Luokkien vesipisteiden kohdalla on kuvanmukainen kotelorakenne. b) Tilan
+131C kotelorakenteen sisällä on alapohjaläpivienti ja sieltä on yhteys maanvastaisen seinän
+eristetilaan. Sekä alapohjan läpiviennistä ja maanvastaisesta seinästä havaittiin ilmavuotoa.
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN      IdeaStructura Oy  y-tunnus: 2424612-8
+                                                             Viinikankatu 47 www.ideastructura.com
+                                                             33800 Tampere
+
+--- page 14 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                   Kaukajärven koulu
+                                                                                          sivu 14 / 30
+
+
+
+Tila 137D
+
+
+
+
+Kuvat 7 a-b. a) Merkittävää ilmavuotoa vanhojen patteriputkien läpiviennin kohdalta. b)
+Merkittävää ilmavuotoa alapohja-ulkoseinä-liittymästä ja vanhojen patteriputkien läpiviennin
+kohdalta.
+
+
+Tila 119A
+
+
+
+
+Kuvat 8 a-b. a) Merkittävää ilmavuotoa ulkoseinän ja pilarin liittymistä. Alapohjan ja
+ulkoseinän liittymässä listan takana on selvä rako. b) Merkittävää ilmavuotoa vanhojen
+patteriputkien läpiviennin kohdalta.
+
+
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN     IdeaStructura Oy  y-tunnus: 2424612-8
+                                                            Viinikankatu 47 www.ideastructura.com
+                                                            33800 Tampere
+
+--- page 15 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                  Kaukajärven koulu
+                                                                                         sivu 15 / 30
+
+
+
+
+Aula 100A
+
+
+
+
+Kuvat 9 a-b. a) Yleiskuva aulasta 100A. Merkkiainetta syötettiin maanvastaisen seinän
+kuorimuurauksen taakse. b) Ilmavuotoa havaittiin valokatkaisimen kohdalta.
+
+
+Aula 131E
+
+
+
+
+Kuvat 10 a-d. a) Yleiskuva merkkiainekokeista aulassa 131E. b) Merkittävää ilmavuotoa
+ikkunaliittymistä. c) Merkittävää ilmavuotoa patterikannakkeen kohdalta. d) Merkittävää
+ilmavuotoa alapohja- ja pilariliittymästä.
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN    IdeaStructura Oy  y-tunnus: 2424612-8
+                                                           Viinikankatu 47 www.ideastructura.com
+                                                           33800 Tampere
+
+--- page 16 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                  Kaukajärven koulu
+                                                                                         sivu 16 / 30
+
+
+
+Aula 230A
+
+
+
+
+Kuvat 11 a-d. a) Yleiskuva aulan 230A merkkiainekokeista idän puoleiselta seinustalta. b-d)
+Merkittävää ilmavuotoa todettiin ikkunaliittymistä.
+
+
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN    IdeaStructura Oy  y-tunnus: 2424612-8
+                                                           Viinikankatu 47 www.ideastructura.com
+                                                           33800 Tampere
+
+--- page 17 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                     Kaukajärven koulu
+                                                                                            sivu 17 / 30
+
+
+
+
+Kuvat 12 a-c. a) Yleiskuva aulan 230A merkkiainekokeista etelän puoleiselta seinustalta. b)
+Merkittävää ilmavuotoa ikkunaliittymästä, levysaumasta ja pilariliittymästä. c) Merkittävää
+ilmavuotoa pilari-välipohja-ulkoseinä-liittymästä.
+
+
+
+
+            Rakennuksen laajennusosa
+
+Rakennuksen laajennusosalla (E-osa) selvitettiin ilmavuotoreittejä tilan 219E
+mikrobivaurioituneesta ulkoseinärakenteesta, 2. kerroksen käytävän kevytrakenteisesta
+ulkoseinästä sekä pohjakerroksen alapohjasta.
+Merkkiainekokeiden aikaan tilat olivat n. -7 Pa alipaineisia ulkoilmaan nähden. Alapohjaan
+paine-ero oli n. -2,5 Pa. Merkkiainekokeet tehtiin ilmanvaihdon muodostamassa normaalissa
+käytönaikaisessa tilanteessa. Havainnot E-osan merkkiainekokeista on esitetty alla kuvissa
+tilakohtaisesti.
+
+
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN       IdeaStructura Oy  y-tunnus: 2424612-8
+                                                              Viinikankatu 47 www.ideastructura.com
+                                                              33800 Tampere
+
+--- page 18 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                  Kaukajärven koulu
+                                                                                         sivu 18 / 30
+
+Tila 127E
+
+
+
+
+Kuva 13. Alapohja-ulkoseinäliittymästä todettiin vähäistä ilmavuotoa ja pilariliittymän
+kohdalta merkittävää ilmavuotoa.
+
+
+Tila 219E
+
+
+
+
+Kuvat 14 a-c. a) Yleiskuva tilan 219E kevytrakenteiseen ulkoseinään tehdystä
+merkkiainekokeesta. Lämpöpatteri on irronnut osin kannakkeistaan. b) Merkittävää
+ilmavuotoa ikkunaliittymistä ja patterikannakkeen kohdalta. c) Merkittävää ilmavuotoa
+ulkoseinä-välipohja-pilari-liittymästä.
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN    IdeaStructura Oy  y-tunnus: 2424612-8
+                                                           Viinikankatu 47 www.ideastructura.com
+                                                           33800 Tampere
+
+--- page 19 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                       Kaukajärven koulu
+                                                                                              sivu 19 / 30
+
+Käytävä 203E
+
+
+
+
+Kuvat 15 a-d. a) Yleiskuva käytävään 203E tehdyistä merkkiainekokeista. b) Merkittävää
+ilmavuotoa ikkunaliittymästä ja patterikannakkeen kohdalta. c) Levyseinän saumakohdissa on
+halkeamia. d) Levyseinässä ja yläpohjaliittymässä on epätiiviyskohtia.
+
+
+
+
+4.3 Johtopäätökset ja toimenpide-ehdotukset
+Merkkiainekokeita tehtiin rakennuksen maanvastaisiin seiniin ja kevytrakenteisiin ulkoseiniin,
+joista osassa oli kosteus- ja rakenneteknisessä kuntotutkimuksessa /15/ todettu poikkeavia
+mikrobilöydöksiä. Merkkiainetta syötettiin myös alapohjalaatan alle, jonka avulla pyrittiin
+selvittämään mahdollista maaperäyhteyttä sisäilmaan. Tuloksia tulkittaessa täytyy kuitenkin
+huomioida, että merkkiainekaasu leviää samalla todennäköisesti myös ns. kaksoislaattarakenteen
+eristetilaan, koska merkkiaineen syöttökohtaa ei pääse tiivistämään alimmaisen betonilaatan
+merkkiaineen syöttöreiän kohdalta, jolloin merkkiainekokeissa tehdyt havainnot voivat olla
+vuotoja myös kaksoislaattarakenteen eristetilasta.
+Alkuperäisosalla alapohja-ulkoseinä-liittymästä havaittiin merkittäviä ilmavuotokohtia.
+Merkittävää vuotoa havaittiin myös alapohjan vanhojen patteriputkien läpivientien kohdalta sekä
+pilarien juurilta. C- ja D- osien alapohja-ulkoseinä-liittymiä on rakennuksen historian aikana
+tiivistetty liimamassalla/kitillä, jonka todettiin rajoittavan ainakin jossakin määrin ilmavuotoja
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN         IdeaStructura Oy  y-tunnus: 2424612-8
+                                                                Viinikankatu 47 www.ideastructura.com
+                                                                33800 Tampere
+
+--- page 20 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                        Kaukajärven koulu
+                                                                                               sivu 20 / 30
+
+alapohjasta sisäilmaan. Liimamassalla/kitillä tiivistetyiltä osuuksilta havaittiin jonkin verran
+kuitenkin ilmavuotoja. Kosteus- ja rakenneteknisessä kuntotutkimuksessa alapohja-pilari-
+liittymään tehtiin yksi suurempi rakenneavaus rakennuksen alkuperäisosalle, jonka perusteella
+erityisesti pilariliittymien kohdalla yhteys sisäilman ja maaperän välillä on selvästi mahdollinen.
+Alkuperäisosalla havaittiin myös merkittäviä ilmavuotoreittejä maanvastaisten sekä
+kevytrakenteisten ulkoseinien eristetiloista sekä luokkatilan vesipisteen kohdalla olevasta
+pystykotelorakenteesta. Ulkoseinärakenteissa ilmavuoto oli merkittävintä ikkunaliittymissä,
+mutta vuotoa havaittiin myös seinärakenteen pysty- ja vaakaliittymistä, halkeamista sekä
+patterikannakkeiden kohdalta.
+Koulun laajennusosalla (E-osa) havaittiin niin ikää merkittäviä vuotoja kevytrakenteisten
+ulkoseinien eristetilasta. Vuotoa havaittiin merkittävimmin ikkunaliittymistä, mutta myös
+patterikannakkeiden kohdalta sekä ulkoseinien pysty- ja vaakaliittymistä. Alapohjasta havaittiin
+vähäistä vuotoa alapohja-ulkoseinä-liittymästä ja merkittävää vuotoa pilariliittymästä.
+
+
+Jatkotutkimuksissa sekä muissa aikaisemmissa tutkimuksissa tehtyjen havaintojen perusteella
+alkuperäisosalle toimenpide-ehdotuksena suositellaan ns. käyttöä turvaavina toimenpiteinä
+• 1.kerroksen alapohja-pilariliittymien tiiviyden parantaminen, joka käytännössä tarkoittaa
+  kyseisillä alueilla alapohja-ulkoseinä-liittymän tiivistystä kauttaaltaan
+       o Väliseinien kohdalla varauduttava väliseinien alaosan rakenneavaukseen, jotta pilari
+            saadaan tiivistettyä kauttaaltaan alapohjaan
+• 1.kerroksen lattialuukkujen tiiviyden parantaminen ja tekniikkatunnelista käyttötiloihin
+  olevien avoimien ilmavuotoreittien tiivistäminen sekä lattian alla olevan tekniikkatunnelin
+  /kanaalien alipaineistaminen käyttötiloihin nähden
+• 1.kerroksen niiden tilojen alapohja-seinäliittymien tiivistäminen, joissa on valupaperissa
+  todettu poikkeavia mikrobilöydöksiä
+• 1.kerroksen pystykotelorakenteiden tiiviyden parantaminen (ainakin A-, C- ja D-osilla)
+• 1.kerroksen maanvastaisien seinärakenteiden tiiviyden parantaminen
+• 1. ja 2.kerroksen kevyiden ulkoseinärakenteiden tiiviyden parantaminen (vaihtoehtoisesti
+  vauriokohtien korjaus)
+• C-osan luokan 125C alapohja-väliseinä-liittymän tiivistys havaitun mikrobivaurioituneen
+  valupaperin johdosta
+• A-osan luokan 117A alapohja-ulkoseinä-liittymän tiivistys havaitun mikrobivaurioituneen
+  valupaperin johdosta
+
+Laajennusosalla (E-osa) käyttöä turvaavina toimenpiteinä suositellaan
+• 1.kerroksen alapohja-ulkoseinä-rakenneliittymien tiiviyden parantaminen
+• 1.kerroksen ikkunavälien mikrobivaurioituneiden eristeiden vaihtaminen kotitalouden luokassa
+  126E
+• 2.kerroksen kevyiden ulkoseinärakenteiden tiiviyden parantaminen (vaihtoehtoisesti
+  vauriokohtien korjaus)
+• Ikkunoiden välissä olevien puurunkoiset/ levytettyjen osien tiivistyskorjaukset ja ikkunan
+  välisen rakenteen korjaaminen/ uusiminen niiltä osin, kun vielä ei ole tehty
+• Tekniikkakanaalin lattialuukkujen tiivistys ja varmistaminen, että lattian alla oleva
+  tekniikkakanaali on alipaineinen käyttötiloihin nähden
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN          IdeaStructura Oy  y-tunnus: 2424612-8
+                                                                 Viinikankatu 47 www.ideastructura.com
+                                                                 33800 Tampere
+
+--- page 21 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                        Kaukajärven koulu
+                                                                                               sivu 21 / 30
+
+
+
+Mahdollisessa perusparannusvaiheen laajemmat rakennetekniset toimenpide-ehdotukset kaikkien
+rakennusosien osalta on esitetty kosteus- ja rakenneteknisen kuntotutkimuksen
+tutkimusselostuksessa.
+
+
+
+
+5   SISÄILMAN TEOLLISET MINERAALIVILLAKUIDUT
+
+5.1 Kuitulähteet
+Kuitulähteitä on kartoitettu kosteus- ja rakenneteknisessä kuntotutkimuksessa /15/, teknisessä
+tarkastuksessa /16/ sekä LVISA-kuntotutkimuksessa /17/. Em. tutkimusten perusteella
+rakennuksessa pinnoittamatonta mineraalivillaa esiintyy alakattorakenteissa, alakattojen
+putkieristeissä, alkuperäisosan vanhoissa akustolevyissä, seinien ja välipohjien läpivienneissä ja
+IV-koneiden anturiläpivienneissä. Ruokalan metallisäleikkökaton päältä havaittiin myös irtonaista
+mineraalivillaa.
+Rakennuksen vanhemmissa ilmanvaihdon äänenvaimentimissa on käytetty
+äänenvaimennusmateriaalina pinniotettua mineraalivillaa, mutta selkeästi avoimia pintoja ei
+niistä havaittu /17/.
+Kuitulähteitä tarkasteltiin koko rakennuksen osalta, mutta ei kuitenkaan siinä määrin kattavasti,
+että tarkastuksessa olisi tarkastettu esimerkiksi jokainen ilmanvaihdon äänenvaimennin
+erikseen, jos jo aikaisemmin saman aikakauden äänenvaimentimessa todettiin olevan mahdollisia
+kuitulähteitä.
+
+
+5.2 Kuitulaskeumanäytteet
+Rakennuksen tiloista otettiin teollisten mineraalikuitujen kuitulaskeumanäytteitä kahden viikon
+pölylaskeumasta. Näytteet otettiin tilojen pinnoilta siten, että valittu pinta puhdistettiin
+huolellisesti ja merkittiin varoitusteipeillä. Pinnalle 14 vuorokauden aikana laskeutuneesta
+pölystä otettiin geeliteippimenetelmällä näyte, joka toimitettiin laboratorioon.
+Näytteitä otettiin yhteensä yhdeksästä tilasta, joista jokaisesta otettiin kolme näytettä, joista
+saatuja kuitujen mittaustuloksia mittavirheellä huomioonotettua keskiarvoa verrattiin
+asumisterveysasetuksen toimenpiderajaan (0,2 kuitua / cm2). Mittausjakson aikana kolmeen
+näytteenottokohtaan oli kuitenkin kohdistunut tilojen käytöstä aiheutuneita toimenpiteitä,
+jonka johdosta näistä kohdista näytettä ei toimitettu laboratorioon analysoitavaksi.
+Kuitulaskeumanäytteitä otettiin eri puolilta rakennusta sekä eri ilmanvaihdon palvelualueilta.
+Näytteet otettiin tiloista:
+
+
+-            Luokka 127C (näytteet K1.1–3)
+-            Luokka 135D (näytteet K2.1,3)
+-            Luokka 117A (näytteet K3.1-3)
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN          IdeaStructura Oy  y-tunnus: 2424612-8
+                                                                 Viinikankatu 47 www.ideastructura.com
+                                                                 33800 Tampere
+
+--- page 22 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                         Kaukajärven koulu
+                                                                                                sivu 22 / 30
+
+-            Kotitalousluokka 126E (näytteet K4.1-3)
+-            Musiikkiluokka 244B (näytteet K5.2-3)
+-            Ruokala A (näytteet K6.1-3)
+-            Opettajanhuone 213E (näytteet K7.1-2)
+-            Opettajanhuone 235A (näytteet K8.1-3)
+-            Luokka 312A (näytteet K9.1-3)
+
+Näytteiden tulokset on esitetty taulukossa 2. Taulukossa esitetään keskiarvotulokset myös
+laboratorion ilmoittama mittavirhe (30 %) tulosta laskevasti huomioituna.
+Asumisterveysasetuksen soveltamisohjeen mukaisesti mahdollinen toimenpideraja katsotaan
+ylittyneeksi vain, jos tulos ylittää toimenpiderajan myös mittavirhe otettuna huomioon.
+Näytteenottokohdat on esitetty liitteen 2 pohjapiirustuksissa ja laboratorion analyysivastaukset
+liitteessä 4.
+
+
+Taulukko 2. Tilapinnoilta kerättyjen kuitunäytteiden tulokset kahden viikon pölylaskeumasta
+otettuna. Asumisterveysasetuksen toimenpideraja on 0,2 kuitua /cm2. Näytteestä lasketaan
+mukaan > 20 µm pituiset kuidut.
+    Näyte     Tila                                      Tulos        Keskiarvo       Keskiarvo
+                                                        kuitua/cm2   kuitua/cm2      mittavirhe (30 %)
+                                                                                     huomioituna
+    K1.1      Tila 127C, kaapin päältä                     0,21
+    K1.2      Tila 127C, hyllyn päältä                    <0,07          0,14               0,098
+    K1.3      Tila 127C, pöydän päältä                     0,21
+    K2.1      Tila 135D, kaapin päältä                     0,07
+                                                                         0,04               0,028
+    K2.3      Tila 135D, pöydän päältä                    <0,07
+    K3.1      Tila 117A, kaapin päältä                     0,14
+    K3.2      Tila 117A, kaapin päältä                     0,07          0,12               0,084
+    K3.3      Tila 117A, pöydän päältä                     0,14
+    K4.1      Tila 126E, kaapiston päältä                 <0,07
+    K4.2      Tila 126E, kaapiston päältä                  0,07          0,02               0,014
+    K4.3      Tila 126E, kaapin päältä                    <0,07
+    K5.2      Tila 224B, kaapin päältä                     0,07
+                                                                         0,04               0,028
+    K5.3      Tila 224B, hyllyn päältä                    <0,07
+    K6.1      Ruokasalin pianon päältä                     0,07
+    K6.2      Ruokasalin kaapin päältä                     0,14          0,31               0,217
+    K6.3      Ruokasalin hyllyn päältä                    0,71
+    K7.1      Tila 213E, kaapin päältä                    <0,07
+                                                                         0,04               0,028
+    K7.2      Tila 213E, pöydän päältä                     0,07
+    K8.1      Tila 235A, kaapin päältä                    <0,07
+    K8.2      Tila 235A, pöydän päältä                    <0,07          <0,02              0,014
+    K8.3      Tila 235A, pöydän päältä                    <0,07
+    K9.1      Tila 312A, pöydän päältä                    <0,07
+    K9.2      Tila 312A, kaapin päältä                    <0,07          <0,02              0,014
+    K9.3      Tila 312A, seinän vierestä petrimaljaan     <0,07
+
+
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN           IdeaStructura Oy  y-tunnus: 2424612-8
+                                                                  Viinikankatu 47 www.ideastructura.com
+                                                                  33800 Tampere
+
+--- page 23 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                       Kaukajärven koulu
+                                                                                              sivu 23 / 30
+
+Asumisterveysasetuksen toimenpideraja 0,2 kuitua / cm2 ylittyi vain ruokalan osalta. Ruokalan
+mittapisteestä K6.3 kuitujen määräksi laskettiin 0,71 kuitua/ cm2, mutta muissa ruokalan
+mittapisteissä K6.1 ja K6.2 kuituja oli selvästi vähemmän (0,07 ja 0,14 kuitua/ cm2).
+Rakennuksen muissa tiloissa, joissa kuitulaskeumamittaukset toteutettiin, ei toimenpideraja
+ylittynyt yhdessäkään näytteiden keskiarvotuloksessa, kun tulosta tarkasteltiin mittavirhe (30 %)
+huomioituna.
+
+On kuitenkin huomioitava, että useassa näytteessä esiintyi kuituja ja kuitulähteiden
+tarkastuksessa havaittiin useita mahdollisia kuitulähteitä, joten kuitulähteiden
+poistamista/pinnoittamista suositellaan tehtäväksi.
+
+
+5.3 Johtopäätökset ja toimenpide-ehdotukset
+Koulusta otetuissa kuitulaskeumanäytteissä asumisterveysasetuksen toimenpideraja 0,2
+kuitua/cm2 ylittyi vain yhdessä tilassa (ruokala) mittavirhe (30 %) huomioon otettuna. Muiden
+tilojen osalta kuitulaskeumanäytteiden toimenpideraja ei ylittynyt. On kuitenkin huomioitava,
+että lähes jokaisessa tilassa ainakin osassa näytteistä esiintyi kuituja.
+Kouluun tehdyssä kuitulähteiden kartoituksessa havaittiin useita mahdollisia sisäilman
+kuitulähteitä. Vaikka asumisterveysasetuksen toimenpideraja ei kuitujen osalta ylittynytkään
+vain kuin yhdessä tilassa, suositellaan seuraavat kuitulähteet joko pinnoitettavaksi tai
+poistettavaksi:
+   •   Alakattotilojen sisällä olevien kuitulähteiden poistaminen/pinnoittaminen
+   •   Rikkoutuneiden akustolevyjen vaihto
+   •   Ruokalan metallisäleikkökaton päältä villalähteiden poistaminen ja niiden pääsyn
+       estäminen sisäilmaan
+   •   B-osalla vanhojen akustolevyjen vaihto
+   •   E-osan tuloilmaventtiilien tasauslaatikoiden suojaamattoman mineraalivillan pinnoitus
+   •   Ilmanvaihtokoneiden (TK1, TK2, TK4, TK10, TK11 ja TK13) anturiläpivientien
+       kuitupintojen pinnoitus
+
+
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN         IdeaStructura Oy  y-tunnus: 2424612-8
+                                                                Viinikankatu 47 www.ideastructura.com
+                                                                33800 Tampere
+
+--- page 24 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                        Kaukajärven koulu
+                                                                                               sivu 24 / 30
+
+
+
+
+6   ALTISTUMISOLOSUHTEEN ARVIOINTI JA TOIMENPIDE-EHDOTUKSET
+
+6.1 Altistumisolosuhteen arviointi (päivitys 28.6.2024)
+Koulun altistumisolosuhteiden arvioimisessa käytetään hyödyksi aiemmin tehtyjä tutkimuksia
+(kosteus- ja rakenneteknistä kuntotutkimusta /15/, teknistä tarkastusta /16/ ja LVISA-
+kuntotutkimusta /17/. Tässä raportissa esitetyt sisäilmaan liittyvät jatkotutkimukset tehtiin
+maaliskuussa 2024 ja yläpohjarakenteiden osalta toukokuussa 2024. Yläpohjarakenteiden
+tutkimustulokset eivät aiheuttaneet muutoksia altistumisolosuhteen arviointiin.
+
+              Yleistä altistumisolosuhteen arvioinnista ja altistumisarvioinnin osa-alueet
+Lähteen /18/ perusteella: ”Altistumisolosuhteiden arviointi perustuu teknisen kokonaisuuden
+hallintaan, jossa otetaan huomioon rakennus- ja talotekniikan sekä rakennuksesta peräisin
+olevien epäpuhtauslähteiden vaikutus sisäilmaston laatuun. Rakenteissa, pintamateriaaleissa ja
+talotekniikassa voi olla poikkeavia sisäympäristön epäpuhtauslähteitä. Altistumisolosuhteiden
+arvioinnissa tulee huomioida mm. päästölähteiden laajuus, voimakkuus, sijainti ja ilmayhteys
+sisäilmaan sekä muut epäpuhtauksien leviämiseen vaikuttavat tekijät kuten ilmanvaihto, paine-
+erot, mahdollisesti toiminta tiloissa ja ulkoilmaolosuhteet (esim. tuuli, hiukkaslähteet)”.
+Arvioinnissa ei oteta kantaa havaintojen terveydelliseen merkitykseen, vaan sisäilmasto-
+ongelman terveydellisen merkityksen arvioinnin tekee sisäilmasto-ongelmiin perehtynyt lääkäri
+tai terveysalan muu ammattilainen käyttäen hyödyksi tässä arvioitua altistumisolosuhteen
+todennäköisyyttä.
+
+
+Altistumisolosuhteiden arviointi tehdään seuraavien osa-alueiden perusteella /18/:
+           1. rakenteiden mikrobivaurioiden laajuuden arviointi
+           2. ilmayhteys ja ilmavuotoreitit epäpuhtauslähteestä sisäilmaan sekä rakennuksen
+               paine-erot
+           3. ilmanvaihtojärjestelmän vaikutus sisäilman laatuun
+           4. rakennuksesta peräisin olevat sisäilman epäpuhtaudet
+
+
+Arvioitaessa lopullista altistumisen todennäköisyyttä, käytössä on neliportainen asteikko /18/:
+       -   Tavanomaisesta poikkeava olosuhde on epätodennäköinen
+       -   Tavanomaisesta poikkeava olosuhde on mahdollinen
+       -   Tavanomaisesta poikkeava olosuhde on todennäköinen
+       -   Tavanomaisesta poikkeava olosuhde on erittäin todennäköinen
+
+
+Rakenteissa todetuilla mikrobilöydöksillä ja niistä sisäilmaan olevilla ilmayhteyksillä ajatellaan
+olevan yleensä keskimäärin suurempi painoarvo tehtäessä altistumisolosuhteen arviointia kuin
+esimerkiksi ilmanvaihtojärjestelmään liittyvillä mahdollisilla epäpuhtauslähteillä. Lisäksi
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN           IdeaStructura Oy  y-tunnus: 2424612-8
+                                                                  Viinikankatu 47 www.ideastructura.com
+                                                                  33800 Tampere
+
+--- page 25 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                       Kaukajärven koulu
+                                                                                              sivu 25 / 30
+
+rakenneteknisillä tutkimuksilla sekä materiaalinäytteillä on yleisesti suurempi painoarvo kuin
+suoraan sisäilmasta mitatuilla tutkimustuloksilla.
+
+
+1. Rakenteiden mikrobivaurioiden laajuus
+Koulun alkuperäisosan alapohjarakenteen ja seinärakenteiden liitoksessa on käytetty
+valupaperikaistaleita, joista 2/5 materiaalinäytteestä todettiin mikrobivauriota (tilat 125C ja
+117A). Valupaperi sijaitsee alapohjan pintabetonilaatan ja muuratun seinärakenteen välissä.
+Mikrobivaurioita havaittiin myös kevytrakenteisten ulkoseinien lämmöneristetilasta.
+Kevytrakenteisia ulkoseiniä on pääasiassa käytetty vain aulatiloissa. Merkkiainekokeiden
+yhteydessä havaittiin runsaasti ilmayhteyksiä lämmöneristetilasta sisäilmaan.
+Maanvastaisista seinärakenteista otetuissa materiaalinäytteissä ei todettu mikrobikasvustoa,
+mutta lämmöneristekerroksesta havaittiin aistinvaraisesti mikrobivaurioon/maaperään viittaavaa
+hajua. Maanvastaisten seinien lämmöneristekerroksesta todettiin myös merkittäviä ilmavuotoja
+sisäilmaan.
+Mikrobiperäistä hajua havaittiin jatkotutkimusten yhteydessä myös tuulikaapissa (201A) ja sen
+läheisyydessä. Tuulikaapin alapuolista tilaa on kuntotutkimuksen aikana alipaineistettu ja
+tuulikaapin alapohjan liittymiä tiivistetty.
+Rakennuksen laajennusosalla (E-osa) havaittiin mikrobivaurioita kevytrakenteisessa
+ulkoseinärakenteessa tilassa 219E ja ikkunoiden välissä seinän lämmöneristekerroksessa tilassa
+126E.
+
+
+2. Ilmayhteys ja ilmavuotoreitit epäpuhtauslähteestä sisäilmaan sekä rakennuksen
+  paine-erot
+
+Koulun alkuperäis- ja laajennusosan painesuhteet ulkoilmaan verrattuna vaihtelevat aiemmin
+tehdyn teknisen tarkastuksen yhteydessä tehtyjen paineseurantojen perusteella pääosin noin
++1…-20 Pa välillä /16/. Erityisesti rakennuksen 1. kerroksen A-osassa ja 3. kerroksessa todettiin
+alipaineisuutta käytön aikana. Osassa tiloja alipaineisuus on suurempaa käytön ajan
+ulkopuolella, mikä viittaa käyntiin jääviin erillispoistoihin. 2. kerroksen osalta painesuhteet
+olivat pääsääntöisesti melko hyvällä tasolla, mutta vaihtelua on myös eri ilmanvaihtokoneiden
+palvelualueiden välillä.
+Rakennuksen alkuperäisosan alapohja-ulkoseinäliittymässä todettiin merkkiainekokeilla
+rakennuksen käytön aikaisessa tilanteessa merkittävää ilmavuotoa. Ilmavuotoa havaittiin myös
+alapohjan pilariliittymien kohdalta. Alkuperäisosalla alapohjan ja muurattujen seinärakenteiden
+välissä on paikoin mikrobivaurioitunutta valupaperia, jonka nähdään olevan käytännössä suorassa
+ilmayhteydessä sisäilmaan. Ilmayhteyttä valupaperista sisäilmaan rajoittaa ainoastaan muovinen
+jalkalista, jonka tiedetään olevan paikoin heikosti kiinni alustassaan. Alapohjan läpivientien
+todettiin olevan myös epätiiviitä. Alapohjan läpivientejä on erityisesti luokkatilojen
+vesipisteiden kohdalla olevissa pystykotelorakenteissa.
+Alkuperäisosan maanvastaisten seinien eristetilasta havaittiin merkittäviä ilmavuotokohtia
+sisäilmaan. Vaikka maanvastaisten seinien materiaalinäytteistä ei todettu mikrobikasvustoa,
+havaittiin kuorimuurauksen takaa mikrobivaurioon/maaperään viittaavaa hajua.
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN         IdeaStructura Oy  y-tunnus: 2424612-8
+                                                                Viinikankatu 47 www.ideastructura.com
+                                                                33800 Tampere
+
+--- page 26 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                        Kaukajärven koulu
+                                                                                               sivu 26 / 30
+
+Laajennusosalla havaittiin merkkiainekokeilla alapohja-ulkoseinä-liittymästä vähäistä ilmavuotoa
+ja pilariliittymän kohdalta merkittävää ilmavuotoa. Merkkiainekokeiden perusteella
+alkuperäisosalla on siis alapohjaliittymistä maaperäyhteyksiä sisäilmaan.
+Alkuperäis- ja laajennusosalla ilmavuotoreittejä todettiin mikrobivaurioituneiden kevyiden
+ulkoseinärakenteiden ikkunaliittymistä, patterikannakkeissa, sisäverhouslevyjen saumoista sekä
+liittymistä pysty- ja vaakarakenteisiin. Aiemmin tehtyjen painesuhdemittausten perusteella
+lattian alla oleva tekniikkakanaali on ylipaineinen käyttötiloihin nähden ja lattialuukut ovat
+epätiiviitä, jonka johdosta epäpuhtaista tekniikkakanaaleista on ilmavirtauksia käyttötiloihin
+päin.
+
+
+3. Ilmanvaihtojärjestelmän vaikutus sisäilman laatuun
+Koulurakennuksessa on koneellinen tulo- ja poistoilmanvaihtojärjestelmä. Koulun ilmanvaihto on
+toteutettu yhdeksällä tulo-poistokoneella, keittiön tuloilmakoneella ja lisäksi usealla
+erillispoistolla. Tuloilmakoneista vanhimmat on asennettu 1990-luvun alkupuolella ja uusin v.
+2019. Erillispoistojen iästä ja osin palvelualueista ei ole tietoa. HEPAConsulting Lukkari Oy:n
+tekemässä iv-kuntotutkimuksessa (raportti 5.4.2024) todettiin ilmanvaihtokoneissa jonkin verran
+pääasiassa pienehköjä huolto- ja korjaustarpeita. Iv-kanavien puhtaustaso vaihtelee
+kanavakohtaisestikin huomattavasti ollen P1-P2 tasoilla. Iv-kanavissa on riittämättömästi
+puhdistusluukkuja kattavaan puhdistukseen. Iv-koneissa todettiin vähäisiä mineraalikuituriskejä
+ja E-osan alkuperäisissä tuloilmalaitteissa päällystämätöntä mineraalivillaa. Muissa osissa
+uudempien tuloilmapäätelaitteiden etulevyjä on asennettu väärin, mikä heikentää
+tuloilmanjakoa tiloissa.
+Koululuokkien ilmamäärät pääsääntöisesti täyttävät asumisterveysasetuksen vaatimuksen 6
+l/s/hlö, mutta osassa tiloja jäädään 4…6 l/s, hlö tasolle. Toisaalta osassa tiloja
+henkilöperustainen ilmamäärä on yli 10 l/s, hlö viitaten ilmanvaihdon tasapainotustarpeeseen.
+Iv-kuntotutkimuksessa todettiin osin vajausta ja epätasapainoa myös iv-koneiden ilmamäärissä.
+
+
+4. Rakennuksesta peräisin olevat sisäilman epäpuhtaudet
+
+Rakennuksen mahdolliset sisäilman epäpuhtaudet liittyvät koulussa todettuihin rakenteiden
+mikrobivaurioihin sekä sisäilmassa esiintyviin teollisiin mineraalivillakuituihin. Rakennuksen
+alkuperäisosalta todettiin tiloissa 125C ja 117A mikrobivaurioitunutta valupaperia alapohjan ja
+seinärakenteiden liittymissä. Mikrobivaurioita todettiin myös kevytrakenteisissa ulkoseinissä.
+Lattian alla olevista tekniikkatunnelista/ -kanleista on ilmeisiä ilmavuotoja käyttötiloihin päin.
+Kuitulähteitä alkuperäisosalla on mm. alakatoissa, putkieristeissä ja väliseinäläpivienneissä.
+Lisäksi ilmanvaihtojärjestelmän tulokoneiden anturiläpivienneissä ja E-osan tuloilmaelimissä.
+Koulusta otetuissa kuitulaskeumanäytteissä asumisterveysasetuksen toimenpideraja 0,2
+kuitua/cm2 ylittyi vain yhdessä ruokalasta otetussa näytteessä mittausepävarmuus (30 %)
+huomioon otettuna. Muiden tilojen osalta kuitulaskeumanäytteiden toimenpideraja ei ylittynyt.
+Huomioitavaa on kuitenkin, että lähes jokaisessa tilassa ainakin osassa näytteistä esiintyi
+kuituja.
+
+
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN          IdeaStructura Oy  y-tunnus: 2424612-8
+                                                                 Viinikankatu 47 www.ideastructura.com
+                                                                 33800 Tampere
+
+--- page 27 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                       Kaukajärven koulu
+                                                                                              sivu 27 / 30
+
+
+
+             Arvio altistumisen todennäköisyydestä – rakennuksen alkuperäisosa
+
+1. kerros
+Koulun alkuperäisosalla tavanomaisesta poikkeavan altistumisolosuhteen arvioidaan olevan 1.
+kerroksessa pääsääntöisesti todennäköinen. Merkittävämmäksi tekijäksi altistumisolosuhdetta
+arvioitaessa muodostuu ilmayhteys maaperästä alapohjan pilariliittymien ja muiden läpivientien
+kautta. Kuitenkin tiloissa 131C, 125C, 100A, 120A, 117A ja 131E tavanomaisesta poikkeavan
+altistumisolosuhteen arvioidaan olevan erittäin todennäköinen. Tiloissa 125C ja 117A
+altistumisen todennäköisyyttä lisääväksi tekijäksi katsotaan alapohjan valupaperista tehdyt
+mikrobilöydökset ja ilmayhteys niistä sisäilmaan. Tilassa 131C todennäköisyyttä lisää
+maanvastaisen seinän eristetilasta havaittu mikrobivaurion/maaperän haju sekä runsaat
+ilmavuodot. Aulan 131E todennäköisyyttä lisää kevytrakenteisten ulkoseinien mikrobilöydökset ja
+ilmavuodot mikrobivaurioituneilta ulkoseiniltä sekä putkitunnelin epätiivis luukku. A-osan
+käytävällä 100A altistumisen todennäköisyyttä lisää mahdolliset avoimet putkiläpiviennit
+epäpuhtaasta putkitunnelista käytävätilaan sekä suora ilmayhteys väestönsuojan päällisestä,
+josta havaittiin vanhoja muottilautoja sekä lievää mikrobiperäistä hajua.
+
+
+2. kerros
+Koulun alkuperäisosalla tavanomaisesta poikkeavan altistumisolosuhteen arvioidaan olevan 2.
+kerroksessa pääsääntöisesti mahdollinen tai todennäköinen. Merkittävämmäksi tekijäksi B-
+osassa altistumisolosuhdetta arvioitaessa muodostuu ilmayhteys maaperästä alapohjan
+pilariliittymien ja muiden läpivientien kautta. B-osalla tiloissa 224B ja 161B tiloissa
+altistumisolosuhteen arvioidaan olevan vain mahdollinen, koska alapohjaliittymiä on historian
+aikana tiivistetty. Altistumisolosuhteen arvioidaan olevan C- ja D- osilla mahdollinen
+luokkatilojen vesipisteiden kohdalla olevien epätiiviiden pystykoteloiden vuoksi.
+Pystykotelorakenteista voi olla ilmayhteyksiä myös alemman kerroksen kotelorakenteisiin ja
+siten myös edelleen mahdollisesti yhteys maaperään asti.
+A-osan ruokalassa altistumisolosuhteen arvioidaan olevan todennäköinen tilassa todettujen
+teollisten mineraalivillakuitujen vuoksi (laskeumanäytteissä kuituja yli Asumisterveysasetuksen
+toimenpiderajan). Ruokalasta on suora ilmayhteys keittiöön, jolloin kuituja voi kulkeutua myös
+ko. alueelle. Suoran ilmayhteyden vuoksi keittiön altistumisolosuhteen arvioidaan oleva
+mahdollinen.
+2. kerroksen aulatiloissa 200A ja 203A altistumisolosuhteen arvioidaan olevan erittäin
+todennäköinen. Aulatiloissa on mikrobivaurioituneita kevytrakenteisia ulkoseiniä, joista on
+merkittäviä ilmavuotoja sisäilmaan. Lisäksi aulassa 200A on mikrobivaurioon/maaperään
+viittaavaa hajua, joka kulkeutuu sisäilmaan tuulikaapista 201A. Tuulikaapin alapohjasta 201A on
+hiljattain poistettu lahovaurioituneet muottilaudat ja tuulikaapin alapohjaa on tiivistetty, mutta
+hajua kulkeutuu edelleen tuulikaapin läheisyyteen.
+
+
+3. kerros
+Koulun alkuperäisosalla tavanomaisesta poikkeavan altistumisolosuhteen arvioidaan olevan 3.
+kerroksessa pääsääntöisesti epätodennäköinen. 3. kerroksen rakenteista ei ole tutkimusten
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN         IdeaStructura Oy  y-tunnus: 2424612-8
+                                                                Viinikankatu 47 www.ideastructura.com
+                                                                33800 Tampere
+
+--- page 28 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                         Kaukajärven koulu
+                                                                                                sivu 28 / 30
+
+yhteydessä havaittu mikrobivaurioituneita rakennusmateriaaleja tai todettu muita olosuhteita
+heikentäviä tekijöitä.
+
+
+Jotta tavanomaisesta poikkeava altistumisolosuhde saataisiin laskettua tasolle mahdollinen,
+tulisi koulun alkuperäisosalla tehdä vähintään seuraavia toimenpiteitä (huom! tässä esitetyt
+toimenpiteet on tarkoitettu vain ns. käyttöä turvaaviksi toimenpiteiksi, jolla tilojen käyttö
+saadaan jatkettua eteenpäin määritetty arvioitu aika):
+   •   Alapohjan pilariliittymien tiivistyskorjaus maaperäyhteyden katkaisemiseksi
+   •   Alapohjan läpivientien tiivistäminen
+           o    Käytännössä tarkoittaa kyseisillä alueilla alapohja-ulkoseinä-liittymän tiivistystä
+                kauttaaltaan
+   •   Luokkatilojen vesipisteiden kohdalla olevien pystykotelorakenteiden tiivistys
+   •   Maanvastaisten seinien tiiviyden parantaminen
+   •   1.kerroksen lattialuukkujen tiiviyden parantaminen ja tekniikkatunnelista käyttötiloihin
+       olevien avoimien ilmavuotoreittien tiivistäminen sekä varmistaminen, että
+       tekniikkatunneli ja siitä edelleen lähtevät tekniikkakanaalit ovat alipaineisia sisäilmaan
+       nähden. Painesuhteiden jatkuvatoiminen seurantamittaus
+   •   1.kerroksen niiden tilojen alapohja-seinäliittymien tiivistäminen, joissa on valupaperissa
+       todettu poikkeavia mikrobilöydöksiä
+   •   1. ja 2.kerroksen kevyiden ulkoseinärakenteiden tiiviyden parantaminen (vaihtoehtoisesti
+       vauriokohtien korjaus)
+   •   1.kerroksen väestönsuojan yläpuolisen tilan eriyttäminen käyttötiloista tiiviyttä
+       parantavilla toimenpiteillä ja väestönsuojan yläpuolisen tilan koneellinen alipaineistus
+       mahdollisuuksien mukaan
+   •   2.kerroksen A-osan tuulikaapin 201A jatkokorjaukset nyt tehtyjen korjaustenkin jälkeisen
+       todetun mikrobiperäisen hajun takia, jos alustatilan alipaineistaminen ei ole riittävä
+       toimenpide
+           o    Alustatilan ja käyttötilan välisen painesuhteiden jatkuvatoiminen mittaus
+                alipaineistuksen toimivuuden varmistamiseksi
+   •   Alakattotilojen sisällä olevien kuitulähteiden poistaminen/pinnoittaminen
+           o    Koskee erityisesti ruokalan alakattoa
+   •   B-osan vanhojen akustolevyjen poisto
+   •   Osassa tiloja todetun liiallisen alipaineisuuden poistaminen ilmanvaihdon
+       tasapainotuksella ja paine-erojen seuranta jatkutoimisilla mittauksilla
+
+
+
+               Arvio altistumisen todennäköisyydestä, laajennusosa
+1 kerros
+Koulun laajennusosalla (E-osa) 1. kerroksen tilojen osalla tavanomaisesta poikkeavan
+altistumisolosuhteen arvioidaan olevan pääsääntöisesti todennäköinen. Merkittävämmäksi
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN           IdeaStructura Oy  y-tunnus: 2424612-8
+                                                                  Viinikankatu 47 www.ideastructura.com
+                                                                  33800 Tampere
+
+--- page 29 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                         Kaukajärven koulu
+                                                                                                sivu 29 / 30
+
+tekijäksi altistumisolosuhdetta arvioitaessa muodostuu maaperäyhteys alapohja ulkoseinä- ja
+pilariliittymistä. Tilassa 126E altistumisolosuhteen arvioidaan olevan erittäin todennäköinen.
+Tilan 126E ikkunoiden välissä olevaa kevyttä ulkoseinärakennetta ei ole uusittu ja sen
+lämmöneristekerroksesta todettiin mikrobivaurio. Ko. ikkunavälin kevyen ulkoseinärakenteen
+ilmatiiviyttä ei testattu merkkiainekokein, mutta rakenneavauksesta tehtyjen havaintojen
+perusteella höyrynsulkumuovin tiivistyksissä voi olla paikoin puutteita, jolloin epäpuhtauksia voi
+kulkeutua sisäilmaan.
+
+
+2 kerros
+E-osan 2. kerroksen tilojen osalla tavanomaisesta poikkeavan altistumisolosuhteen arvioidaan
+olevan yleisesti epätodennäköinen. Tilassa 219E kevyt ulkoseinärakenne on kuitenkin
+mikrobivaurioitunut ja rakenteesta on merkittäviä ilmavuotoja sisäilmaan. Vastaavaa kevyttä
+ulkoseinärakennetta on myös tilan 211E kohdalla. Tiloissa 211E ja 219E altistumisolosuhteen
+arvioidaan olevan todennäköinen.
+
+
+
+
+Jotta tavanomaisesta poikkeava altistumisolosuhde saataisiin laajennusosalla laskettua tasolle
+mahdollinen, tulisi tiloissa tehdä vähintään seuraavia toimenpiteitä (huom! tässä esitetyt
+toimenpiteet on tarkoitettu vain ns. käyttöä turvaaviksi toimenpiteiksi, jolla tilojen käyttö
+saadaan jatkettua eteenpäin määritetty arvioitu aika):
+   •   Alapohja-ulkoseinä-liittymien tiiviyden parantaminen
+   •   Alapohjan pilariliittymien tiiviyden parantaminen
+   •   Ikkunoiden välissä olevien kevyiden ulkoseinärakenteiden tiivistäminen tai
+       vaihtoehtoisesti uusiminen niiltä osin, kun ei ole vielä uusittu
+   •   Kevyiden ulkoseinärakenteiden tiiviyden parantaminen tai vaihtoehtoisesti uusiminen
+       tiloissa 211E ja 219E
+   •   Lattialuukun tiivistäminen ja lattian allaolevan teknikkakanaalin alipaineistaminen
+       käyttötilohin nähden sekä painesuhteiden jatkuvatoiminen seuranta
+
+
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN           IdeaStructura Oy  y-tunnus: 2424612-8
+                                                                  Viinikankatu 47 www.ideastructura.com
+                                                                  33800 Tampere
+
+--- page 30 ---
+Tutkimusselostus 18.4.2024 – päivitetty 28.6.2024
+                                                                                          Kaukajärven koulu
+                                                                                                 sivu 30 / 30
+
+
+
+
+7    PÄIVÄYS JA ALLEKIRJOITUKSET
+
+Tampereella 18.4.2024 (päivitetty 28.6.2024)
+
+
+IdeaStructura Oy
+
+
+
+
+Joonas Ketko                            Kimmo Lähdesmäki
+DI                                      DI, rakennusterveysasiantuntija RTA
+
+
+
+
+Salla Tuulos-Tikka                      Harri Karvonen
+DI, rakennusterveysasiantuntija RTA     RI, rakennusterveysasiantuntija RTA
+
+
+
+
+LIITTEET
+Liite 1: Käytetyt tutkimusmenetelmät ja -laitteet, 1 sivu
+Liite 2: Pohjapiirustukset näytteenotto- / tutkimuspisteineen, 3 sivua
+Liite 3: Materiaalinäytteiden suoraviljelyiden laboratorioanalyysit, 5 sivua
+Liite 4: Kuitulaskeumanäytteiden laboratorioanalyysi, 1 sivu
+
+
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN            IdeaStructura Oy  y-tunnus: 2424612-8
+                                                                   Viinikankatu 47 www.ideastructura.com
+                                                                   33800 Tampere
+
+--- page 31 ---
+Tutkimusselostus 18.4.2024
+                                                                                      Kaukajärven koulu
+                                                                                       Liite 1, sivu 1 / 1
+
+Käytetyt tutkimusmenetelmät ja -laitteet
+Tutkimuksessa käytetty mittauskalusto.
+ Laite/mittari          Tyyppi/malli        Huom
+ Mikromanometri         DPM TT550S          Paine-ero- ja ilmavirtamittaukset. Ilmavirtojen mittaus
+                                            ilmanvaihtolaitteista laitevalmistajien ohjeiden
+                                            mukaisesti. Tarkkuus ± 0,1 Pa (20 °C) ja ± 0,1 m/s
+                                            (20 °C)
+ Merkkiainelaitteisto   Inficon Sensistor   Laitetta käytetään mm. rakenteellisten epätiiviyskohtien
+                        XRS9012 + typpi-    havainnoimiseen. Mittaustarkkuus riippuu rakenteen yli
+                        vety-kaasuseos      vallitsevista painesuhteista, laitteen herkkyysasetuksesta
+                                            ja rakenteeseen syötettävän kaasun määrästä.
+
+
+1. Merkkiainekokeet
+Merkkiainekokeet tehtiin RT14-11197 Rakenteiden ilmatiiveyden tarkastelu merkkiainekokein -
+ohjeistuksen mukaisesti rakennuksen ns. käyttötilassa, eli painesuhteiden ulkovaipan yli ollessa
+tavallisessa käyttöä vastaavassa tasossa.
+
+
+2. Kuitukartoitus
+Kuitukartoitus tehtiin aistinvaraisesti ja tarvittaessa endoskooppia hyödyntäen tarkistaen kaikki
+kokemusperäiseen tietoon perustuvat mahdolliset sisäilman kuitulähteet
+
+
+3. Kuitulaskeumanäytteiden otto
+Kuitulaskeumanäytteet otettiin 14 vrk ajan pinnalle laskeutuneesta pölystä. Näytteenottokohta
+puhdistettiin ensin huolellisesti, alue merkittiin varoitusteipein ja pinnalle laskeutuneesta
+pölystä otettiin näytteet geeliteippimenetelmällä, jotka toimitettiin laboratorioon
+analysoitaviksi. Näytteitä otettiin kustakin tilasta kolme rinnakkaista, joista
+asumisterveysasetuksen soveltamisohjeen mukaisesti laskettiin kolmen näytteen keskiarvo, jota
+verrattiin mittavirhe huomioon ottaen asumisterveysasetuksen toimenpiderajaan.
+
+
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN          IdeaStructura Oy  y-tunnus: 2424612-8
+                                                                 Viinikankatu 47 www.ideastructura.com
+                                                                 33800 Tampere
+
+--- page 32 ---
+Tutkimusselostus 18.4.2024
+                                                                                      Kaukajärven koulu
+                                                                                       Liite 2, sivu 1 / 3
+
+
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN   Ideastructura Oy     y-tunnus: 2424612-8
+                                                          Viinikankatu 47    www.ideastructura.com
+                                                          33800 Tampere
+
+--- page 33 ---
+Tutkimusselostus 18.4.2024
+                                                                                      Kaukajärven koulu
+                                                                                       Liite 2, sivu 2 / 3
+
+
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN   Ideastructura Oy     y-tunnus: 2424612-8
+                                                          Viinikankatu 47    www.ideastructura.com
+                                                          33800 Tampere
+
+--- page 34 ---
+Tutkimusselostus 18.4.2024
+                                                                                      Kaukajärven koulu
+                                                                                       Liite 2, sivu 3 / 3
+
+
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN   Ideastructura Oy     y-tunnus: 2424612-8
+                                                          Viinikankatu 47    www.ideastructura.com
+                                                          33800 Tampere
+
+--- page 35 ---
+Tutkimusselostus 18.4.2024
+                                                                                    Kaukajärven koulu
+                                                                                     Liite 3, sivu 1 / 5
+
+Liite 3. Materiaalinäytteiden suoraviljelyiden laboratorioanalyysit
+
+
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN         Ideastructura Oy  y-tunnus: 2424612-8
+                                                                Viinikankatu 47 www.ideastructura.com
+                                                                33800 Tampere
+
+--- page 36 ---
+Tutkimusselostus 18.4.2024
+                                                                              Kaukajärven koulu
+                                                                               Liite 3, sivu 2 / 5
+
+
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN   Ideastructura Oy  y-tunnus: 2424612-8
+                                                          Viinikankatu 47 www.ideastructura.com
+                                                          33800 Tampere
+
+--- page 37 ---
+Tutkimusselostus 18.4.2024
+                                                                              Kaukajärven koulu
+                                                                               Liite 3, sivu 3 / 5
+
+
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN   Ideastructura Oy  y-tunnus: 2424612-8
+                                                          Viinikankatu 47 www.ideastructura.com
+                                                          33800 Tampere
+
+--- page 38 ---
+Tutkimusselostus 18.4.2024
+                                                                              Kaukajärven koulu
+                                                                               Liite 3, sivu 4 / 5
+
+
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN   Ideastructura Oy  y-tunnus: 2424612-8
+                                                          Viinikankatu 47 www.ideastructura.com
+                                                          33800 Tampere
+
+--- page 39 ---
+Tutkimusselostus 18.4.2024
+                                                                              Kaukajärven koulu
+                                                                               Liite 3, sivu 5 / 5
+
+
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN   Ideastructura Oy  y-tunnus: 2424612-8
+                                                          Viinikankatu 47 www.ideastructura.com
+                                                          33800 Tampere
+
+--- page 40 ---
+Tutkimusselostus 18.4.2024
+                                                                                   Kaukajärven koulu
+                                                                                    Liite 4, sivu 1 / 1
+
+Liite 4. Kuitulaskeumanäytteiden laboratorioanalyysi, 1 sivu
+
+
+
+
+TUTKIMUSSELOSTUKSEN SAA KOPIOIDA VAIN KOKONAISUUDESSAAN        Ideastructura Oy  y-tunnus: 2424612-8
+                                                               Viinikankatu 47 www.ideastructura.com
+                                                               33800 Tampere

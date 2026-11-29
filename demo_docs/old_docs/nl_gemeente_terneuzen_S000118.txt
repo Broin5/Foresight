@@ -1,0 +1,530 @@
+--- page 1 ---
+Publicatie
+
+1. Koper
+1.1 Koper
+Oﬃciële naam:
+
+Gemeente Terneuzen
+
+Rechtsvorm van de koper
+Regionale overheid
+:
+Activiteit van de
+aanbestedende dienst:
+
+Algemene overheidsdiensten
+
+2. Procedure
+2.1 Procedure
+Titel:
+
+Vrijwillige transparantie - Tijdelijke Raamovereenkomst broker en intermediaire dienstverlening
+boven schaal 8
+
+Beschrijving:
+
+De aanbestedende dienst heeft een overeenkomst gesloten zonder (nieuwe) voorafgaande
+aankondiging, op basis van de uitzonderingsgrond dwingende spoed. 1 jaar met 1 jaar
+verlenging als optie
+
+Identiﬁcatiecode van de
+procedure:
+
+7053f26f-b538-437c-8085-c4e269d2a4fb
+
+Interne identiﬁcatiecode: 2026-E01
+Type procedure:
+
+Onderhandelingsprocedure zonder voorafgaande oproep tot mededinging
+
+2.1.1 Doel
+Aard van het contract:
+
+Diensten
+
+Belangrijkste classiﬁcatie
+79600000 Recruteringsdiensten
+(cpv):
+Aanvullende classiﬁcatie (
+79610000 Plaatsing van personeel
+cpv):
+Aanvullende classiﬁcatie ( 79620000 Diensten voor de terbeschikkingstelling van personeel, met inbegrip van tijdelijk
+cpv):
+personeel
+2.1.2 Plaats van uitvoering
+Onderverdeling land
+(NUTS):
+
+Zeeuwsch-Vlaanderen (NL341)
+
+Land:
+
+Nederland
+
+Aanvullende informatie:
+
+Terneuzen
+
+2.1.3 Waarde
+Geraamde waarde
+exclusief btw:
+
+9 750 000 Euro
+
+2.1.4 Algemene informatie
+
+Aanvullende informatie:
+
+TN-561126 - 15 apr 2026
+
+Door de vroegtijdige ontbinding van de raamovereenkomst voor Broker dienstverlening, is de
+directe behoefte ontstaan voor het contracteren van een tijdelijke opdrachtnemer. De
+ontbinding veroorzaakte onmiddellijke risico’s op onderbreking van dienstverlening, met name
+omdat diverse opdrachten reeds liepen en vervanging van de broker acuut noodzakelijk werd.
+De contractontbinding kwaliﬁceert als een onvoorziene omstandigheid. Hierdoor ontstond een
+situatie waarin: • continuïteit van dienstverlening in gevaar kwam, • bestaande plaatsingen via de
+broker doorliepen, • alternatieven niet binnen de wettelijke reguliere aanbestedingstermijnen
+konden worden ingericht. Door deze omstandigheden werd het noodzakelijk om op basis van
+dwingende spoed een tijdelijke oplossing te realiseren. Een reguliere Europese aanbesteding zou
+substantieel te veel tijd vergen, met als gevolg dat bedrijfsvoering stil zou komen te liggen. In de
+oorspronkelijke aanbesteding voor personele inhuur is de betreﬀende leverancier als tweede
+geëindigd op basis van objectieve, vastgelegde gunningscriteria. Hierdoor: • is de kwaliteit,
+prijsstelling en geschiktheid van deze leverancier reeds beoordeeld, • is de rangorde helder en
+controleerbaar, • is continuïteit sneller te borgen omdat implementatie inspanningen beperkt
+zijn. De keuze voor nummer 2 zorgt ervoor dat: • er geen nieuwe marktverstoring plaatsvindt, •
+het gelijkheids- en transparantiebeginsel wordt gerespecteerd, • de selectie gebaseerd is op
+Pagina 1 van 6
+
+--- page 2 ---
+Publicatie
+
+recent beoordeelde en vergelijkbare inzichten. Er is gekozen voor een tijdelijke
+raamovereenkomst van 1 jaar, met een éénmalige verlengingsoptie van 1 jaar. Deze keuze is
+gemaakt op basis van: • noodzaak tot onmiddellijke borging van continuïteit; • tijd die benodigd
+is om een nieuwe (volledige) aanbesteding zorgvuldig voor te bereiden, inclusief
+marktconsultatie, interne afstemming en implementatie; • het principe dat de duur van
+oplossingen bij dwingende spoed niet langer mag zijn dan noodzakelijk. Het optiejaar worden
+uitsluitend benut indien de nieuwe aanbesteding vertraging oploopt of aanvullende tijd vraagt
+voor een zorgvuldige implementatie.
+Rechtsgrondslag:
+Richtlijn 2014/24/EU
+5. Perceel
+5.1 Technische ID van het kavel: LOT-0000
+Titel:
+
+Vrijwillige transparantie - Tijdelijke Raamovereenkomst broker en intermediaire dienstverlening
+boven schaal 8
+
+Beschrijving:
+
+De aanbestedende dienst heeft een overeenkomst gesloten zonder (nieuwe) voorafgaande
+aankondiging, op basis van de uitzonderingsgrond dwingende spoed. 1 jaar met 1 jaar
+verlenging als optie
+
+Interne identiﬁcatiecode: 1
+5.1.1 Doel
+Aard van het contract:
+
+Diensten
+
+Belangrijkste classiﬁcatie
+79600000 Recruteringsdiensten
+(cpv):
+Aanvullende classiﬁcatie (
+79610000 Plaatsing van personeel
+cpv):
+Aanvullende classiﬁcatie ( 79620000 Diensten voor de terbeschikkingstelling van personeel, met inbegrip van tijdelijk
+cpv):
+personeel
+5.1.2 Plaats van uitvoering
+Onderverdeling land
+(NUTS):
+
+Zeeuwsch-Vlaanderen (NL341)
+
+Land:
+
+Nederland
+
+Aanvullende informatie:
+
+Terneuzen
+
+5.1.3 Geraamde duur
+Begindatum:
+
+01/01/2026
+
+Einddatum van de duur:
+
+31/12/2027
+
+5.1.5 Waarde
+Geraamde waarde
+exclusief btw:
+
+9 750 000 Euro
+
+5.1.6 Algemene informatie
+Aanbestedingsproject dat niet uit EU-fondsen wordt geﬁnancierd
+De aanbesteding valt
+onder de Overeenkomst
+inzake
+ja
+overheidsopdrachten
+(GPA):
+5.1.7 Strategische aanbestedingen
+Doel van strategische
+aanbestedingen:
+
+Geen strategische aanbesteding
+
+5.1.10 Gunningscriteria
+Criterium:
+Type:
+TN-561126 - 15 apr 2026
+
+Prijs
+Pagina 2 van 6
+
+--- page 3 ---
+Publicatie
+
+Naam:
+
+Vrijwillige transparantie
+
+Beschrijving:
+
+Vrijwillige transparantie
+
+Categorie van het
+gunningscriterium
+drempel:
+
+Gewicht (punten, exact)
+
+Gunningscriterium
+numerieke waarde:
+
+100
+
+5.1.15 Technieken
+Raamovereenkomst:
+Geen raamovereenkomst
+Informatie over het dynamische aankoopsysteem:
+Geen dynamisch aankoopsysteem
+5.1.16 Nadere inlichtingen, bemiddeling en evaluatie
+Organisatie voor
+beroepsprocedures:
+
+Gemeente Terneuzen - Rechtbank Zeeland-West-Brabant
+
+Organisatie die nadere
+inlichtingen over de
+Gemeente Terneuzen
+aanbestedingsprocedure
+verstrekt:
+Organisatie die meer
+informatie geeft over
+beroepsprocedures:
+
+Gemeente Terneuzen
+
+Organisatie die het
+contract ondertekent:
+
+Gemeente Terneuzen
+
+6. Resultaten
+Waarde van alle
+contracten toegekend in 9 750 000 Euro
+deze kennisgeving:
+Onderhandse gunning:
+Rechtvaardiging voor
+onderhandse gunning:
+
+Andere rechtvaardiging:
+
+TN-561126 - 15 apr 2026
+
+Dwingende spoed als gevolg van gebeurtenissen die door de koper niet konden worden voorzien
+Door de vroegtijdige ontbinding van de raamovereenkomst voor Broker dienstverlening, is de
+directe behoefte ontstaan voor het contracteren van een tijdelijke opdrachtnemer. De
+ontbinding veroorzaakte onmiddellijke risico’s op onderbreking van dienstverlening, met name
+omdat diverse opdrachten reeds liepen en vervanging van de broker acuut noodzakelijk werd.
+De contractontbinding kwaliﬁceert als een onvoorziene omstandigheid. Hierdoor ontstond een
+situatie waarin: • continuïteit van dienstverlening in gevaar kwam, • bestaande plaatsingen via de
+broker doorliepen, • alternatieven niet binnen de wettelijke reguliere aanbestedingstermijnen
+konden worden ingericht. Door deze omstandigheden werd het noodzakelijk om op basis van
+dwingende spoed een tijdelijke oplossing te realiseren. Een reguliere Europese aanbesteding zou
+substantieel te veel tijd vergen, met als gevolg dat bedrijfsvoering stil zou komen te liggen. In de
+oorspronkelijke aanbesteding voor personele inhuur is de betreﬀende leverancier als tweede
+geëindigd op basis van objectieve, vastgelegde gunningscriteria. Hierdoor: • is de kwaliteit,
+prijsstelling en geschiktheid van deze leverancier reeds beoordeeld, • is de rangorde helder en
+controleerbaar, • is continuïteit sneller te borgen omdat implementatie inspanningen beperkt
+zijn. De keuze voor nummer 2 zorgt ervoor dat: • er geen nieuwe marktverstoring plaatsvindt, •
+het gelijkheids- en transparantiebeginsel wordt gerespecteerd, • de selectie gebaseerd is op
+recent beoordeelde en vergelijkbare inzichten. Er is gekozen voor een tijdelijke
+raamovereenkomst van 1 jaar, met een éénmalige verlengingsoptie van 1 jaar. Deze keuze is
+gemaakt op basis van: • noodzaak tot onmiddellijke borging van continuïteit; • tijd die benodigd
+is om een nieuwe (volledige) aanbesteding zorgvuldig voor te bereiden, inclusief
+marktconsultatie, interne afstemming en implementatie; • het principe dat de duur van
+
+Pagina 3 van 6
+
+--- page 4 ---
+Publicatie
+
+oplossingen bij dwingende spoed niet langer mag zijn dan noodzakelijk. Het optiejaar worden
+uitsluitend benut indien de nieuwe aanbesteding vertraging oploopt of aanvullende tijd vraagt
+voor een zorgvuldige implementatie.
+6.1 ID resultaat perceel: LOT-0000
+Er is ten minste één winnaar gekozen.
+6.1.2 Informatie over winnaars
+Winnaar:
+Oﬃciële naam:
+
+Maandag Managed Services B.V.
+
+Inschrijving:
+Identiﬁcatiecode van de
+inschrijving:
+
+1
+
+Identiﬁcatiecode van het
+perceel of de groep
+LOT-0000
+percelen:
+Waarde van de
+aanbesteding:
+
+9 750 000 Euro
+
+De inschrijving is
+gerangschikt:
+
+neen
+
+De inschrijving is een
+variant:
+
+neen
+
+Onderaanneming:
+
+Neen
+
+Informatie over het contract:
+Identiﬁcatiecode van het
+CON-0001
+contract:
+Titel:
+
+P1 Vrijwillige transparantie - Tijdelijke Raamovereenkomst broker en intermediaire
+dienstverlening boven schaal 8
+
+Datum waarop de
+winnaar is gekozen:
+
+31/12/2025
+
+Datum van sluiting van
+het contract:
+
+01/01/2026
+
+Organisatie die het
+contract ondertekent:
+
+Gemeente Terneuzen
+
+6.1.4 Statistische informatie
+Ontvangen inschrijvingen of verzoeken tot deelname:
+Type van de ontvangen
+inschrijvingen:
+
+Inschrijvingen van micro-, kleine en middelgrote inschrijvers
+
+Aantal ontvangen
+inschrijvingen of
+1
+verzoeken tot deelname:
+Type van de ontvangen
+inschrijvingen:
+
+Inschrijvingen
+
+Aantal ontvangen
+inschrijvingen of
+1
+verzoeken tot deelname:
+8. Organisaties
+8.1 ORG-0001
+Oﬃciële naam:
+
+Gemeente Terneuzen
+
+Registratienummer:
+
+421653477
+
+Postadres:
+
+Stadhuisplein 1
+
+TN-561126 - 15 apr 2026
+
+Pagina 4 van 6
+
+--- page 5 ---
+Publicatie
+
+Stad:
+
+Terneuzen
+
+Postcode:
+
+4531 GZ
+
+Onderverdeling land
+(NUTS):
+
+Zeeuwsch-Vlaanderen (NL341)
+
+Land:
+
+Nederland
+
+Contactpunt:
+
+Jantine Knuyt
+
+E-mail:
+
+inkoop@terneuzen.nl
+
+Telefoon:
+
++31 115455000
+
+Internetadres:
+
+http://www.terneuzen.nl
+
+Andere contactpunten:
+Oﬃciële naam:
+
+Rechtbank Zeeland-West-Brabant
+
+Stad:
+
+Breda
+
+Postcode:
+
+4815GW
+
+Onderverdeling land
+(NUTS):
+
+Zeeuwsch-Vlaanderen (NL341)
+
+Land:
+
+Nederland
+
+E-mail:
+
+info.zwb@rechtspraak.nl
+
+Internetadres:
+
+https://www.rechtspraak.nl/Organisatie-en-contact/Organisatie/Rechtbanken/RechtbankZeeland-West-Brabant
+
+Rollen van deze organisatie:
+Koper
+Organisatie die nadere inlichtingen over de aanbestedingsprocedure verstrekt
+Organisatie voor beroepsprocedures
+Organisatie die meer informatie geeft over beroepsprocedures
+Organisatie die het contract ondertekent
+8.1 ORG-0002
+Oﬃciële naam:
+
+Maandag Managed Services B.V.
+
+Omvang van de
+ondernemer:
+
+Micro, klein of middelgroot
+
+Registratienummer:
+
+39087186
+
+Postadres:
+
+Transformatorweg 94
+
+Stad:
+
+Amsterdam
+
+Postcode:
+
+1014AK
+
+Onderverdeling land
+(NUTS):
+
+Zeeuwsch-Vlaanderen (NL341)
+
+Land:
+
+Nederland
+
+Rollen van deze organisatie:
+Inschrijver
+Winnaar van deze
+percelen:
+
+LOT-0000
+
+Informatie over een aankondiging
+Identiﬁcatiecode/versie
+van de aankondiging:
+
+782d5582-686b-4231-8b4f-1a8391d05019 - 01
+
+Type formulier:
+
+Resultaat
+
+Type aankondiging:
+
+Aankondiging van een gegunde opdracht of concessie – standaardregeling
+
+Verzenddatum van de
+aankondiging:
+
+15/04/2026 11:16 +02:00
+
+TN-561126 - 15 apr 2026
+
+Pagina 5 van 6
+
+--- page 6 ---
+Publicatie
+
+Talen waarin deze
+aankondiging oﬃcieel
+beschikbaar is:
+
+TN-561126 - 15 apr 2026
+
+Nederlands
+
+Pagina 6 van 6

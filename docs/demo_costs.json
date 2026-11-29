@@ -1,0 +1,44 @@
+{
+ "first_run": {
+  "check": {
+   "fresh": 7,
+   "cached": 0,
+   "tin": 6237,
+   "tout": 3591
+  },
+  "ocr": {
+   "fresh": 1,
+   "cached": 0,
+   "tin": 1595,
+   "tout": 1138
+  }
+ },
+ "second_run": {
+  "check": {
+   "fresh": 0,
+   "cached": 7,
+   "tin": 0,
+   "tout": 0
+  },
+  "ocr": {
+   "fresh": 0,
+   "cached": 1,
+   "tin": 0,
+   "tout": 0
+  }
+ },
+ "funnel": {
+  "documents": 10,
+  "signals": 30,
+  "passed": 29,
+  "ai_checked": 7
+ },
+ "signals_by_source": {
+  "ai-read page": 1,
+  "table": 15,
+  "text": 14
+ },
+ "strong_final_60": 13,
+ "min_conf": 35,
+ "top_pct": 50
+}

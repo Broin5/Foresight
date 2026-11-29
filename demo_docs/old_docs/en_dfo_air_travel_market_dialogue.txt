@@ -1,0 +1,130 @@
+Questions for the Market Dialogue
+Re-procurement of Framework Agreements for Air Travel by the Central Procurement Body of Norway (DFØ)
+
+The questions presented in this document outline the areas in which the Central Procurement Body of Norway (CPB of Norway) is seeking input as part of the ongoing market dialogue. This document will serve as a framework for the dialogue meetings with suppliers who express interest in participating.
+We also warmly welcome written contributions. These may be submitted via email to reise@dfo.no (mailto:reise@dfo.no) no later than June 20, 2025.
+Participation in the market dialogue is voluntary, and we sincerely appreciate all the input received from the market. While we do not expect all suppliers to respond to every question, any insights you are able to share will help inform our understanding and contribute to the development of agreements that are better aligned with the needs of all parties.
+
+Competition and Market
+ How would you describe the competition in the market, both domestically in Norway and internationally (from Norway to Europe and/or intercontinental)?
+ How important is the state's travel volume to your company?
+ How can the Central Procurement Body of Norway (CPB of Norway) ensure the best possible competition in this procurement?
+ How do through-tickets work in relation to contract prices?
+  o Which airlines do you offer through-tickets with?
+  o How do you load prices for through-tickets?
+
+ Do airlines have a system that allows bonus points earned from business travel to be credited to the organization?
+ Do airlines have a system that prevents bonus points earned from business travel from being used for private travel, including on international routes?
+ Do airlines define zones in the same way? (e.g., standard from IATA)
+
+Country	IATA-zone
+US, Canada, Brazil, Argentina, Chile, Mexico	Area 1
+UK, France, Germany, Italy, Spain, South-Africa, Egypt, Nigeria, Saudi-Arabia	Area 2
+India, China, Japan, Australia, New Zeland	Area 3
+
+ The CPB of Norway wishes to explore the possibility of implementing zone-based discounts, but we are as of now uncertain how to implement this in a suitable manner. If it is decided to use zone-based discounts, a unified zone structure would need to be established. What are your thoughts on this approach? Do you have suggestions for suitable zone classifications, in addition to the IATA classification?
+ Do you have any thoughts on potential competition-distorting factors that we should be aware of?
+ What risks do you foresee, and what do you consider to be the critical success factors for establishing a successful agreement?
+
+Supplier Capacity and Competence
+ What qualification requirements do you consider important for suppliers to be eligible to submit a tender in this procurement? (e.g., financial and economic standing, capacity, compliance with ethical standards, etc.).
+ Are the examples below appropriate qualification requirements? See examples below.
+Example of qualification requirements (technical and professional qualifications):
+[image not fully read]
+
+[object description]
+Et bilde som inneholder tekst, skjermbilde, Font, nummer
+
+KI-generert innhold kan være feil.
+[/object description]
+The example of technical and professional qualifications are included in the current agreement.
+
+Example of qualification requirements (social responsibility):
+
+Requirements	Documentation requirements
+The supplier must be capable of meeting the contractual requirements related to due diligence for responsible business conduct, as outlined in Annex 6A – Corporate Social Responsibility, section 1.\nThis means that the supplier has implemented measures and systems used in their operations to safeguard fundamental human rights and decent working conditions, as well as to prevent environmental damage and corruption.	The documentation must include:\nA publicly available governance document for the supplier’s own operations (Code of Conduct), approved by the board of directors. The content must, at a minimum, include a commitment to comply with the requirements set out in Annex 6A – Corporate Social Responsibility, section 1.
+
+The example of qualification requirements on social responsibility was not a qualification requirement in the current agreement.
+
+Award criteria
+ What quality-related award criteria do you consider most suitable for this procurement? Do you believe the current agreement’s quality award criteria are effective? If not, do you have suggestions for alternative quality award criteria? See example from the current agreement below:
+[image not fully read]
+
+[object description]
+Et bilde som inneholder tekst, skjermbilde, Font, nummer
+
+KI-generert innhold kan være feil.
+[/object description]
+[image not fully read]
+
+[object description]
+Et bilde som inneholder tekst, skjermbilde, Font, nummer
+
+KI-generert innhold kan være feil.
+[/object description]
+
+ Which award criteria do you believe would have the greatest environmental impact in this procurement? For example, more energy-efficient aircraft types available in the fleet, future investments in new or energy-efficient aircraft, etc.
+
+Pricing and Distribution Systems
+ In the current agreement, we apply discounts per booking class (letter code) across different cabin classes. This was done to enable comparison of offers. What are your thoughts on the current pricing model? Do you have suggestions for better or simpler approaches that still ensure comparability of offers?
+ Which requirements do you consider to be cost drivers?
+ What fees, surcharges, and charges are common in your industry, and what are their typical levels? For example, GDS fees/NDC fees, credit card surcharges, etc.
+ Would it be possible to provide a total price that includes all fees, surcharges, and additional costs? For example, distribution system fees (GDS, NDC, etc.), credit card surcharges, and so on.
+ Will all ancillary services be available for selection in the travel agency booking portals with listed prices? For example, baggage, seat reservation, etc.
+ Will you be able to upload all contract prices, including promotional fares, to the travel agency portals so they are accessible to government entities?
+ We would like access to all ticket types (e.g., Light, Standard, and Flex), but we are currently experiencing limited availability of certain ticket types in the travel agency portals. Additionally, we have received feedback regarding price discrepancies between airline websites and the tickets available through travel agency portals.
+  o Will all tickets displayed on your own website be made available through travel agencies?
+  o Will the ticket prices be the same in the travel agency as on your own website?
+  o Do you have any suggestions on how we can address the challenges related to ticket availability in travel agency portals and the price differences we are currently facing?
+
+ NDC:
+  o Do you currently use NDC, or do you plan to implement it in the near future?
+  o If yes, will travelers be able to make changes themselves? For example, add baggage, etc.?
+  o Are you in dialogue with travel agencies regarding the implementation of NDC?
+  o Is there anything else we should be aware of in relation to NDC?
+ Some government entities require the ability to change the default payment method from invoice to credit card for individual bookings. This need also applies to any additional services that incur costs, including changes, extra baggage, special baggage, and transport of dogs/weapons. Is this something you can accommodate for entities with such needs?
+ Is it possible to offer cheaper tickets, available for booking through travel agencies, if the traveler chooses to bring only under-seat cabin baggage?
+ Are there other factors that influence the pricing of your services?
+
+Security and Emergency Preparedness
+ Some government entities have specific security-related needs, such as the ability to add extra baggage, special baggage, travel with a service dog in the cabin, or require courier services. Is this something you can accommodate for entities with such needs?
+ Do you allow service weapons on board the aircraft?
+ Do you accept prisoner transport/deportees?
+ Some entities need to make name changes in connection with deportee/prisoner transport, as they may not have the names of escorts at the time of booking. Would you be able to accommodate entries such as “Escort/a”, “Escort/b”, with a name change to follow once the information is provided to the booking party?
+ Will data be processed within the EU, in Norway, or elsewhere?
+ Are there any other security or emergency preparedness considerations you believe we should include in the procurement?
+
+Contract
+ The CPB of Norway is committed to having balanced standard contract terms that apply to the national framework agreements, while also ensuring they are sufficiently tailored to each specific procurement. Do you have any input on the current contract and its annexes that could help create more balanced terms?
+ Are there any specific terms that should be considered for this procurement or for the industry in general?
+ The CPB of Norway is considering requirements related to sustainability and corporate social responsibility. The current contract includes requirements on wages, working conditions, and ethical standards. We are considering introducing requirements more specifically aimed at the supplier’s efforts to uphold labor rights and human rights through due diligence assessments. Would this be appropriate? If not, do you have suggestions for other ways to promote human rights and decent working conditions?
+ We are also considering including anti-corruption and environmental efforts as part of the due diligence requirements. Would this be appropriate?
+
+Sustainability (Environmental and Social Responsibility)
+ What do you consider to be the greatest risk of negative environmental and climate impact in this procurement? For example, greenhouse gas emissions during service delivery, or other factors?
+ Which climate and environmental measures do you consider most relevant?
+ Airlines use different calculation methods to measure emissions, making it difficult to compare data. Would you be willing to share raw data with the CPB of Norway for statistical reporting purposes? This could include fuel consumption per aircraft type, load factor, etc.
+ Which of your current efforts result in the greatest reduction of greenhouse gas emissions?
+ What routines do you have for conducting sustainability due diligence? Do you assess the risk of human rights and/or environmental violations and manage this risk? Are you subject to the Norwegian Transparency Act and the EU Corporate Sustainability Due Diligence Directive (CSDDD) and/or the EU Corporate Sustainability Reporting Directive (CSRD)?
+ Do you have policies/guidelines related to human and labor rights, the environment, and/or anti-corruption? If so, which ones?
+ What are the most significant risks of violations of human and labor rights in your value chain or in the delivery of the service?
+ Are there specific social sustainability requirements (e.g., wages and working conditions, human rights, ethical certifications, etc.) that are relevant or appropriate? Would it be relevant or appropriate to include these as qualification requirements, award criteria, specifications, and/or contract terms? If so, for what?
+ What routines do suppliers have for following up on wage and working condition requirements for their own employees and any subcontractors?
+ Do you use hired labor?
+ Would it be relevant or appropriate for an apprentice to work under this contract?
+ Which education programs or vocational training fields would be relevant for work under this contract?
+
+[header]
+[image not fully read]
+
+[object description]
+Et bilde som inneholder tekst, Font, skjermbilde, line
+
+Automatisk generert beskrivelse
+[/object description]
+		Date: 23.05.2025
+[/header]
+
+[footer]
+[page number]
+[/footer]

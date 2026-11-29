@@ -1,0 +1,1408 @@
+--- page 1 ---
+SPECYFIKACJA WARUNKÓW ZAMÓWIENIA
+w ramach po stępo wania o udzielen ie zamówienia p ubliczne go klas ycznego
+o wartości ró wnej lub przekracz ającej progi unijne, prowadz onego w trybie
+przetargu nieograniczonego (dalej jako „ SWZ”)
+
+NAZWA POSTĘPOWANIA:
+
+„Dostawa i instalacja wyposażenia technologicznego do tlenowego
+przetwarzania odpadów w systemie membranowym na terenie
+kompostowni w Bieruniu”
+(dalej jako „Postępowanie”)
+
+NR POSTĘPOWANIA: 02/03/2026
+42996500-9 EKRANY PRZESIEWOWE DO ODPADÓW
+42996600-0 URZĄDZENIA NATLENIAJĄCE
+42996800-2 ZŁOŻA OSADOWE
+42996900-3 URZĄDZENIA DO OBRÓBKI OSADÓW
+44174000-0 FOLIA
+19520000-7 PRODUKTY Z TWORZYW SZTUCZNYCH
+19240000-0 TKANINY SPECJALNE
+
+--- page 2 ---
+SPIS TREŚCI
+
+I. ROZDZIAŁ. ZAMAWIAJĄCY ............................................................................................................3
+II. ROZDZIAŁ. ADRES STRONY INTERNETOWEJ, NA KTÓREJ UDOSTĘPNIANE BĘDĄ
+ZMIANY I WYJAŚNIENIA TREŚCI SWZ ORAZ INNE DOKUMENTY ZAMÓWIENIA
+BEZPOŚREDNIO ZWIĄZANE Z POSTĘPOWANIEM O UDZIELENIE ZAMÓWIENIA.............3
+III. ROZDZIAŁ. TRYB UDZIELANIA ZAMÓWIENIA ........................................................................3
+IV. ROZDZIAŁ. OPIS PRZEDMIOTU ZAMÓWIENIA ......................................................................3
+V. ROZDZIAŁ. TERMIN WYKONANIA ZAMÓWIENIA ...................................................................6
+VI. ROZDZIAŁ. INFORMACJA O PRZEDMIOTOWYCH ŚRODKACH DOWODOWYCH ........6
+VII. ROZDZIAŁ. PODSTAWY WYKLUCZENIA Z POSTĘPOWANIA ...........................................6
+VIII. ROZDZIAŁ. INFORMACJA O WARUNKACH UDZIAŁU W POSTĘPOWANIU. ...............8
+IX. ROZDZIAŁ. WYKAZ PODMIOTOWYCH ŚRODKÓW DOWODOWYCH SKŁADANYCH
+PRZEZ WYKONAWCĘ.........................................................................................................................9
+X. ROZDZIAŁ. INFORMACJE O ŚRODKACH KOMUNIKACJI ELEKTRONICZNEJ, PRZY
+UZYCIU KTÓRYCH ZAMAWIAJĄCY BĘDZIE KOMUNIKOWAŁ SIĘ Z WYKONAWCAMI,
+ORAZ INFORMACJE O WYMAGANIACH TECHNICZNYCH I ORGANIZACYJNYCH
+SPORZĄDZANIA, WYSYŁANIA I ODBIERANIA KORESPONDENCJI ELEKTRONICZNEJ 12
+XI. ROZDZIAŁ. OSOBY UPRAWNIONE DO KOMUNIKOWANIA SIĘ Z WYKONAWCAMI.. 14
+XII. ROZDZIAŁ. TERMIN ZWIĄZANIA OFERTĄ .......................................................................... 14
+XIII. ROZDZIAŁ. OPIS SPOSOBU PRZYGOTOWYWANIA OFERTY ...................................... 15
+XIV. ROZDZIAŁ. WYMAGANIA DOTYCZĄCE WADIUM ............................................................ 15
+XV. ROZDZIAŁ. ZAWARTOŚĆ OFERTY – OFERTA WINNA ZAWIERAĆ: ................ BŁĄD! NIE
+ZDEFINIOWANO ZAKŁADKI.
+XVI. ROZDZIAŁ. SPOSÓB ORAZ TERMIN SKŁADANIA OFERT ............................................. 17
+XVII. ROZDZIAŁ. TERMIN OTWARCIA OFERT........................................................................... 17
+XVIII. ROZDZIAŁ. OPIS SPOSOBU OBLICZANIA CENY ........................................................... 17
+XIX. ROZDZIAŁ. OPIS KRYTERIÓW OCENY OFERT, KTÓRYMI ZAMAWIAJĄCY BĘDZIE
+SIĘ KIEROWAŁ PRZY WYBORZE OFERTY, WRAZ Z PODANIEM ZNACZENIA TYCH
+KRYTERIÓW I SPOSOBU OCENY OFERT.................................................................................. 18
+XX. ROZDZIAŁ. INFORMACJE O FORMALNOŚCIACH, JAKIE MUSZĄ ZOSTAĆ
+DOPEŁNIONE PO WYBORZE OFERTY W CELU ZAWARCIA UMOWY W SPRAWIE
+ZAMÓWIENIA PUBLICZNEGO ....................................................................................................... 20
+XXI. ROZDZIAŁ. ZABEZPIECZENIE NALEŻYTEGO WYKONANIA UMOWY ........................ 21
+XXII. ROZDZIAŁ. PROJEKTOWANE POSTANOWIENIA UMOWY W SPRAWIE
+ZAMÓWIENIA PUBLICZNEGO, KTÓRE ZOSTANĄ WPROWADZONE DO UMOWY W
+SPRAWIE ZAMÓWIENIA PUBLICZNEGO. ................................................................................... 22
+XXIII. ROZDZIAŁ. ŚRODKI OCHRONY PRAWNEJ..................................................................... 22
+XXIV. ROZDZIAŁ. OCHRONA DANYCH OSOBOWYCH ........................................................... 23
+XXV. ROZDZIAŁ. INFORMACJA NA TEMAT WSPÓLNEGO UBIEGANIA SIĘ
+WYKONAWCÓW O UDZIELENIE ZAMÓWIENIA ........................................................................ 24
+XXVI. ROZDZIAŁ. INFORMACJA NA TEMAT PODWYKONAWCÓW ..................................... 24
+XXVII. ROZDZIAŁ. KORZYSTANIE PRZEZ WYKONAWCĘ Z ZASOBÓW INNYCH
+PODMIOTÓW W CELU POTWIERDZENIA SPEŁNIANIA WARUNKÓW UDZIAŁU W
+POSTĘPOWANIU ....................................................................BŁĄD! NIE ZDEFINIOWANO ZAKŁADKI.
+XXVIII. ROZDZIAŁ. PROCEDURA SANACYJNA - SAMOOCZYSZCZENIE ........................... 25
+XXIX. ROZDZIAŁ. INFORMACJE DODATKOWE ........................................................................ 26
+
+STRONA 2 Z 26
+
+--- page 3 ---
+XXX. ROZDZIAŁ. ZAŁĄCZNIKI DO SWZ....................................................................................... 26
+I. ROZDZIAŁ. ZAMAWIAJĄCY
+
+Bieruńskie Przedsiębiorstwo Inżynierii Komunalnej Sp. z o.o. z siedzibą w Bieruniu
+(43-155), przy ul. Jagiełły 13, wpisana do rejestru przedsiębiorców KRS, prowadzonego przez
+Sąd Rejonowy Katowice – Wschód w Katowicach, VII Wydział Gospodarczy KRS pod nr KRS
+0000043684, NIP 6462386847, REGON 276238012, kapitał zakładowy w wysokości
+24.671.000,00 zł wpłacony w całości (dalej jako „Zamawiający”)
+Adres
+strony
+internetowej,
+na
+której
+będzie
+www.bpik.com.pl – link do postępowania (platformy):
+
+udostępnione
+
+Postępowanie:
+
+II. ROZDZIAŁ. ADRES STRONY INTERNETOWEJ, NA KTÓREJ UDOSTĘPNIANE BĘDĄ ZMIANY
+I WYJAŚNIENIA TREŚCI SWZ ORAZ INNE DOKUMENTY ZAMÓWIENIA BEZPOŚREDNIO ZWIĄZANE Z
+POSTĘPOWANIEM O UDZIELENIE ZAMÓWIENIA
+
+1. Postępowanie prowadzone jest w języku polskim, w formie elektronicznej,
+za pośrednictwem Platformy Zakupowej (zwanej dalej: Platformą Zakupową lub Platformą)
+dostępnej pod adresem https://platformazakupowa.pl/transakcja/1354011 - link
+do postępowania.
+2. Składanie ofert następuje za pośrednictwem platformy zakupowej dostępnej pod adresem
+internetowym: Profil Nabywcy – BPIK Sp. z o.o. (platformazakupowa.pl)
+3. Na stronie tej będą udostępniane SWZ, jej zmiany i wyjaśnienia treści oraz inne dokumenty
+zamówienia.
+4. Informacje dotyczące Postępowania objęte ustawowym wymogiem publikacji na stronie
+internetowej Zamawiającego będą udostępnione pod adresem: www.bpik.com.pl, gdzie jest
+zamieszczony link z dostępem do Platformy Zakupowej.
+III. ROZDZIAŁ. TRYB UDZIELANIA ZAMÓWIENIA
+
+1. Postępowanie prowadzone jest zgodnie z ustawą z dnia 11 września 2019 r. – Prawo
+zamówień publicznych (Dz. U. z 2024 r. poz. 1320 z późn. zm. – dalej „PZP”).
+2. Postępowanie prowadzone jest w trybie przetargu nieograniczonego z zastosowaniem
+przepisów PZP dotyczących zamówień, których wartość jest równa lub przekracza progi
+unijne.
+3. Zamawiający, zgodnie z art. 139 ust. 1 PZP, dokona najpierw badania i ceny ofert,
+a następnie dokona kwalifikacji podmiotowej Wykonawcy, którego oferta została najwyżej
+oceniona, w zakresie braku podstaw wykluczenia oraz spełniania warunków udziału
+w postępowaniu.
+4. W zakresie nieuregulowanym SWZ zastosowanie mają przepisy PZP oraz wydane na jej
+podstawie akty wykonawcze, a w sprawach nieuregulowanych przepisy ustawy z dnia
+23 kwietnia 1964 r. Kodeks cywilny (Dz. U. z 2025 r. poz. 1071 z późn. zm – dalej jako
+„KC”).
+IV. ROZDZIAŁ. OPIS PRZEDMIOTU ZAMÓWIENIA
+
+1. Nazwa zamówienia (dalej jako „Zamówienie”): Dostawa i instalacja wyposażenia
+technologicznego do tlenowego przetwarzania odpadów w systemie membranowym
+na terenie kompostowni w Bieruniu” (zgodnie z załącznikiem do SWZ)
+
+STRONA 3 Z 26
+
+--- page 4 ---
+Za równoważny system tlenowego przetwarzania odpadów biodegradowalnych
+Zamawiający uzna taki system, który opiera się na półprzepuszczalnych membranach,
+pozytywnym napowietrzaniu i systemie sterowania. Wyposażony będzie w technologia
+zamkniętych bioreaktorów spełniających wymagania BAT i przykrytych membraną.
+Przeznaczonym do kompostowania wszystkich odpadów biodegradowalnych
+/organicznych w tym osadów ściekowych i bioodpadów (zielone, kuchenne). System
+za pomocą kontrolowanego kompostowania winien być zdolny do przeprowadzenia
+procesów higienizacji (w okresie nie dłuższym niż 15 dni właściwego kompostowania) oraz
+stabilizacji organicznej materiału wejściowego. System powinien działać bez zraszania
+złoża odpadów i wyposażony w kanały zdolne do odprowadzania odcieków procesowych.
+Kompostowanie odpadów nie może trwać dłużej niż 50 i składać się z co najmniej dwóch
+faz (nie krótszych niż 20 dni, ale nie dłuższych niż 25 dni) w trakcie których odpad
+przerzucany jest jeden raz, po pierwszych trzech tygodniach a utrata masy podczas całego
+procesu to nie mniej niż 15% względem masy materiału wejściowego. System powinien
+mieć możliwość mieszania kompostowanego odpadu z materiałem strukturalnym,
+składającym się ze zrębków drewnianych o wielkości od 40 do 120 mm
+oraz rozdrobnionych wstępnie gałęzi różnego rodzaju. W efekcie zmieszania odpadu
+z materiałem strukturalnym w proporcji masowej 1:1 winna powstać mieszanka
+kompostowa gotowa do zasypania w boksach. Po zakończeniu procesu pod membranami
+mieszanka kompostowa winna podlegać procesowi przesiewania na sicie o oczku nie
+mniejszym niż 15 mm i nie większym niż 25 mm. Frakcja podsitowa winna być frakcją
+gotowego kompostu. Frakcja nadsitowa powinna być zdatna do wykorzystania jako
+element materiału strukturalnego w kolejnym procesie kompostowania. Poziom odzysku
+materiału strukturalnego nie powinien być mniejszy niż 70%. Uzyskany kompost
+powinien być zdatny do zbycia w obrocie gospodarczym.
+2. Określenie Zamówienia według Wspólnego Słownika Zamówień (CPV):
+42996500-9 Ekrany przesiewowe do odpadów
+42996600-0 Urządzenia natleniające
+42996800-2 Złoża osadowe
+42996900-3 Urządzenia do obróbki osadów
+44174000-0 – Folia
+19520000-7 – Produkty z tworzyw sztucznych
+19240000-0- tkaniny specjalne
+3. Określenie przedmiotu i zakresu Zamówienia:
+Przedmiotem Zamówienia jest dostawa i instalacja wyposażenia technologicznego do
+tlenowego przetwarzania odpadów w systemie membranowym na terenie kompostowni w
+Bieruniu wraz z przeprowadzeniem szkolenia dla personelu wyznaczonego przez
+Zamawiającego
+(maksymalnie
+10
+osób)
+oraz
+przeprowadzenie
+rozruchu
+technologicznego dostarczonego i zainstalowanego wyposażenia. Szczegółowy opis
+zamówienia znajduje się w załączniku do Specyfikacji Warunków Zamówienia Szczegółowy opis przedmiotu zamówienia.
+4. Przedmiotu Zamówienia nie podzielono na części. Postępowanie jest prowadzone
+w zakresie dostawy systemu przetwarzania odpadów, który stanowi integralną całość,
+podzielenie go na części jest nie możliwe ze względów technologicznych.
+5. Nie dopuszcza się złożenia oferty częściowej.
+6. Zamawiający wymaga odbycia wizji lokalnej.
+Na podstawie art. 131 ust. 2 PZP Zamawiający wyznacza w dniu 14.08.2026 r. o godz.
+10:00 na terenie Kompostowni w Bieruniu przy ul. Chemików 100 obowiązkową wizję
+
+STRONA 4 Z 26
+
+--- page 5 ---
+lokalną. Przedstawiciele proszeni są o stawienie po uprzednim kontakcie telefonicznym
+z Zamawiającym (kontakt do osoby przeprowadzającej wizję lokalną – Pan Jacek
+Krzyżowski nr tel. +48 885 662 012). Oferta Wykonawcy, który nie odbył wizji lokalnej
+zostanie odrzucona. Z przebiegu wizji lokalnej zostanie sporządzony listą obecności.
+7. Zamawiający zastrzega obowiązek osobistego wykonania przez Wykonawcę kluczowych
+zadań w zakresie dostawy technologii kompostowania, tj. instalację membran oraz
+automatyki dostarczanego wyposażenia technologicznego do tlenowego przetwarzania
+odpadów w systemie membranowym, przez co Zamawiający rozumie zestaw sond oraz
+zestaw komputerowy wchodzące w skład oferowanego przedmiotu zamówienia,
+a następnie przeprowadzenie rozruchów instalacji i szkolenie personelu Zamawiającego.
+W odniesieniu do kluczowych zadań zastrzeżonych do osobistego wykonania przez
+Wykonawcę, Wykonawca nie może powoływać się na zdolności podmiotu
+udostępniającego zasoby, na zasadach określonych w art. 118 ust. 1 ustawy Pzp, w celu
+wykazania spełniania warunków udziału w postępowaniu, o których mowa w Rozdziale VIII
+niniejszej SWZ. Z uwagi na powyższe w przypadku wspólnego ubiegania się Wykonawców
+o udzielenie zamówienia, Zamawiający wymaga, aby warunki określone w Rozdziale VIII
+niniejszej SWZ spełniał samodzielnie co najmniej jeden z tych Wykonawców.
+8. Wymagania związane z cyberbezpieczeństwem
+Ilekroć w Specyfikacji Warunków Zamówienia lub innych dokumentach zamówienia jest
+mowa o:
+1) rozporządzeniu 2019/881 – należy przez to rozumieć rozporządzenie Parlamentu
+Europejskiego i Rady (UE) 2019/881 z dnia 17 kwietnia 2019 r. w sprawie ENISA
+(Agencji
+Unii
+Europejskiej
+ds.
+Cyberbezpieczeństwa)
+oraz
+certyfikacji
+cyberbezpieczeństwa w zakresie technologii informacyjno-komunikacyjnych oraz
+uchylenia rozporządzenia (UE) nr 526/2013 (akt o cyberbezpieczeństwie)
+(Dz.U.UE.L.2019.151.15 z dnia 7 czerwca 2019),
+2) produkcie ICT – należy przez to rozumieć produkt ICT w rozumieniu art. 2 pkt 12
+rozporządzenia 2019/881, tj. element lub grupę elementów sieci lub systemów
+informatycznych,
+3) usłudze ICT – należy przez to rozumieć usługę ICT w rozumieniu art. 2 pkt 13
+rozporządzenia 2019/881, tj. usługę polegającą w pełni lub głównie na przekazywaniu,
+przechowywaniu, pobieraniu lub przetwarzaniu informacji za pośrednictwem sieci i
+systemów informatycznych,
+4) procesie ICT – należy przez to rozumieć proces ICT w rozumieniu art. 2 pkt 14
+rozporządzenia 2019/881, tj. zestaw czynności wykonywanych w celu projektowania,
+rozwijania, dostarczania lub utrzymywania produktów ICT lub usług ICT.
+Zamawiający informuje, że:
+1) oferta nie może obejmować produktów, usług lub procesów ICT wskazanych w
+rekomendacji, o której mowa w art. 33 ust. 4 ustawy z dnia 5 lipca 2018 r. o krajowym
+systemie cyberbezpieczeństwa (Dz.U. z 2026 poz. 20 i 252 z późn.zm.), stwierdzającej
+ich negatywny wpływ na podstawowy interes bezpieczeństwa państwa,
+2) oferta nie może obejmować produktów ICT, których typ został określony w decyzji w
+sprawie uznania dostawcy za dostawcę wysokiego ryzyka, o której mowa w art. 67b ust.
+15 ustawy z dnia 5 lipca 2018 r. o krajowym systemie cyberbezpieczeństwa, lub usług
+lub procesów ICT określonych w tej decyzji,
+3) zaoferowane świadczenie (w tym wszystkie produkty, usługi i procesy ICT
+wykorzystywane do realizacji zamówienia, zarówno jako elementy główne, jak i
+komponenty, elementy środowiska świadczenia usługi lub rozwiązania towarzyszące)
+nie może obejmować produktów, usług lub procesów ICT, o których mowa w pkt 1 i 2
+powyżej,
+4) niespełnienie wymagań określonych w pkt 1-3 powyżej skutkować będzie odrzuceniem
+oferty odpowiednio na podstawie art. 226 ust. 1 pkt 17 lub pkt 19 ustawy Prawo
+zamówień publicznych.
+
+STRONA 5 Z 26
+
+--- page 6 ---
+Każdy Wykonawca zobowiązany jest do złożenia wraz z ofertą oświadczenia
+potwierdzającego, że oferowany przedmiot zamówienia:
+1) nie obejmuje ani nie wykorzystuje produktów, usług lub procesów ICT, które zostały
+wskazane w rekomendacji, o której mowa w art. 33 ust. 4 ustawy z dnia 5 lipca 2018 r.
+o krajowym systemie cyberbezpieczeństwa, jako wywierających negatywny wpływ na
+podstawowy interes bezpieczeństwa państwa,
+2) nie obejmuje ani nie wykorzystuje produktów ICT, których typ został określony w decyzji
+w sprawie uznania dostawcy za dostawcę wysokiego ryzyka, wydanej na podstawie art.
+67b ust. 15 ustawy z dnia 5 lipca 2018 r. o krajowym systemie cyberbezpieczeństwa, lub
+usług lub procesów ICT określonych w tej decyzji,
+3) nie obejmuje produktów ICT zawierających elementy pochodzące od dostawców
+uznanych za dostawców wysokiego ryzyka, jeżeli elementy te stanowią część produktów
+ICT objętych decyzją, o której mowa w pkt 2 powyżej.
+V. ROZDZIAŁ. TERMIN WYKONANIA ZAMÓWIENIA
+
+Termin zrealizowania całości zamówienia wynosi 16 tygodni od dnia zawarcia umowy.
+Niniejszy termin stanowi termin maksymalny na wykonanie przedmiotu zamówienia. Termin
+realizacji zamówienia zostanie określony na podstawie oferty uznanej przez Zamawiającego
+za najkorzystniejszą.
+W ramach ww. terminu Zamawiający wskazuje następujące terminy pośrednie (dalej jako
+„Kamienie Milowe”) – Wykonawca powinien wskazać terminu Kamieni Milowych nr 1, nr 2,
+nr 3 uwzględniając globalny termin na wykonanie całości przedmiotu zamówienia wskazany
+w formularzu ofertowym.
+1) zakończenie etapu odbioru dostawy i montażu – w terminie do __ tygodni od dnia
+zawarcia Umowy;
+2) przeprowadzenie szkolenia dla personelu wyznaczonego przez Zamawiającego –
+w terminie do __ tygodni od dnia podpisania protokołu odbioru montażu;
+3) rozpoczęcie rozruchu technologicznego – w terminie do __ tygodni od dnia podpisania
+protokołu odbioru dostawy i montażu;
+4) zakończenie rozruchu technologicznego – zgodnie z wymogami technologicznymi, nie
+dłużej niż w ciągu 8 tygodni od dnia jego rozpoczęcia.
+VI. ROZDZIAŁ. INFORMACJA O PRZEDMIOTOWYCH ŚRODKACH DOWODOWYCH
+
+Zamawiający nie wymaga od Wykonawców złożenia przedmiotowych środków dowodowych.
+VII. ROZDZIAŁ. PODSTAWY WYKLUCZENIA Z POSTĘPOWANIA
+
+1. O udzielenie Zamówienia mogą ubiegać się wykonawcy, którzy nie podlegają wykluczeniu.
+2. Z postępowania o udzielenie Zamówienia Zamawiający wykluczy wykonawcę:
+1) będącego osobą fizyczną, którego prawomocnie skazano za przestępstwo:
+a) udziału w zorganizowanej grupie przestępczej albo związku mającym na celu
+popełnienie przestępstwa lub przestępstwa skarbowego, o którym mowa w art. 258
+Kodeksu karnego,
+b) handlu ludźmi, o którym mowa w art. 189a Kodeksu karnego,
+
+STRONA 6 Z 26
+
+--- page 7 ---
+c) o którym mowa w art. 228-230a, art. 250a Kodeksu karnego, w art. 46-48 ustawy z
+dnia 25 czerwca 2010 r. o sporcie lub w art. 54 ust. 1-4 ustawy z dnia 12 maja 2011
+r. o refundacji leków, środków spożywczych specjalnego przeznaczenia
+żywieniowego oraz wyrobów medycznych,
+d) finansowania przestępstwa o charakterze terrorystycznym, o którym mowa
+w art. 165a Kodeksu karnego, lub przestępstwo udaremniania lub utrudniania
+stwierdzenia przestępnego pochodzenia pieniędzy lub ukrywania ich pochodzenia,
+o którym mowa w art. 299 Kodeksu karnego,
+e) o charakterze terrorystycznym, o którym mowa w art. 115 § 20 Kodeksu karnego,
+lub mające na celu popełnienie tego przestępstwa,
+f) powierzenia wykonywania pracy małoletniemu cudzoziemcowi, o którym mowa
+w art. 9 ust. 2 ustawy z dnia 15 czerwca 2012 r. o skutkach powierzania
+wykonywania pracy cudzoziemcom przebywającym wbrew przepisom na
+terytorium Rzeczypospolitej Polskiej,
+g) przeciwko obrotowi gospodarczemu, o których mowa w art. 296–307 Kodeksu
+karnego, przestępstwo oszustwa, o którym mowa w art. 286 Kodeksu karnego,
+przestępstwo przeciwko wiarygodności dokumentów, o których mowa w art. 270–
+277d Kodeksu karnego, lub przestępstwo skarbowe,
+h) o którym mowa w art. 9 ust. 1 i 3 lub art. 10 ustawy z dnia 15 czerwca 2012 r.
+o skutkach powierzania wykonywania pracy cudzoziemcom przebywającym wbrew
+przepisom na terytorium Rzeczypospolitej Polskiej
+– lub za odpowiedni czyn zabroniony określony w przepisach prawa obcego;
+2) jeżeli urzędującego członka jego organu zarządzającego lub nadzorczego, wspólnika
+spółki w spółce jawnej lub partnerskiej albo komplementariusza w spółce
+komandytowej lub komandytowo-akcyjnej lub prokurenta prawomocnie skazano za
+przestępstwo, o którym mowa w pkt 1.1;
+3) wobec którego wydano prawomocny wyrok sądu lub ostateczną decyzję
+administracyjną o zaleganiu z uiszczeniem podatków, opłat lub składek na
+ubezpieczenie społeczne lub zdrowotne, chyba że wykonawca odpowiednio przed
+upływem terminu do składania wniosków o dopuszczenie do udziału w postępowaniu
+albo przed upływem terminu składania ofert dokonał płatności należnych podatków,
+opłat lub składek na ubezpieczenie społeczne lub zdrowotne wraz z odsetkami lub
+grzywnami lub zawarł wiążące porozumienie w sprawie spłaty tych należności;
+4) wobec którego prawomocnie orzeczono zakaz ubiegania się o zamówienia publiczne;
+5) jeżeli zamawiający może stwierdzić, na podstawie wiarygodnych przesłanek,
+że wykonawca zawarł z innymi wykonawcami porozumienie mające na celu zakłócenie
+konkurencji, w szczególności, jeżeli należąc do tej samej grupy kapitałowej w
+rozumieniu ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów,
+złożyli odrębne oferty, oferty częściowe lub wnioski o do-puszczenie do udziału w
+postępowaniu, chyba że wykażą, że przygotowali te oferty lub wnioski niezależnie od
+siebie;
+6) jeżeli, w przypadkach, o których mowa w art. 85 ust. 1, doszło do zakłócenia
+konkurencji wynikającego z wcześniejszego zaangażowania tego wykonawcy lub
+podmiotu, który należy z wykonawcą do tej samej grupy kapitałowej w rozumieniu
+ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów, chyba że
+spowodowane tym zakłócenie konkurencji może być wyeliminowane w inny sposób niż
+przez wykluczenie wykonawcy z udziału w postępowaniu o udzielenie zamówienia.
+3. Z postępowania o udzielenie zamówienia wyklucza się Wykonawcę w przypadkach,
+o których mowa w art. 7 ust. 1 ustawy z dnia 13 kwietnia 2022 r. o szczególnych
+rozwiązaniach w zakresie przeciwdziałania wspieraniu agresji na Ukrainę oraz służących
+ochronie bezpieczeństwa narodowego (Dz.U. z 2025 r., poz. 514). Do Wykonawcy
+podlegającego wykluczeniu w tym zakresie, stosuje się art. 7 ust. 3 wspomnianej ustawy.
+
+STRONA 7 Z 26
+
+--- page 8 ---
+4. Wykluczeniu z postępowania podlegają Wykonawcy, zgodnie z art. 5k Rozporządzenia
+Rady (UE) nr 833/2014 z dnia 31 lipca 2014 r. dotyczącego środków ograniczających
+w związku z działaniami Rosji destabilizującymi sytuację na Ukrainie, dodanym
+Rozporządzeniem Rady (UE) 2022/576 z dnia 8 kwietnia 2022 r. w sprawie zmiany
+rozporządzenia (UE) nr 833/2014 dotyczącego środków ograniczających w związku
+z działaniami Rosji destabilizującymi sytuację na Ukrainie (Dz. Urz. UE nr L 111 z 8
+kwietnia 2022 r. str. 1, z późn.zm.).
+5. Ponadto Zamawiający przewiduje wykluczenie Wykonawcy z udziału w niniejszym
+postępowaniu w oparciu o przesłanki wynikające z art. 109 ust. 1 pkt 4, 5 i 7 PZP, tj.
+z postępowania o udzielenie Zamówienia Zamawiający wykluczy wykonawcę:
+1) w stosunku, do którego otwarto likwidację, ogłoszono upadłość, którego aktywami
+zarządza likwidator lub sąd, zawarł układ z wierzycielami, którego działalność
+gospodarcza jest zawieszona albo znajduje się on w innej tego rodzaju sytuacji
+wynikającej z podobnej procedury przewidzianej w przepisach miejsca wszczęcia tej
+procedury.
+2) który w sposób zawiniony poważnie naruszył obowiązki zawodowe, co podważa jego
+uczciwość, w szczególności, gdy wykonawca w wyniku zamierzonego działania lub
+rażącego niedbalstwa nie wykonał lub nienależycie wykonał zamówienia, co
+Zamawiający jest w stanie wykazać za pomocą stosownych dowodów.
+3) który, z przyczyn leżących po jego stronie, w znacznym stopniu lub zakresie nie
+wykonał lub nienależycie wykonał albo długotrwale nienależycie wykonywał, istotne
+zobowiązanie wynikające z wcześniejszej umowy w sprawie zamówienia publicznego
+lub umowy koncesji, co doprowadziło do wypowiedzenia lub odstąpienia od umowy,
+odszkodowania, wykonania zastępczego lub realizacji uprawnień z tytułu rękojmi za
+wady.
+6. Wykluczenie Wykonawcy następuje z uwzględnieniem art. 111 PZP.
+VIII. ROZDZIAŁ. INFORMACJA O WARUNKACH UDZIAŁU W POSTĘPOWANIU.
+
+O zamówienie mogą ubiegać się Wykonawcy spełniający warunki udziału w postępowaniu,
+o których mowa w art. 112 ust. 2 ustawy PZP dotyczące:
+1) zdolności do występowania w obrocie gospodarczym (Zamawiający nie stawia wymagań
+w tym zakresie),
+2) uprawnień do prowadzenia określonej działalności gospodarczej lub zawodowej, o ile
+wynika to z odrębnych przepisów (Zamawiający nie stawia wymagań w tym zakresie),
+3) sytuacji ekonomicznej lub finansowej (Zamawiający nie stawia wymagań w tym zakresie),
+4) zdolności technicznej lub zawodowej:
+4.1) Zamawiający wymaga, aby Wykonawca wykonał w okresie ostatnich trzech lat przed
+upływem terminu składania ofert, a jeżeli okres prowadzenia działalności jest krótszy –
+w tym okresie, co najmniej:
+a) 2 dostawy membran do instalacji o minimalnej wydajności instalacji: 3 000 Mg/rok,
+gdzie stosowana jest technologia z wykorzystaniem laminatu półprzepuszczalnego,
+przylegającego bezpośrednio do odpadu stosowana w procesie przetwarzania
+biologicznego, przy czym przynajmniej jedna dostawa membrany w ilości 3 sztuk
+o wartości co najmniej 600 000,00 zł netto.
+Zamawiający wymaga, aby dostarczone do ww. instalacji membrany cechowały się
+parametrami technicznymi, nie gorszymi niż parametry wskazane w Szczegółowym Opisie
+Przedmiotu Zamówienia, stanowiącym załącznik do SWZ
+
+STRONA 8 Z 26
+
+--- page 9 ---
+Zamawiający wymaga, aby dostarczone do ww. instalacji membrany cechowały się
+parametrami technicznymi, nie gorszymi niż parametry wskazane w Szczegółowym Opisie
+Przedmiotu Zamówienia, stanowiącym załącznik do SWZ.
+Wykonawca jest zobowiązany do przedstawienia
+że wykazane dostawy zostały wykonana należycie.
+
+dokumentów
+
+potwierdzających,
+
+4.2) Zamawiający wymaga, aby Wykonawca skierował do realizacji zamówienia co najmniej
+1 osobę – pracownika wsparcia technicznego, która będzie wykonywała czynności
+w zakresie doradztwa i użytkowania technologii kompostowania oferowanej przez
+Wykonawcę z użyciem membran. Osoba ta musi posiadać min. 3 letnie doświadczenie
+w doradztwie i udzielaniu wsparcia technicznego w zakresie użytkowania rozwiązania
+oferowanego w niniejszym postępowaniu Zamawiającemu przez Wykonawcę z
+wykorzystaniem membran, o parametrach technicznych, nie gorszych niż w wskazane w
+Szczegółowym Opisie Przedmiotu Zamówienia, stanowiącym załącznik do niniejszej SWZ
+dostarczanych do instalacji opartych o laminat półprzepuszczalny, gdzie w trakcie procesu
+leży on bezpośrednio na przetwarzanym odpadzie. Doświadczenie powinno obejmować
+wykonywanie ww. czynności dla co najmniej dwóch instalacji o minimalnej wydajności 3
+000 Mg/rok, działających w oparciu o parametry, nie gorsze niż wskazane w Opisie
+Przedmiotu Zamówienia membrany (doświadczenie pracownika wsparcia technicznego
+stanowi kryterium oceny ofert wskazane w Rozdziale XV SWZ).
+IX. ROZDZIAŁ. WYKAZ PODMIOTOWYCH ŚRODKÓW DOWODOWYCH SKŁADANYCH PRZEZ
+WYKONAWCĘ
+
+1. Wykonawca zobowiązany jest złożyć wraz z ofertą oświadczenie (dwa odrębne)
+o niepodleganiu wykluczeniu, spełnianiu warunków udziału w postępowaniu,
+w zakresie wskazanym przez Zamawiającego, o których mowa w art. 125 ust. 1 PZP.
+Oświadczenia stanowią dowód potwierdzający brak podstaw wykluczenia Wykonawcy
+oraz spełniania przez niego warunków udziału w postępowaniu na dzień składania ofert,
+tymczasowo zastępujący wymagane przez Zamawiającego podmiotowe środki
+dowodowe, wskazane w SWZ.
+1) Pierwsze oświadczenie o niepodleganiu wykluczeniu na podstawie art. 5k
+Rozporządzenia Rady (UE) nr 833/2014 z dnia 31 lipca 2014 r. dotyczącego środków
+ograniczających w związku z działaniami Rosji destabilizującymi sytuację na Ukrainie,
+dodanym Rozporządzeniem Rady (UE) 2022/576 z dnia 8 kwietnia 2022 r. w sprawie
+zmiany rozporządzenia (UE) nr 833/2014 dotyczącego środków ograniczających w
+związku z działaniami Rosji destabilizującymi sytuację na Ukrainie (Dz. Urz. UE nr L
+111 z 8.04.2022 r. str. 1), z późn.zm oraz o niepodleganiu wykluczeniu na podstawie
+art. 7 ust. 1 ustawy z dnia 13 kwietnia 2022 r. o szczególnych rozwiązaniach w zakresie
+przeciwdziałania wspieraniu agresji na Ukrainę oraz służących ochronie
+bezpieczeństwa narodowego (tekst jednolity Dz.U. z 2025 r., poz. 514) – wzór takiego
+oświadczenia stanowi załącznik do SWZ.
+2) Drugie oświadczenie o niepodleganiu wykluczeniu, spełnianiu warunków udziału
+w postępowaniu składa się na formularzu jednolitego europejskiego dokumentu
+zamówienia, sporządzonym zgodnie ze wzorem standardowego formularza
+określonego w rozporządzeniu wykonawczym Komisji (UE) 2016/7 z dnia 5 stycznia
+2016 r. ustanawiającym standardowy formularz jednolitego europejskiego dokumentu
+zamówienia (dalej jako „JEDZ”).
+3) Wykaz zrealizowanych dostaw na poświadczenie spełniania warunku opisanego
+w puncie 4.1 rozdziału VIII SWZ
+4) Wykaz osób spełniających warunek opisany w punkcie nr 4.2 rozdziału VIII SWZ
+W celu potwierdzenia spełnienia kryterium Wykonawca zobowiązany jest wypełnić
+tabelę z wykazem instalacji, w których pracownik wsparcia technicznego pełnił
+doradztwo i udzielał wsparcia technicznego w zakresie użytkowania dostarczanych
+membran półprzepuszczalnych wraz z danymi umożliwiającymi ich weryfikację.
+
+STRONA 9 Z 26
+
+--- page 10 ---
+5) Zamawiający udostępnił oświadczenie „JEDZ” w formacie xml – załącznik nr 3 do SWZ.
+6) W celu wypełnienia formularza JEDZ utworzonego przez Zamawiającego, ponownego
+wykorzystania formularza JEDZ utworzonego wcześniej lub samodzielnego utworzenia
+nowego formularza JEDZ Wykonawca może skorzystać z elektronicznego narzędzia
+do wypełniania JEDZ dostępnego pod adresem http://espd.uzp.gov.pl.
+7) Po zaznaczeniu pola „Jestem wykonawcą” Wykonawca ma możliwość:
+a) zaimportowania otrzymanego formularza JEDZ/ESPD (załącznik nr 3 do SWZ),
+b) połączenia dwóch formularzy JEDZ/ESPD, tj. formularza przygotowanego przez
+Zamawiającego dla danego postępowania (załącznik nr 3 do SWZ) oraz formularza
+wykorzystanego we wcześniejszym postępowaniu,
+c) stworzenia nowego JEDZ/ESPD.
+8) Po wypełnieniu formularza Wykonawca tworzy dokument elektroniczny, korzystając
+z narzędzia ESPD lub innych dostępnych narzędzi lub oprogramowania, które
+umożliwiają wypełnienie JEDZ i utworzenie dokumentu w jednym z formatów,
+tj.: np. .pdf, .doc, .docx.
+9) W przypadku wspólnego ubiegania się o zamówienie przez wykonawców,
+oświadczenie, o których mowa w pkt 1 i 2 składa każdy z wykonawców. Oświadczenia
+te potwierdzają brak podstaw wykluczenia oraz spełnianie warunków udziału w
+Postępowaniu w zakresie, w jakim każdy z Wykonawców wykazuje spełnianie
+warunków udziału w Postępowaniu.
+10) W przypadku spółki cywilnej, oświadczenia, o których mowa w pkt 1 i 2 składa każdy
+ze wspólników spółki cywilnej.
+11) Wykonawca, w przypadku polegania na zdolnościach lub sytuacji podmiotów
+udostępniających zasoby, przedstawia także oświadczenia, o których mowa w pkt. 1
+i 2 podmiotu udostępniającego zasoby, potwierdzające brak podstaw wykluczenia
+tego podmiotu oraz spełnianie warunków udziału w postępowaniu, w zakresie, w
+jakim Wykonawca powołuje się na jego zasoby.
+12) Wykonawca może wykorzystać JEDZ złożony w odrębnym postępowaniu
+o udzielenie zamówienia, jeżeli potwierdzi, że informacje w nim zawarte pozostają
+prawidłowe.
+2. Zamawiający przed wyborem najkorzystniejszej oferty wezwie Wykonawcę, którego oferta
+została najwyżej oceniona, do złożenia w wyznaczonym terminie, nie krótszym niż 10 dni,
+aktualnych na dzień złożenia następujących podmiotowych środków dowodowych:
+1) Informacji z Krajowego Rejestru Karnego sporządzonej nie wcześniej niż 6 miesięcy
+przed jej złożeniem, w zakresie:
+1) wskazanym w Rozdziale VII ust. 1 pkt 1 i pkt 2 SWZ (art. 108 ust. 1 pkt 1 i 2 PZP),
+dotyczącej prawomocnego skazania za określone przestępstwa oraz
+2) wskazanym w Rozdziale VII ust. 2 pkt 4 SWZ (art. 108 ust. 1 pkt 4 PZP).
+2) Oświadczenia Wykonawcy w zakresie wskazanym w Rozdziale VII ust. 2 pkt 5 SWZ
+(art. 108 ust. 1 pkt 5 Pzp), o braku przynależności do tej samej grupy kapitałowej
+w rozumieniu ustawy z dnia 16 lutego 2007 r. o ochronie konkurencji i konsumentów
+z innym Wykonawcą, który złożył odrębną ofertę w postępowaniu, albo oświadczenie
+o przynależności do tej samej grupy kapitałowej wraz z dokumentami lub informacjami
+potwierdzającymi przygotowanie oferty niezależnie od innego Wykonawcy należącego
+do tej samej grupy kapitałowej. Oświadczenie Wykonawca może sporządzić zgodnie
+ze wzorem stanowiącym załącznik nr 4 do SWZ.
+3) Odpis lub informacja z Krajowego Rejestru Sądowego lub z Centralnej Ewidencji
+i Informacji o Działalności Gospodarczej, w zakresie art. 109 ust. 1 pkt 4 ustawy,
+sporządzonych nie wcześniej niż 3 miesiące przed jej złożeniem, jeżeli odrębne
+przepisy wymagają wpisu do rejestru lub ewidencji.
+4) Oświadczenia Wykonawcy, stanowiący załącznik nr 6 do SWZ, o aktualności
+informacji zawartych w oświadczeniu:
+a) JEDZ, w zakresie podstaw wykluczenia z postępowania, o których mowa
+w Rozdziale VII ust. 2 pkt 3 – 6 SWZ (art. 108 ust. 1 pkt 3-6 PZP);
+
+STRONA 10 Z 26
+
+--- page 11 ---
+b) o którym mowa w ust. 1 pkt 1, w zakresie podstaw wykluczenia z postępowania,
+o których mowa w Rozdziale VII ust. 1 pkt 1.7 - 1.8.
+5) Poświadczenia należytego wykonania zamówienia, na którego wykonanie
+
+Wykonawca powołał się w celu wykazania spełniania warunków
+opisanych w rozdziale VIII punkt 4.1 wystawionych przez podmiot na
+rzecz, którego realizowane było zamówienie, wskazanych w wykazie
+zrealizowanych dostaw, o którym mowa w w rozdziale 9 ust.1 pkt 3) SWZ
+6) Poświadczenia należytego wykonania czynności opisanych w punkcie 4.2
+rozdziału VIII SWZ, przez osobę wskazaną przez Wykonawcę w wykazie
+osób, o którym mowa w rozdziale 9 ust.1 pkt 4) SWZ, na których
+wykonanie przez wskazaną osobę Wykonawca powołał się w celu
+wykazania spełniania warunków opisanych w rozdziale VIII punkt 4.2
+wystawionego przez podmiot na rzecz, którego realizowane było
+zamówienie.
+3. W przypadku wspólnego ubiegania się o Zamówienie przez Wykonawców oświadczenia
+i dokumenty w zakresie ust. 2 składa każdy z Wykonawców wspólnie ubiegających się
+o zamówienie.
+4. W przypadku korzystania przez Wykonawcę z podmiotów udostępniających zasoby
+na warunkach określonych w art. 118 ust. 1 PZP oświadczenia i dokumenty w zakresie
+ust. 2 składa każdy z tych podmiotów (za wyjątkiem oświadczenia z ust. 2 pkt 2).
+5. Wykonawca, którego oferta zostanie najwyżej oceniona, w celu wykazania spełniania
+warunków udziału w postępowaniu (określonych przez Zamawiającego w rozdziale VIII
+SWZ), na podstawie art. 126 ust. 1 PZP zostanie wezwany do złożenia następujących
+podmiotowych środków dowodowych (aktualnych na dzień ich złożenia): nie dotyczy.
+6. Wykonawca, który ma siedzibę lub miejsce zamieszkania poza granicami Rzeczypospolitej
+Polskiej:
+1) zamiast informacji z Krajowego Rejestru Karnego, w zakresie określonym w art. 108
+ust. 1 pkt 1, 2 i 4 Pzp – składa informację z odpowiedniego rejestru, takiego jak rejestr
+sądowy, albo, w przypadku braku takiego rejestru, inny równoważny dokument wydany
+przez właściwy organ sądowy lub administracyjny kraju, w którym Wykonawca ma
+siedzibę lub miejsce zamieszkania ma osoba, której dotyczy informacja albo dokument.
+Dokument ten powinien być wystawiony nie wcześniej niż 6 miesięcy przed jej
+złożeniem.
+2) Jeżeli w kraju, w którym Wykonawca ma siedzibę lub miejsce zamieszkania ma osoba,
+której dotyczy informacja albo dokument nie wydaje się dokumentów, o których mowa
+powyżej, lub gdy dokumenty te nie odnoszą się do wszystkich przypadków, o którym
+mowa w art. 108 ust. 1 pkt 1, 2 i 4 PZP, zastępuje się je odpowiednio w całości lub w
+części dokumentem zawierającym odpowiednio oświadczenie Wykonawcy, ze
+wskazaniem osoby albo osób uprawnionych do jego reprezentacji, lub oświadczenie
+osoby, której dokument miał dotyczyć, złożone pod przysięgą, lub, jeżeli w kraju, w
+którym wykonawca ma siedzibę lub miejsce zamieszkania ma osoba, której dotyczy
+informacja albo dokument nie ma przepisów o oświadczeniu pod przysięgą, złożone
+przed organem sądowym lub administracyjnym, notariuszem, organem samorządu
+zawodowego lub gospodarczego, właściwym ze względu na siedzibę lub miejsce
+zamieszkania wykonawcy. Dokument ten powinien być wystawiony nie wcześniej niż
+6 miesięcy przed jej złożeniem.
+7. Wykonawca nie jest zobowiązany do złożenia podmiotowych środków dowodowych,
+które zamawiający posiada, jeżeli wykonawca wskaże te środki oraz potwierdzi
+ich prawidłowość i aktualność.
+8. W zakresie nieuregulowanym ustawą PZP lub SWZ do oświadczeń i dokumentów
+składanych przez Wykonawcę w postępowaniu zastosowanie mają w szczególności
+przepisy rozporządzenia Ministra Rozwoju Pracy i Technologii w sprawie podmiotowych
+środków dowodowych oraz innych dokumentów lub oświadczeń, jakich może żądać
+Zamawiający od Wykonawcy oraz Rozporządzenie Prezesa Rady Ministrów w sprawie
+
+STRONA 11 Z 26
+
+--- page 12 ---
+sposobu sporządzania i przekazywania informacji oraz środków komunikacji elektronicznej
+w postępowaniu o udzielenie zamówienia publicznego lub konkursie.
+X. ROZDZIAŁ. INFORMACJE O ŚRODKACH KOMUNIKACJI ELEKTRONICZNEJ, PRZY UZYCIU KTÓRYCH
+ZAMAWIAJĄCY BĘDZIE KOMUNIKOWAŁ SIĘ Z WYKONAWCAMI, ORAZ INFORMACJE O
+WYMAGANIACH TECHNICZNYCH I ORGANIZACYJNYCH SPORZĄDZANIA, WYSYŁANIA I ODBIERANIA
+KORESPONDENCJI ELEKTRONICZNEJ
+
+1. Wszelkie pytania należy przesyłać poprze Platformę Zakupową Open Nexus.
+2. Postępowanie prowadzone jest w języku polskim w formie elektronicznej za
+pośrednictwem platformazakupowa.pl
+3. W celu skrócenia czasu udzielenia odpowiedzi na pytania preferuje się, aby komunikacja
+między Zamawiającym a wykonawcami, w tym wszelkie oświadczenia, wnioski,
+zawiadomienia oraz informacje, przekazywane są w formie elektronicznej
+za pośrednictwem
+platformazakupowa.pl
+i
+formularza
+„Wyślij
+wiadomość
+do zamawiającego”.
+4. Za datę przekazania (wpływu) oświadczeń, wniosków, zawiadomień oraz informacji
+przyjmuje się datę ich przesłania za pośrednictwem platformazakupowa.pl poprzez
+kliknięcie przycisku „Wyślij wiadomość do zamawiającego” po których pojawi się
+komunikat, że wiadomość została wysłana do zamawiającego.
+5. Zamawiający będzie przekazywał wykonawcom informacje w formie elektronicznej
+za pośrednictwem platformazakupowa.pl. Informacje dotyczące odpowiedzi na pytania,
+zmiany specyfikacji, zmiany terminu składania i otwarcia ofert Zamawiający będzie
+zamieszczał na platformie w sekcji “Komunikaty”. Korespondencja, której zgodnie
+z obowiązującymi przepisami adresatem jest konkretny wykonawca, będzie przekazywana
+w formie elektronicznej za pośrednictwem platformazakupowa.pl do konkretnego
+wykonawcy.
+6. Wykonawca jako podmiot profesjonalny ma obowiązek sprawdzania komunikatów
+i wiadomości bezpośrednio na platformazakupowa.pl przesłanych przez Zamawiającego,
+gdyż system powiadomień może ulec awarii lub powiadomienie może trafić do folderu
+SPAM.
+7. Zamawiający, zgodnie z Rozporządzeniem Prezesa Rady Ministrów z dnia 30 grudnia
+2020 r. w sprawie sposobu sporządzania i przekazywania informacji oraz wymagań
+technicznych dla dokumentów elektronicznych oraz środków komunikacji elektronicznej w
+postępowaniu o udzielenie zamówienia publicznego lub konkursie (Dz. U. z 2020 r. poz.
+2452), określa niezbędne wymagania sprzętowo - aplikacyjne umożliwiające pracę
+na platformazakupowa.pl, tj.:
+1) stały dostęp do sieci Internet o gwarantowanej przepustowości nie mniejszej niż 512
+kb/s;
+2) komputer klasy PC lub MAC o następującej konfiguracji: pamięć min. 2 GB Ram,
+procesor Intel IV 2 GHZ lub jego nowsza wersja, jeden z systemów operacyjnych - MS
+Windows 7, Mac Os x 10 4, Linux, lub ich nowsze wersje, zainstalowana dowolna
+przeglądarka internetowa, w przypadku Internet Explorer minimalnie wersja 10 0.,
+włączona obsługa JavaScript, zainstalowany program Adobe Acrobat Reader lub inny
+obsługujący format plików .pdf;
+3) Platformazakupowa.pl działa według standardu przyjętego w komunikacji sieciowej kodowanie UTF8;
+4) Oznaczenie czasu odbioru danych przez platformę zakupową stanowi datę oraz
+
+STRONA 12 Z 26
+
+--- page 13 ---
+dokładny czas (hh:mm:ss) generowany wg. czasu lokalnego serwera
+synchronizowanego z zegarem Głównego Urzędu Miar.
+8. Wykonawca, przystępując do Postępowania akceptuje warunki korzystania
+z platformazakupowa.pl określone w Regulaminie zamieszczonym na stronie internetowej
+pod linkiem w zakładce „Regulamin" oraz uznaje go za wiążący, zapoznał i stosuje się do
+Instrukcji składania ofert/wniosków.
+9. Zamawiający nie ponosi odpowiedzialności za złożenie oferty w sposób niezgodny
+z Instrukcją korzystania z platformazakupowa.pl, w szczególności za sytuację, gdy
+Zamawiający zapozna się z treścią oferty przed upływem terminu składania ofert (np.
+złożenie oferty w zakładce „Wyślij wiadomość do zamawiającego”). Taka oferta zostanie
+uznana przez Zamawiającego za ofertę handlową i nie będzie brana pod uwagę
+w Postępowaniu, ponieważ nie został spełniony obowiązek narzucony w art. 221 PZP.
+10. Zamawiający informuje, że instrukcje korzystania z platformazakupowa.pl dotyczące
+w szczególności logowania, składania wniosków o wyjaśnienie treści SWZ, składania ofert
+oraz innych czynności podejmowanych w niniejszym postępowaniu przy użyciu
+platformazakupowa.pl znajdują się w zakładce „Instrukcje dla Wykonawców" na stronie
+internetowej pod adresem: https://platformazakupowa.pl/strona/45-instrukcje.
+11. Wykonawca może zwrócić się do Zamawiającego z wnioskiem o wyjaśnienie treść SWZ.
+12. Zamawiający jest obowiązany udzielić wyjaśnień niezwłocznie, jednak nie później niż na 6
+dni przed upływem terminu składania odpowiednio ofert, pod warunkiem, że wniosek o
+wyjaśnienie treści SWZ wpłynął do zamawiającego nie później niż na 14 dni przed
+upływem terminu składania ofert.
+13. Jeżeli zamawiający nie udzieli wyjaśnień w terminie, o którym mowa w ust. 12, przedłuża
+termin składania ofert o czas niezbędny do zapoznania się wszystkich zainteresowanych
+wykonawców z wyjaśnieniami niezbędnymi do należytego przygotowania i złożenia ofert.
+W przypadku, gdy wniosek o wyjaśnienie treści SWZ nie wpłynął w terminie, o którym
+mowa w ust. 12, Zamawiający nie ma obowiązku udzielania wyjaśnień SWZ oraz
+obowiązku przedłużenia terminu składania ofert.
+14. Przedłużenie terminu składania ofert, o których mowa w ust. 13, nie wpływa na bieg
+terminu składania wniosku o wyjaśnienie treści SWZ.
+15. Formaty plików wykorzystywanych przez wykonawców powinny być zgodne
+z Obwieszczeniem Prezesa Rady Ministrów z dnia 9 listopada 2017 r. w sprawie
+ogłoszenia jednolitego tekstu rozporządzenia Rady Ministrów w sprawie Krajowych Ram
+Interoperacyjności, minimalnych wymagań dla rejestrów publicznych i wymiany informacji
+w postaci elektronicznej oraz minimalnych wymagań dla systemów teleinformatycznych.
+16. Zamawiający rekomenduje wykorzystanie formatów: .pdf .doc .xls .jpg (.jpeg)
+ze szczególnym wskazaniem na .pdf.
+17. W celu ewentualnej kompresji danych Zamawiający rekomenduje wykorzystanie jednego
+z formatów:
+1) -.zip;
+2) -.7Z;
+18. Wśród formatów powszechnych a NIE występujących w rozporządzeniu występują: .rar,
+.gif, bmp, .numbers, .pages. Dokumenty złożone w takich plikach zostaną uznane
+za złożone nieskutecznie.
+19. Każdy załączany plik zawierający dokumenty, oświadczenia lub pełnomocnictwa
+musi być uprzednio podpisany podpisami kwalifikowanymi przez upoważnione
+osoby reprezentujące odpowiednio Wykonawcę, współkonsorcjanta, podmiot trzeci
+lub podwykonawców.
+
+STRONA 13 Z 26
+
+--- page 14 ---
+20. W zależności od formatu kwalifikowanego podpisu (PAdES, XAdES) i jego typu
+(zewnętrzny, wewnętrzny) Wykonawca dołącza do Platformy Zakupowej uprzednio
+podpisane dokumenty wraz z wygenerowanym plikiem podpisu (typ zewnętrzny) lub
+dokument z wszytym podpisem (typ wewnętrzny).
+21. Ze względu na niskie ryzyko naruszenia integralności pliku oraz łatwiejszą weryfikację
+podpisu, Zamawiający zaleca, w miarę możliwości, przekonwertowanie plików
+składających się na ofertę na format .pdf i opatrzenie ich podpisem kwalifikowanym
+PAdES.
+22. Pliki w innych formatach niż PDF zaleca się opatrzyć zewnętrznym podpisem XAdES.
+Wykonawca powinien pamiętać, aby plik z podpisem przekazywać łącznie z dokumentem
+podpisywanym.
+23. Zamawiający zaleca, aby w przypadku podpisywania pliku przez kilka osób, stosować
+podpisy tego samego rodzaju.
+24. Zamawiający zaleca, aby Wykonawca z odpowiednim wyprzedzeniem przetestował
+możliwość prawidłowego wykorzystania wybranej metody podpisania plików oferty.
+25. Zamawiający zaleca, aby komunikacja z wykonawcami odbywała się tylko na Platformie
+za pośrednictwem formularza “Wyślij wiadomość do zamawiającego”, nie
+za pośrednictwem adresu email.
+26. Osobą składającą ofertę powinna być osoba kontaktowa podawana w dokumentacji.
+27. Ofertę należy przygotować z należytą starannością dla podmiotu ubiegającego się
+o udzielenie zamówienia publicznego i zachowaniem odpowiedniego odstępu czasu
+do zakończenia przyjmowania ofert/wniosków.
+28. Podczas podpisywania plików Zamawiający zaleca stosowanie algorytmu skrótu SHA2
+zamiast SHA1.
+29. Jeśli wykonawca kompresuje dokumenty, np. w formie pliku ZIP, Zamawiający zaleca
+wcześniejsze podpisanie każdego ze skompresowanych plików.
+30. Zamawiający zaleca wykorzystanie podpisu z kwalifikowanym znacznikiem czasu.
+31. Zamawiający zaleca, aby nie wprowadzać jakichkolwiek zmian w plikach po podpisaniu ich
+podpisem kwalifikowanym. Może to skutkować naruszeniem integralności plików co
+równoważne będzie z koniecznością odrzucenia oferty w postępowaniu.
+XI. ROZDZIAŁ. OSOBY UPRAWNIONE DO KOMUNIKOWANIA SIĘ Z WYKONAWCAMI
+
+Osobą uprawnioną do kontaktu z Wykonawcami jest Pan Jacek Krzyżowski (nr tel.
++48 885 662 012)
+Zamawiający dopuszcza sposób komunikowania się z Wykonawcą za pośrednictwem poczty
+elektronicznej na adres email: zakupy@bpik.com.pl z zastrzeżeniem postanowień Rozdziału
+XIII.
+XII. ROZDZIAŁ. TERMIN ZWIĄZANIA OFERTĄ
+
+1. Wykonawca związany jest ofertą do dnia 13.12.2026 r.
+2. Pierwszym dniem terminu związania ofertą jest dzień, w którym upływa termin składania
+ofert.
+
+STRONA 14 Z 26
+
+--- page 15 ---
+XIII. ROZDZIAŁ. OPIS SPOSOBU PRZYGOTOWYWANIA OFERTY
+
+1. Oferta, wniosek oraz przedmiotowe środki dowodowe (jeżeli były wymagane) składane
+elektronicznie muszą zostać podpisane kwalifikowanym podpisem elektronicznym.
+2. Poświadczenia za zgodność z oryginałem dokonuje odpowiednio wykonawca, podmiot, na
+którego zdolnościach lub sytuacji polega wykonawca, wykonawcy wspólnie ubiegający się
+o udzielenie zamówienia publicznego albo podwykonawca, w zakresie dokumentów, które
+każdego z nich dotyczą. Poprzez oryginał należy rozumieć dokument podpisany
+kwalifikowanym podpisem elektronicznym lub podpisem zaufanym lub podpisem
+osobistym przez osobę/osoby upoważnioną/upoważnione. Poświadczenie za zgodność z
+oryginałem następuje w formie elektronicznej podpisane kwalifikowanym podpisem
+elektronicznym.
+3. Oferta powinna być:
+1) sporządzona na podstawie załączników niniejszej SWZ w języku polskim;
+2) złożona przy użyciu środków komunikacji elektronicznej tzn. za pośrednictwem
+platformazakupowa.pl;
+3) podpisana kwalifikowanym podpisem elektronicznym.
+4. Podpisy kwalifikowane wykorzystywane przez wykonawców do podpisywania wszelkich
+plików muszą spełniać Rozporządzenie Parlamentu Europejskiego i Rady w sprawie
+identyfikacji elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na
+rynku wewnętrznym (eIDAS) (UE) nr 910/2014.
+5. W przypadku wykorzystania formatu podpisu XAdES zewnętrzny. Zamawiający wymaga
+dołączenia odpowiedniej ilości plików tj. podpisywanych plików z danymi oraz plików
+podpisu w formacie XAdES.
+6. Zgodnie z art. 18 ust. 3 PZP, nie ujawnia się informacji stanowiących tajemnicę
+przedsiębiorstwa, w rozumieniu przepisów o zwalczaniu nieuczciwej konkurencji. Jeżeli
+wykonawca, nie później niż w terminie składania ofert, w sposób niebudzący wątpliwości
+zastrzegł, że nie mogą być one udostępniane oraz wykazał, załączając stosowne
+wyjaśnienia, iż zastrzeżone informacje stanowią tajemnicę przedsiębiorstwa. Na platformie
+w formularzu składania oferty znajduje się miejsce wyznaczone do dołączenia części
+oferty stanowiącej tajemnicę przedsiębiorstwa.
+7. Wykonawca, za pośrednictwem platformazakupowa.pl może przed upływem terminu
+do składania ofert zmienić lub wycofać ofertę. Sposób dokonywania zmiany lub wycofania
+oferty zamieszczono w instrukcji zamieszczonej na stronie internetowej pod adresem:
+https://platformazakupowa.pl/strona/45-instrukcje
+8. Zgodnie z definicją dokumentu elektronicznego z art. 3 ust. 2 ustawy z dnia 17 lutego 2005
+r. o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz. U. z 2025
+r. poz. 1703 z późn. zm.), opatrzenie pliku zawierającego skompresowane dane
+kwalifikowanym podpisem elektronicznym jest jednoznaczne z podpisaniem oryginału
+dokumentu, z wyjątkiem kopii poświadczonych odpowiednio przez innego wykonawcę
+ubiegającego się wspólnie z nim o udzielenie zamówienia, przez podmiot, na którego
+zdolnościach lub sytuacji polega wykonawca, albo przez podwykonawcę.
+9. Maksymalny rozmiar jednego pliku przesyłanego za pośrednictwem dedykowanych
+formularzy do: złożenia, zmiany, wycofania oferty wynosi 150 MB natomiast przy
+komunikacji wielkość pliku to maksymalnie 500 MB.
+XIV. ROZDZIAŁ. WYMAGANIA DOTYCZĄCE WADIUM
+
+1. Zamawiający zgodnie z art. 97 ustawy Pzp wymaga wniesienia wadium do niniejszego
+
+STRONA 15 Z 26
+
+--- page 16 ---
+postępowania.
+2. Wadium wnosi się przed upływem terminu składania ofert i utrzymuje nieprzerwanie do dnia
+upływu terminu związania ofertą.
+3. Wadium na realizację przedmiotu zamówienia wynosi 30 000 zł (słownie: trzydzieści tysięcy
+złotych);:
+4. Wadium może być wnoszone w jednej lub kilku następujących formach:
+1) pieniądzu;
+2) gwarancjach bankowych;
+3) gwarancjach ubezpieczeniowych;
+4) poręczeniach udzielanych przez podmioty, o których mowa w art. 6b ust. 5 pkt 2 ustawy z
+dnia 9 listopada 2000 r. o utworzeniu Polskiej Agencji Rozwoju Przedsiębiorczości.
+5. W przypadku wnoszenia wadium w pieniądzu obliczoną kwotę należy wpłacić przelewem
+na rachunek bankowy Zamawiającego prowadzony przez PKO BP S.A. pod nr 24 1020
+2528 0000 0702 0015 4096. Dowód wniesienia wadium w pieniądzu musi zawierać
+w rubryce „tytułem” sformułowanie ze zwrotem „Wadium Dostawa i instalacja
+wyposażenia technologicznego do tlenowego przetwarzania odpadów w systemie
+membranowym na terenie kompostowni w Bieruniu”.
+6. W przypadku wnoszenia wadium w pozostałych dopuszczalnych formach określonych
+w ppkt. 4 oryginał dokumentu wniesienia wadium należy dołączyć do oferty w postaci
+elektronicznej.
+7. Złożone poręczenie lub gwarancja muszą zawierać w swojej treści zobowiązanie zgodne
+z art. 98 ust. 6 ustawy Pzp.
+8. Nie wniesienie wadium w wymaganym terminie oraz w wymaganej wysokości i formie
+skutkuje odrzuceniem oferty z postępowania.
+9. Zamawiający zwraca wadium niezwłocznie, nie później jednak niż w terminie 7 dni od dnia
+wystąpienia jednej z okoliczności:
+1) upływu terminu związania ofertą;
+2) zawarcia umowy w sprawie zamówienia publicznego;
+3) unieważnienia postępowania o udzielenie zamówienia, z wyjątkiem sytuacji, gdy nie
+zostało rozstrzygnięte odwołanie na czynność unieważnienia albo nie upłynął termin do
+jego wniesienia.
+10. Zamawiający, niezwłocznie, nie później jednak niż w terminie 7 dni od dnia złożenia
+wniosku, zwraca wadium Wykonawcy:
+1) który wycofał ofertę przed upływem terminu składania ofert;
+2) którego oferta została odrzucona;
+3) po wyborze najkorzystniejszej oferty, z wyjątkiem Wykonawcy, którego oferta została
+wybrana jako najkorzystniejsza;
+4) po unieważnieniu postępowania, w przypadku gdy nie zostało rozstrzygnięte odwołanie
+na czynność unieważnienia albo nie upłynął termin do jego wniesienia.
+11. Złożenie wniosku o zwrot wadium, powoduje rozwiązanie stosunku prawnego z
+Wykonawcą wraz z utratą przez niego prawa do korzystania ze środków ochrony prawnej,
+o których mowa w dziale IX ustawy Pzp.
+12. Zamawiający zwraca wadium wniesione w pieniądzu wraz z odsetkami wynikającymi z
+umowy rachunku bankowego, na którym było ono przechowywane, pomniejszone o
+
+STRONA 16 Z 26
+
+--- page 17 ---
+koszty prowadzenia rachunku bankowego oraz prowizji bankowej za przelew pieniędzy
+na rachunek bankowy wskazany przez Wykonawcę.
+13. Zamawiający zwraca wadium wniesione w innej formie niż w pieniądzu poprzez złożenie
+gwarantowi lub poręczycielowi oświadczenia o zwolnieniu wadium.
+14. Zamawiający zatrzymuje wadium wraz z odsetkami, a w przypadku wadium wniesionego
+w formie gwarancji lub poręczenia, o których mowa w art. 97 ust. 7 pkt 2–4 ustawy Pzp,
+występuje odpowiednio do gwaranta lub poręczyciela z żądaniem zapłaty wadium, jeżeli:
+1) Wykonawca w odpowiedzi na wezwanie, o którym mowa w art. 107 ust. 2 lub art. 128
+ust. 1 ustawy Pzp, z przyczyn leżących po jego stronie, nie złożył podmiotowych
+środków dowodowych lub przedmiotowych środków dowodowych potwierdzających
+okoliczności, o których mowa w art. 57 lub art. 106 ust. 1 ustawy Pzp, oświadczenia,
+o którym mowa w art. 125 ust. 1 ustawy Pzp, innych dokumentów lub oświadczeń lub
+nie wyraził zgody na poprawienie omyłki, o której mowa w art. 223 ust. 2 pkt 3 ustawy
+Pzp, co spowodowało brak możliwości wybrania oferty złożonej przez Wykonawcę
+jako najkorzystniejszej;
+2) Wykonawca, którego oferta została wybrana:
+a) odmówił podpisania umowy w sprawie zamówienia publicznego na warunkach
+określonych w ofercie,
+b) nie wniósł wymaganego zabezpieczenia należytego wykonania umowy;
+
+3) zawarcie umowy w sprawie zamówienia publicznego stało się niemożliwe z przyczyn
+leżących po stronie Wykonawcy, którego oferta została wybrana.
+XVI. ROZDZIAŁ. SPOSÓB ORAZ TERMIN SKŁADANIA OFERT
+
+1. Ofertę należy przesłać za pośrednictwem Platformy Zakupowej dostępnej pod adresem:
+https://platformazakupowa.pl/transakcja/1354011 w terminie do dnia 15.09.2026 r.
+do godziny 10:00:00.
+2. Ofertę należy sporządzić zgodnie z wymaganiami Rozdziału XIII.
+XVII. ROZDZIAŁ. TERMIN OTWARCIA OFERT
+
+1. Otwarcie ofert nastąpi poprzez ich odszyfrowanie za pośrednictwem Platformy Zakupowej
+w dniu 15.09.2026 r. o godz. 10:10:00
+2. W przypadku awarii systemu teleinformatycznego, która spowoduje brak możliwości
+otwarcia ofert w terminie określonym przez Zamawiającego, otwarcie ofert nastąpi
+niezwłocznie po usunięciu awarii.
+3. Zamawiający poinformuje o zmianie terminu otwarcia ofert na stronie internetowej
+prowadzonego postępowania.
+4. Zamawiający, najpóźniej przed otwarciem ofert, udostępni na stronie internetowej
+prowadzonego postępowania informację o kwocie, jaką zamierza przeznaczyć
+na sfinansowanie zamówienia.
+5. Informacja z otwarcia zgodnie z art. 222 ust. 5 PZP opublikowana zostanie na Platformie
+Zakupowej
+XVIII. ROZDZIAŁ. OPIS SPOSOBU OBLICZANIA CENY
+
+1. Pod pojęciem ceny Zamawiający rozumie cenę w rozumieniu art. 3 ust. 1 pkt 1 i ust. 2
+ustawy z dnia 9 maja 2014 r. o informowaniu o cenach towarów i usług (Dz. U. poz. 2023
+r. poz. 168).
+
+STRONA 17 Z 26
+
+--- page 18 ---
+2. Cena winna obejmować wszystkie koszty i składniki związane z wykonaniem Zamówienia
+i uwzględniać cały zakres przedmiotu Zamówienia.
+3. Jeżeli zostanie złożona oferta, której wybór prowadziłby do powstania u Zamawiającego
+obowiązku podatkowego zgodnie z ustawą z dnia 11 marca 2004 r. o podatku od towarów
+i usług, dla celów zastosowania kryterium ceny lub kosztu zamawiający dolicza do
+przedstawionej w tej ofercie ceny kwotę podatku od towarów i usług, którą miałby
+obowiązek rozliczyć. W ofercie takiej wykonawca ma obowiązek:
+1) poinformowania Zamawiającego, że wybór jego oferty będzie prowadził do powstania
+u zamawiającego obowiązku podatkowego;
+2) wskazania nazwy (rodzaju) towaru lub usługi, których dostawa lub świadczenie będą
+prowadziły do powstania obowiązku podatkowego;
+3) wskazania wartości towaru lub usługi objętego obowiązkiem podatkowym
+zamawiającego, bez kwoty podatku;
+4) wskazania stawki podatku od towarów i usług, która zgodnie z wiedzą wykonawcy,
+będzie miała zastosowanie.
+XIX. ROZDZIAŁ. OPIS KRYTERIÓW OCENY OFERT, KTÓRYMI ZAMAWIAJĄCY BĘDZIE SIĘ KIEROWAŁ PRZY
+WYBORZE OFERTY, WRAZ Z PODANIEM ZNACZENIA TYCH KRYTERIÓW I SPOSOBU OCENY OFERT.
+
+1. Wybór oferty najkorzystniejszej zostanie dokonany według następujących kryteriów oceny
+ofert – Za ofertę najkorzystniejszą zostanie uznana oferta zawierająca
+najkorzystniejszy bilans punktów w kryteriach:
+1) Cena oferty brutto - 60 pkt.
+2) Doświadczenie pracownika wsparcia technicznego - 20 pkt.
+3) Termin dostawy - 20 pkt.
+2. Oferty będą oceniane metodą punktową w skali 100 pkt.
+3. Zasady oceny ofert w poszczególnych kryteriach.
+4. Kryterium "Cena" będzie rozpatrywane na podstawie ceny brutto za wykonanie
+Przedmiotu zamówienia, podanej przez Wykonawcę w formularzu Oferty.
+Zamawiający przyzna punkty wg następującego wzoru:
+C min
+C = ---------- x 60 = …........... pkt
+Co
+gdzie:
+C min - cena brutto oferty najtańszej
+Co
+
+- cena brutto oferty ocenianej
+
+Cena musi być wyrażona w złotych polskich (PLN), z dokładnością do dwóch miejsc po
+przecinku.
+5. „Doświadczenie pracownika wsparcia technicznego” – 20 pkt.
+W ramach kryterium „Doświadczenie pracownika wsparcia technicznego”, Zamawiający
+przyzna maksymalnie 20 punktów.
+Ocena będzie dokonywana na podstawie wykazanego przez Wykonawcę doświadczenia
+pracownika wsparcia technicznego, który będzie wykonywał czynności w zakresie doradztwa
+i użytkowania technologii kompostowania oferowanej przez Wykonawcę z użyciem
+membran. Osoba ta musi posiadać min. 3 letnie doświadczenie w doradztwie i udzielaniu
+
+STRONA 18 Z 26
+
+--- page 19 ---
+wsparcia technicznego w zakresie użytkowania rozwiązania oferowanego w niniejszym
+postępowaniu Zamawiającemu przez Wykonawcę z wykorzystaniem membran, o
+parametrach technicznych, nie gorszych niż w wskazane w Szczegółowym Opisie Przedmiotu
+Zamówienia, stanowiącym załącznik do niniejszej SWZ dostarczanych do instalacji opartych
+o laminat półprzepuszczalny, gdzie w trakcie procesu leży on bezpośrednio na przetwarzanym
+odpadzie. Doświadczenie powinno obejmować wykonywanie ww. czynności dla co najmniej
+dwóch instalacji o minimalnej wydajności 3 000 Mg/rok, działających w oparciu o parametry,
+nie gorsze niż wskazane w Opisie Przedmiotu Zamówienia membrany
+Punkty będą przyznawane na podstawie liczby instalacji, do których dostarczono membrany
+półprzepuszczalne, nad którymi pracownik wsparcia technicznego pełnił doradztwo i udzielał
+wsparcia technicznego w zakresie użytkowania membrany, zgodnie z poniższą skalą:
+a) 3 instalacje – 5 pkt,
+b) 4-5 instalacji – 10 pkt,
+c) 6 i więcej instalacji – 20 pkt.
+Zgodnie z warunkiem określonym w rozdziale VIII pkt 4.2) doświadczenie osoby przewidzianej
+do realizacji Przedmiotu zamówienia powinno obejmować wykonywanie ww. czynności dla co
+najmniej dwóch instalacji o minimalnej wydajności 3 000 Mg/rok działających w oparciu o
+parametry, nie gorsze niż wskazane w Szczegółowym Opisie Przedmiotu Zamówienia,
+stanowiącym załącznik do SWZ. Doświadczenie w świadczeniu wsparcia wskazanego w
+opisie warunku, zawartym w rozdziale 8 pkt 4.2 SWZ dla dwóch instalacji to wymóg minimalny,
+wynikający z warunku udziału w postępowaniu, który musi zostać spełniony.
+Zamawiający punktuje w kryterium oceny ofert doświadczenie ww. osoby powyżej dwóch
+instalacji. Punktacji będą podlegały jedynie instalacje, w których wskazana osoba wsparcia
+technicznego pełniła doradztwo w okresie co najmniej 12 miesięcy.
+Celem uzyskania punktów w kryterium „Doświadczenie pracownika wsparcia technicznego”
+należy w Formularzu oferty wypisać wszystkie potrzebne informacje do dokonania weryfikacji
+przez Zamawiającego.
+6. Termin dostawy” – 20 pkt.
+Ocenie zostanie poddany zaoferowany przez Wykonawcę termin dostawy fabrycznie nowej
+membrany. Wykonawca w „Formularzu oferty” winien zaoferować termin realizacji przedmiotu
+zamówienia. Liczba punktów, którą Wykonawcy mogą uzyskać w tym kryterium zostanie
+przyznana zgodnie z poniższą punktacją:
+a) poniżej 12 tygodni – 20 pkt;
+b) 12 tygodni – 15 pkt;
+c) 13 tygodni – 10 pkt;
+d) od 14 do 15 tygodni – 5 pkt;
+e) 16 tygodni – 0 pkt.
+Termin należy podać w liczbach całkowitych tj. 1,2, 3, tygodnie itd.
+Termin dostawy będzie liczony w tygodniach od dnia podpisania Umowy.
+Wykonawca w ramach kryterium „Termin dostawy” może uzyskać maksymalnie 20 punktów.
+Uwaga:
+Zamawiający informuje, iż w przypadku zaproponowania przez Wykonawcę terminu dostawy
+dłuższego niż 16 tygodni, skutkować będzie odrzuceniem oferty na podstawie art. 226 ust. 1
+pkt 5 ustawy PZP.
+
+STRONA 19 Z 26
+
+--- page 20 ---
+W przypadku braku określenia przez Wykonawcę terminu dostawy, Zamawiający przyjmie
+najdłuższy termin dostawy, tj. 16 tygodni i przyzna Wykonawcy 0 pkt.
+7. Zamawiający dokona oceny ofert w oparciu o wyżej wymienione kryteria i przyznaną
+w toku oceny punktację, tj. końcową liczbę punktów przyznanych każdej z ocenianych
+ofert, która zostanie obliczona według wzoru:
+Lp = C + D + T
+gdzie:
+Lp – łączna liczba punktów przyznana ofercie,
+C – liczba punktów przyznana ofercie w oparciu o kryterium „Całkowita cena brutto”,
+D – liczba punktów przyznana ofercie w oparciu o kryterium „Doświadczenie pracownika
+wsparcia technicznego ”,
+T – liczba punktów przyznana ofercie w oparciu o kryterium „Termin dostawy”.
+8. Punktacja przyznawana ofertom w poszczególnych kryteriach będzie liczona
+z dokładnością do dwóch miejsc po przecinku.
+9. Punkty przyznane Wykonawcy w zakresie każdego z kryteriów zostaną zsumowane.
+10. Suma punktów uzyskanych stanowić będzie końcową ocenę danej oferty.
+11. W toku dokonywania badania i oceny ofert Zamawiający może żądać udzielenia przez
+Wykonawcę wyjaśnień treści złożonych przez niego ofert.
+12. Jeżeli nie będzie można dokonać wyboru oferty najkorzystniejszej ze względu na to,
+że dwie lub więcej ofert przedstawia taki sam bilans ceny i pozostałych kryteriów oceny
+ofert, Zamawiający spośród tych ofert dokona wyboru oferty z niższą ceną, a jeżeli zostaną
+złożone oferty o takiej samej cenie, Zamawiający wezwie Wykonawców, którzy złożyli
+oferty, do złożenia w terminie określonym przez Zamawiającego ofert dodatkowych
+zawierających nową cenę. Wykonawcy składający ofertę dodatkową nie mogą zaoferować
+cen wyższych niż zaoferowane w uprzednio złożonych przez nich ofertach.
+13. Zamawiający wybierze ofertę spełniającą wszystkie wymogi PZP oraz SWZ.
+14. W toku badania i oceny ofert zamawiający może żądać od wykonawców wyjaśnień
+dotyczących treści złożonych ofert.
+XX. ROZDZIAŁ. INFORMACJE O FORMALNOŚCIACH, JAKIE MUSZĄ ZOSTAĆ DOPEŁNIONE PO WYBORZE
+OFERTY W CELU ZAWARCIA UMOWY W SPRAWIE ZAMÓWIENIA PUBLICZNEGO
+
+1.
+
+Umowa zostanie zawarta w terminie określonym w art. 264 PZP w formie pisemnej pod
+rygorem nieważności.
+
+2.
+
+W informacji o wyborze oferty najkorzystniejszej Zamawiający wyznaczy datę zawarcia
+umowy.
+
+3.
+
+Miejscem zawarcia umowy jest siedziba Zamawiającego: BPIK Sp. z o.o., ul. Jagiełły 13,
+43-155 Bieruń, powiat bieruńsko-lędziński, województwo śląskie.
+
+4.
+
+Zamawiający na podstawie art. 421 ust. 2 pkt 1 PZP może zawrzeć umowę w sprawie
+zamówienia publicznego przed upływem terminu, o którym mowa w art. 421 ust. 1 PZP,
+jeżeli w Postępowaniu złożono tylko jedną ofertę.
+
+5.
+
+Wykonawca, którego oferta została wybrana jako najkorzystniejsza:
+1) może stawić się w siedzibie Zamawiającego w celu podpisania umowy w dniu
+wyznaczonym w informacji o wyborze oferty najkorzystniejszej. W takim przypadku
+Wykonawca (osoba lub osoby uprawnione do działania w imieniu Wykonawcy) składa
+
+STRONA 20 Z 26
+
+--- page 21 ---
+w siedzibie Zamawiającego w wyznaczonym dniu własnoręczny podpis na
+przygotowanych do podpisu egzemplarzach umowy, uprzednio jednostronnie
+podpisanych przez Zamawiającego lub podpisać umowę w postaci elektronicznej1,
+przez podpisanie jej kwalifikowanym podpisem elektronicznym;
+2) może zwrócić się z pisemnym wnioskiem o zmianę wyznaczonej daty zawarcia umowy.
+W takim przypadku Wykonawca zobowiązany jest wskazać obiektywne przyczyny
+uniemożliwiające zawarcie umowy w dacie wyznaczonej w informacji o wyborze oferty
+najkorzystniejszej. Zamawiający nie jest związany wnioskiem Wykonawcy.
+6.
+
+Niedopełnienie przez Wykonawcę formalności, o których mowa w ust. 4 powyżej,
+najpóźniej w wyznaczonym dniu zawarcia umowy, może zostać potraktowane przez
+Zamawiającego jako uchylanie się Wykonawcy od zawarcia umowy w sprawie
+zamówienia publicznego z przyczyn leżących po stronie Wykonawcy. W takim przypadku
+Zamawiający może dokonać ponownego badania i oceny ofert spośród ofert pozostałych
+Wykonawców i wybrać najkorzystniejszą ofertę albo unieważnić postępowanie.
+
+7.
+
+Jeżeli zostanie wybrana oferta Wykonawców wspólnie ubiegających się o udzielenie
+zamówienia, Zamawiający będzie żądał przed zawarciem umowy w sprawie udzielenia
+zamówienia publicznego przedstawieniu mu kopii umowy regulującej współpracę tych
+Wykonawców, w której m.in. wyznaczono pełnomocnika uprawnionego do kontaktów
+z Zamawiającym, wystawiania dokumentów związanych z płatnościami. Okres, na jaki
+Wykonawcy wspólnie ubiegający się o udzielenie zamówienia, zawarli umowę regulująca
+ich współpracę, nie może być krótszy niż termin realizacji zamówienia.
+
+XXI. ROZDZIAŁ. ZABEZPIECZENIE NALEŻYTEGO WYKONANIA UMOWY
+
+1. W celu zabezpieczenia roszczeń Zamawiającego z tytułu niewykonania lub nienależytego
+wykonania Umowy, w tym roszczeń z tytułu kar umownych oraz z tytułu rękojmi za wady
+i gwarancji jakości, Wykonawca wnosi zabezpieczenie w wysokości 5% Wynagrodzenia
+brutto.
+2. W przypadku wniesienia zabezpieczenia w formie innej niż pieniądz, dokument
+gwarancyjny musi być bezwarunkowy, płatny na pierwsze żądanie Zamawiającego oraz
+nieodwołalny.
+3. Zabezpieczenie będzie zwracane (zwalniane) Wykonawcy według następującego
+harmonogramu:
+1) 70% kwoty zabezpieczenia – w terminie 30 dni od dnia podpisania bez uwag (wad
+istotnych) protokołu odbioru końcowego;
+2) pozostałe 30% kwoty zabezpieczenia – w terminie 15 dni od upływu najdłuższego
+z terminów rękojmi za wady lub gwarancji jakości, pod warunkiem usunięcia przez
+Wykonawcę wszystkich zgłoszonych w tym okresie wad.
+
+1 Zgodnie z art. 78 § 1. Kodeksu Cywilnego do zachowania pisemnej formy czynności prawnej wystarcza złożenie
+
+własnoręcznego podpisu na dokumencie obejmującym treść oświadczenia woli. Zgodnie z art. 781 § 2 Kodeksu
+cywilnego oświadczenie woli złożone w formie elektronicznej jest równoważne z oświadczeniem woli złożonym w
+formie pisemnej.
+
+STRONA 21 Z 26
+
+--- page 22 ---
+4. W trakcie realizacji Umowy Wykonawca ma prawo dokonać zmiany formy wniesionego
+zabezpieczenia na jedną lub kilka form dopuszczonych przez Zamawiającego, pod
+warunkiem zachowania ciągłości zabezpieczenia i jego niezmienionej wysokości.
+Jeżeli z jakiegokolwiek powodu zabezpieczenie w formie gwarancji straci ważność przed
+upływem terminów wskazanych w ust. 4, Wykonawca zobowiązany jest do przedłużenia jego
+ważności lub wniesienia nowego zabezpieczenia na co najmniej 14 dni przed wygaśnięciem
+dotychczasowego dokumentu. W przypadku niedopełnienia tego obowiązku Zamawiający ma
+prawo wypłacić pełną kwotę z dotychczasowej gwarancji i zatrzymać ją jako zabezpieczenie
+pieniężne.
+XXII. ROZDZIAŁ. PROJEKTOWANE POSTANOWIENIA UMOWY W SPRAWIE ZAMÓWIENIA PUBLICZNEGO,
+KTÓRE ZOSTANĄ WPROWADZONE DO UMOWY W SPRAWIE ZAMÓWIENIA PUBLICZNEGO.
+
+1. Projektowane postanowienia umowy, które zostaną wprowadzone do treści zawieranej
+umowy w sprawie udzielenia zamówienia publicznego, zostały zawarte we wzorze Umowy,
+który stanowi załącznik do SWZ.
+2. Zmiany postanowień zawartej umowy w stosunku do treści oferty, na podstawie której
+dokonano wyboru wykonawcy, są możliwe w przypadkach wskazanych we wzorze umowy.
+3. Zmiany postanowień zawartej umowy w stosunku do treści oferty, na podstawie której
+dokonano wyboru wykonawcy, są możliwe ponadto w przypadkach określonych w art. 455
+Pzp.
+XXIII. ROZDZIAŁ. ŚRODKI OCHRONY PRAWNEJ
+
+1.
+
+Zasady, terminy oraz sposób korzystania ze środków ochrony prawnej szczegółowo
+regulują przepisy Działu IX PZP – Środki ochrony prawnej (art. 505-590 PZP).
+
+2.
+
+Środki ochrony prawnej określone w tym dziale przysługują Wykonawcy oraz innemu
+podmiotowi, jeżeli ma lub miał interes w uzyskaniu zamówienia lub nagrody w konkursie
+oraz poniósł lub może ponieść szkodę w wyniku naruszenia przez Zamawiającego
+przepisów ustawy.
+
+3.
+
+Środki ochrony prawnej wobec ogłoszenia wszczynającego postępowanie o udzielenie
+zamówienia oraz dokumentów zamówienia (SWZ) przysługują również organizacjom
+wpisanym na listę, o której mowa w art. 469 pkt 15, oraz Rzecznikowi Małych i Średnich
+Przedsiębiorców.
+
+4.
+
+Terminy wnoszenia odwołań:
+1) Odwołanie wnosi się w terminie:
+a) 10 dni od dnia przekazania informacji o czynności zamawiającego stanowiącej
+podstawę jego wniesienia, jeżeli informacja została przekazana przy użyciu
+środków komunikacji elektronicznej
+b) 15 dni od dnia przekazania informacji o czynności zamawiającego stanowiącej
+podstawę jego wniesienia, jeżeli informacja została przekazana w sposób inny niż
+określony w lit. a;
+2) Odwołanie wobec treści ogłoszenia wszczynającego postępowanie o udzielenie
+zamówienia lub wobec treści dokumentów zamówienia wnosi się w terminie 10 dni od
+
+STRONA 22 Z 26
+
+--- page 23 ---
+dnia publikacji ogłoszenia w Dzienniku Urzędowym Unii Europejskiej lub
+zamieszczenia dokumentów zamówienia na stronie internetowej.
+3) Odwołanie w przypadkach innych niż określone w pkt. 1) i 2) wnosi się w terminie 10
+dni od dnia, w którym powzięto lub przy zachowaniu należytej staranności można było
+powziąć wiadomość o okolicznościach stanowiących podstawę jego wniesienia, w
+przypadku zamówień.
+4) Jeżeli zamawiający nie przesłał wykonawcy zawiadomienia o wyborze
+najkorzystniejszej oferty, odwołanie wnosi się nie później niż w terminie:
+a) 30 dni od dnia publikacji w Dzienniku Urzędowym Unii Europejskiej ogłoszenia
+o udzieleniu zamówienia,
+b) 6 miesięcy od dnia zawarcia umowy, jeżeli zamawiający nie opublikował w
+Dzienniku Urzędowym Unii Europejskiej ogłoszenia o udzieleniu zamówienia;
+5. Odwołanie wnosi się do Prezesa Izby.
+6. Odwołujący przekazuje zamawiającemu odwołanie wniesione w formie elektronicznej albo
+postaci elektronicznej albo kopię tego odwołania, jeżeli zostało ono wniesione w formie
+pisemnej, przed upływem terminu do wniesienia odwołania w taki sposób, aby mógł on
+zapoznać się z jego treścią przed upływem tego terminu.
+XXIV. ROZDZIAŁ. OCHRONA DANYCH OSOBOWYCH
+
+Zgodnie z art. 13 ust. 1 i 2 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679
+z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem
+danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia
+dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych, Dz. Urz. UE L 119 z
+04.05.2016, str. 1), dalej „RODO”, Zamawiający informuje, że:
+1) administratorem danych osobowych Wykonawców i osób uczestniczących
+w przedmiotowym postępowaniu jest Zamawiający;
+2) Zamawiający wyznaczył Inspektora Ochrony Danych, z którym można się kontaktować
+w sprawach dotyczących przetwarzania danych osobowych za pośrednictwem poczty
+elektronicznej z wykorzystaniem adres daneosobowe@bpik.com.pl
+3) Dane osobowe Wykonawców i osób uczestniczących w przedmiotowym postępowaniu
+przetwarzane będą na podstawie art. 6 ust. 1 lit. c RODO w celu związanym z
+przedmiotowym postępowaniem o udzielenie zamówienia publicznego;
+4) Odbiorcami danych osobowych Wykonawców i osób uczestniczących w przedmiotowym
+postępowaniu będą osoby lub podmioty, którym udostępniona zostanie dokumentacja
+postępowania w oparciu o art. 18 oraz art. 74 ust. 1 Pzp;
+5) Dane osobowe osób uczestniczących w przedmiotowym postępowaniu będą
+przechowywane, zgodnie z art. 78 ust. 1 i 4 Pzp, przez okres 4 lat od dnia zakończenia
+postępowania o udzielenie zamówienia, a jeżeli czas trwania umowy przekracza 4 lata,
+okres przechowywania obejmuje cały czas trwania umowy;
+6) obowiązek podania przez Wykonawcę danych osobowych bezpośrednio jego
+dotyczących oraz danych osób uczestniczących w postępowaniu jest wymogiem
+ustawowym określonym w przepisach Pzp, związanym z udziałem w postępowaniu o
+udzielenie zamówienia publicznego; konsekwencje niepodania określonych danych
+wynikają z Pzp;
+7) w odniesieniu do danych osobowych osób uczestniczących w przedmiotowym
+postępowaniu decyzje nie będą podejmowane w sposób zautomatyzowany, stosowanie
+do art. 22 RODO;
+8) osoby uczestniczące w przedmiotowym postępowaniu posiadają:
+a) na podstawie art. 15 RODO prawo dostępu do danych osobowych bezpośrednio ich
+dotyczących;
+b) na podstawie art. 16 RODO prawo do sprostowania przez Wykonawcę
+uczestniczącego w przedmiotowym postępowaniu danych osobowych (skorzystanie
+z prawa do sprostowania nie może skutkować zmianą wyniku postępowania
+
+STRONA 23 Z 26
+
+--- page 24 ---
+9)
+
+o udzielenie zamówienia publicznego ani zmianą postanowień umowy w zakresie
+niezgodnym z Pzp oraz nie może naruszać integralności protokołu oraz jego
+załączników);
+c) na podstawie art. 18 RODO prawo żądania od administratora ograniczenia
+przetwarzania danych osobowych z zastrzeżeniem przypadków, o których mowa
+w art. 18 ust. 2 RODO (prawo do ograniczenia przetwarzania nie ma zastosowania w
+odniesieniu do przechowywania, w celu zapewnienia korzystania ze środków ochrony
+prawnej lub w celu ochrony praw innej osoby fizycznej lub prawnej, lub z uwagi na
+ważne względy interesu publicznego Unii Europejskiej lub państwa członkowskiego);
+d) prawo do wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, gdy
+uzna, że przetwarzanie danych osobowych dotyczących wykonawców i uczestników
+przedmiotowego zamówienia narusza przepisy RODO;
+nie przysługuje Wykonawcy i osobom uczestniczącym w przedmiotowym postępowaniu:
+a) w związku z art. 17 ust. 3 lit. b, d lub e RODO prawo do usunięcia danych osobowych;
+b) prawo do przenoszenia danych osobowych, o którym mowa w art. 20 RODO;
+c) na podstawie art. 21 RODO prawo sprzeciwu, wobec przetwarzania danych
+osobowych, gdyż podstawą prawną przetwarzania danych osobowych Wykonawców
+i osób uczestniczących w przedmiotowym postępowaniu jest art. 6 ust. 1 lit. c RODO.
+
+XXV. ROZDZIAŁ. INFORMACJA NA TEMAT WSPÓLNEGO UBIEGANIA SIĘ WYKONAWCÓW O UDZIELENIE
+ZAMÓWIENIA
+
+1. Wykonawcy mogą wspólnie ubiegać się o udzielenie zamówienia.
+2. Wykonawcy wspólnie ubiegający się o udzielenie zamówienia, ustanawiają pełnomocnika
+do reprezentowania ich w postępowaniu o udzielenie zamówienia albo reprezentowania
+w postępowaniu i zawarcia umowy w sprawie zamówienia publicznego – nie dotyczy spółki
+cywilnej, o ile upoważnienie/pełnomocnictwo do występowania w imieniu tej spółki wynika
+z dołączonej do oferty umowy spółki bądź wszyscy wspólnicy podpiszą ofertę.
+3. Wykonawcy wspólnie ubiegający się o udzielenie zamówienia, zobowiązani są złożyć
+wraz z ofertą stosowne pełnomocnictwo – nie dotyczy spółki cywilnej, o ile wszyscy
+wspólnicy podpiszą ofertę.
+4. Pełnomocnictwo, o którym mowa powyżej może wynikać albo z dokumentu pod taką samą
+nazwą albo z umowy Wykonawców wspólnie ubiegających się o udzielenie zamówienia.
+5. Oferta musi być podpisana w taki sposób, by prawnie zobowiązywała wszystkich
+Wykonawców występujących wspólnie (przez każdego z Wykonawców lub
+upoważnionego pełnomocnika).
+6. W przypadku wspólnego ubiegania się o udzielenie zamówienie przez Wykonawców
+oświadczenia, o którym mowa w art. 125 Pzp (wskazane w SWZ w rozdziale IX ust. 1 pkt
+1 i 2) składa każdy z Wykonawców wspólnie ubiegających się o zamówienie.
+Oświadczenia te potwierdzają spełnianie warunków udziału w postępowaniu w zakresie,
+w którym Wykonawca wspólnie ubiegający się o udzielenie zamówienia wykazuje
+spełnianie warunków udziału w postępowaniu, oraz brak podstaw wykluczenia każdy z Wykonawców wspólnie ubiegających się o udzielenie zamówienia nie może
+podlegać wykluczeniu z postępowania w oparciu o wskazane w SWZ podstawy
+wykluczenia.
+7. Wszelka korespondencja prowadzona będzie wyłącznie z podmiotem występującym
+jako pełnomocnik Wykonawców wspólnie ubiegających się o udzielenie zamówienia.
+XXVI. ROZDZIAŁ. INFORMACJA NA TEMAT PODWYKONAWCÓW
+
+1.
+
+Wykonawca może powierzyć wykonanie części zamówienia podwykonawcy z wyjątkiem
+elementów zastrzeżonych do osobistego wykonania wskazanych w rozdziale IV pkt 9
+SWZ tj.
+
+STRONA 24 Z 26
+
+--- page 25 ---
+2.
+
+Zamawiający zastrzega obowiązek osobistego wykonania przez Wykonawcę kluczowych
+zadań w zakresie dostawy technologii kompostowania, tj. instalację membran oraz
+automatyki dostarczanego wyposażenia technologicznego do tlenowego przetwarzania
+odpadów w systemie membranowym, przez co Zamawiający rozumie zestaw sond oraz
+zestaw komputerowy wchodzące w skład oferowanego przedmiotu zamówienia, a
+następnie przeprowadzenie rozruchów instalacji i szkolenie personelu Zamawiającego.
+W odniesieniu do kluczowych zadań zastrzeżonych do osobistego wykonania przez
+Wykonawcę, Wykonawca nie może powoływać się na zdolności podmiotu
+udostępniającego zasoby, na zasadach określonych w art. 118 ust. 1 ustawy Pzp, w celu
+wykazania spełniania warunków udziału w postępowaniu, o których mowa w Rozdziale
+VIII niniejszej SWZ. Z uwagi na powyższe w przypadku wspólnego ubiegania się
+Wykonawców o udzielenie zamówienia, Zamawiający wymaga, aby warunki określone w
+Rozdziale VIII niniejszej SWZ spełniał samodzielnie co najmniej jeden z tych
+Wykonawców.
+
+3.
+
+Wykonawca, który zamierza wykonywać zamówienie przy udziale podwykonawcy/ów,
+musi wyraźnie w ofercie wskazać, jaką część (zakres zamówienia) wykonywać będzie
+w jego imieniu podwykonawca oraz podać nazwę ewentualnych podwykonawców,
+jeżeli są już znani. Należy w tym celu wypełnić odpowiedni punkt formularza oferty,
+stanowiącego załącznik nr 1 do SWZ. W przypadku, gdy Wykonawca nie zamierza
+wykonywać zamówienia przy udziale podwykonawców, należy wpisać w formularzu
+„nie dotyczy” lub inne podobne sformułowanie. Jeżeli Wykonawca zostawi ten punkt
+niewypełniony (puste pole), Zamawiający uzna, iż zamówienie zostanie wykonane siłami
+własnymi, tj. bez udziału podwykonawców.
+
+4.
+
+Zamawiający żąda, aby przed przystąpieniem do wykonania zamówienia Wykonawca
+podał nazwy, dane kontaktowe oraz przedstawicieli, podwykonawców zaangażowanych
+w wykonanie zamówienia (jeżeli są już znani). Wykonawca zobowiązany
+jest do zawiadomienia Zamawiającego o wszelkich zmianach w odniesieniu do informacji,
+o których mowa w zdaniu pierwszym, w trakcie realizacji zamówienia, a także przekazuje
+wymagane informacje na temat nowych podwykonawców, którym w późniejszym okresie
+zamierza powierzyć realizację zamówienia.
+
+5.
+
+Jeżeli zmiana albo rezygnacja z podwykonawcy dotyczy podmiotu, na którego zasoby
+Wykonawca powoływał się, na zasadach określonych w art. 118 ust. 1 ustawy, w celu
+wykazania spełniania warunków udziału w postępowaniu, Wykonawca jest obowiązany
+wykazać Zamawiającemu, że proponowany inny podwykonawca lub Wykonawca
+samodzielnie spełnia je w stopniu nie mniejszym niż podwykonawca, na którego zasoby
+Wykonawca powoływał się w trakcie postępowania o udzielenie zamówienia.
+
+6.
+
+Powierzenie wykonania części zamówienia podwykonawcom nie zwalnia Wykonawcy
+z odpowiedzialności za należyte wykonanie tego zamówienia.
+
+XXVII. ROZDZIAŁ. PROCEDURA SANACYJNA - SAMOOCZYSZCZENIE
+
+1.
+
+Wykonawca nie podlega wykluczeniu w okolicznościach określonych w art. 108 ust. 1 pkt
+1,2 i 5 PZP, jeżeli udowodni Zamawiającemu, że spełnił łącznie następujące przesłanki:
+1) naprawił lub zobowiązał się do naprawienia szkody wyrządzonej przestępstwem,
+wykroczeniem lub swoim nieprawidłowym postępowaniem, w tym poprzez
+zadośćuczynienie pieniężne;
+2) wyczerpująco wyjaśnił fakty i okoliczności związane z przestępstwem, wykroczeniem
+lub swoim nieprawidłowym postępowaniem oraz spowodowanymi przez nie szkodami,
+aktywnie współpracując odpowiednio z właściwymi organami, w tym organami
+ścigania, lub zamawiającym;
+3) podjął konkretne środki techniczne, organizacyjne i kadrowe, odpowiednie
+dla zapobiegania dalszym przestępstwom, wykroczeniom lub nieprawidłowemu
+postępowaniu, w szczególności:
+
+STRONA 25 Z 26
+
+--- page 26 ---
+a) zerwał wszelkie powiązania z osobami lub podmiotami odpowiedzialnymi
+za nieprawidłowe postępowanie Wykonawcy;
+b) zreorganizował personel;
+c) wdrożył system sprawozdawczości i kontroli;
+d) utworzył struktury audytu wewnętrznego do monitorowania przestrzegania
+przepisów, wewnętrznych regulacji lub standardów;
+e) wprowadził wewnętrzne regulacje dotyczące odpowiedzialności i odszkodowań
+za nieprzestrzeganie przepisów, wewnętrznych regulacji lub standardów.
+2. Zamawiający ocenia, czy podjęte przez Wykonawcę czynności, o których mowa w ust. 1
+są wystarczające do wykazania jego rzetelności, uwzględniając wagę i szczególne
+okoliczności czynu Wykonawcy. Jeżeli podjęte przez Wykonawcę czynności, o których
+mowa w ust. 1 nie są wystarczające do wykazania jego rzetelności, Zamawiający
+wykluczy Wykonawcę.
+XXVIII. ROZDZIAŁ. INFORMACJE DODATKOWE
+
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+
+Zamawiający nie dopuszcza możliwości dołączenia katalogów elektronicznych do oferty.
+Zamawiający nie dopuszcza składania ofert wariantowych.
+Zamawiający nie przewiduje zawarcia umowy ramowej.
+Zamawiający nie ustanawia dynamicznego systemu zakupów.
+Zamawiający nie przewiduje udzielania zamówień, o których mowa w art. 214 ust. 1 pkt.
+7 PZP.
+Rozliczenia między Zamawiającym a Wykonawcą prowadzone są wyłącznie w walucie
+polskiej (PLN). Zamawiający nie przewiduje rozliczeń w innych walutach.
+Zamawiający nie przewiduje wyboru najkorzystniejszej oferty z zastosowaniem aukcji
+elektronicznej.
+Zamawiający nie przewiduje zwrotu kosztów udziału w Postępowaniu.
+Zamawiający nie przewiduje wymagań, o których mowa w art. 96 ust. 2 pkt 2 PZP.
+
+XXX. ROZDZIAŁ. ZAŁĄCZNIKI DO SWZ
+
+Wszystkie załączniki stanowią integralną część SWZ:
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+
+Formularz Ofertowy - załącznik nr 1;
+Szczegółowy Opis przedmiotu Zamówienia – załącznik nr 2;
+Oświadczenie Wykonawcy „JEDZ” plik xml – załącznik nr 3;
+wzór oświadczenia odnośnie grupy kapitałowej - załącznik nr 4;
+wzór oświadczenia w sprawie niepodlegania wykluczeniu - załącznik nr 5;
+wzór oświadczenia w sprawie aktualności informacji - załącznik nr 6;
+wzór umowy – załącznik nr 7
+
+STRONA 26 Z 26

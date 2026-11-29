@@ -1,0 +1,637 @@
+--- page 1 ---
+Kansakoulunkadun rakennuksen
+kuntotutkimusten yhteenveto
+
+Hankesuunnitelman liite 6
+
+--- page 2 ---
+18.8.2022                  2
+
+
+
+
+Sisällysluettelo
+1    Rakennuksen tutkimus- ja korjaushistoria ................................................................... 3
+2    Julkisivun kuntotutkimus ........................................................................................... 4
+3    Ulkoseinien eristetilan tutkimukset ............................................................................. 5
+4    Korjattavuusarvio....................................................................................................... 7
+5    Julkisivun, vesikaton ja ikkunoiden kuntotutkimus .....................................................10
+6    Rakennetekninen kuntotutkimus ...............................................................................12
+
+
+
+
+    Järvenpään kaupunki • PL 41, 04401 Järvenpää • Vaihde (09) 27 191 • www.jarvenpaa.fi
+
+--- page 3 ---
+18.8.2022           3
+
+
+
+
+1 Rakennuksen tutkimus- ja
+  korjaushistoria
+Kohteeseen on tehty vuosina 2016–2022 seuraavia kuntotutkimuksia, joiden tiivistelmät on esitetty tässä
+yhteenvedossa:
+            • Julkisivun kuntotutkimus, rappausnäytteet, haitta-ainetutkimukset 17.10.2016 /
+                15.11.2016 / Raksystems Insinööritoimisto Oy (Ei liitetty hankesuunnitelmaan)
+            • Ulkoseinien eristetilan tutkimukset, merkkiainekaasukoe 14.12.2018 / 31.1.2019
+                Raksystems Insinööritoimisto Oy (Ei liitetty hankesuunnitelmaan)
+            • Korjattavuusarvio 5.12.2019 / FCG Suunnittelu ja Tekniikka Oy (Liite 7.1)
+            • Julkisivun, vesikaton ja ikkunoiden kuntotutkimus 18.9.2020 / Vahanen
+                Rakennusfysiikka Oy (Liite 7.3)
+            • Rakennetekninen kuntotutkimus 31.8.2020 / Vahanen Rakennusfysiikka Oy (Liite 7.4)
+
+sekä lisäksi on tehty seuraavat kuntotutkimukset:
+              • Kuntotutkimus; rakennetekniikka, sisäilmasto 12.12.2017, päivitetty 31.1.2018 /
+                  Raksystems Insinööritoimisto Oy (Ei liitetty hankesuunnitelmaan)
+              • Haitta-ainetutkimus 14.8.2020, päivitetty 4.9.2020 / Vahanen Rakennusfysiikka Oy (Liite
+                  7.2)
+              • Geotekninen koontiraportti 31.8.2022 / Geopalvelu Oy (Liite 7.5)
+
+Kuntotutkimuksia on tehty usean vuoden aikana, jolloin myös lähtötiedot tutkimusten tekemisessä ovat
+osin muuttuneet. Tästä johtuen joissain tutkimuksissa mainitut asiat saattavat olla jo vanhentuneita ja
+ristiriitaisia uudempien tutkimusten kanssa. Hankkeen projektiryhmä on yhdessä arkkitehdin, rakenne-
+ja geosuunnittelijan kanssa selvittäneet tehtyjen tutkimusten perusteella rakennuksen kuntoa, ja
+laatineet niistä tämän yhteenvedon.
+
+HUOM! Kuntotutkimuksissa (sekä tässä yhteenvedossa) esitetyt johtopäätökset sekä
+toimenpidesuositukset ovat alustavia. Lopulliset korjaustoimenpiteet määritellään
+suunnitteluvaiheessa. Mikäli hankkeen suunnitteluryhmä toteaa, että jokin korjaus voidaan
+toteuttaa alustavasta toimenpidesuosituksesta poiketen vähäisemmillä korjaustoimenpiteillä,
+voidaan niin tehdä, mikäli korjaus täyttää hankkeen tavoitteet rakennuksen terveellisyydestä,
+turvallisuudesta sekä toiminnallisuudesta. Vastaavasti rakennusosien korjauslaajuutta voidaan
+tarvittaessa kasvattaa, mikäli todetaan, että alustava toimenpidesuositus ei johda hankkeen
+tavoitteita vastaavaan lopputulokseen.
+
+Rakennukseen on käytössä olevien lähtötietojen mukaan tehty seuraavia korjaustoimenpiteitä:
+
+
+
+
+         Järvenpään kaupunki • PL 41, 04401 Järvenpää • Vaihde (09) 27 191 • www.jarvenpaa.fi
+
+--- page 4 ---
+18.8.2022               4
+
+
+
+
+              •    Kellaritilojen korjauksia on tehty 70-luvun lopulla sekä 90-luvun alussa
+              •    Rakennuksen peruskorjaus suunniteltiin vuosina 1998-99 ja toteutettiin 2000-luvun
+                   vaihteessa. Tila- ja pintamateriaalimuutoksia on tehty tämän jälkeen eri vuosina
+                   ainakin kellarikerrokseen sekä opetustiloihin.
+              •    Julkisivukorjauksia on tehty rakennukseen 80-luvun alussa sekä peruskorjauksen
+                   yhteydessä.
+              •    1995 ikkunoiden uusiminen
+              •    2014 kellarin tiivistyskorjaukset
+              •    2018 Tiivistyskorjaukset, joissa on tiivistetty:
+                       o Ulkoseinä-lattialiitokset kellarissa
+                       o Ikkunakarmien ja -penkkien liitokset koko rakennuksen osalta
+                       o 1. krs ja kellarikerroksen välipohjan liittymät ja läpiviennit
+                       o Vanhojen patterikannakkeiden liittymät
+                       o 2. krs kotelopalkiston ulkoseinä-välipohjaliittymät
+              •    Katosrakenteita on osittain uusittu ja rappauksen paikkakorjauksia on tehty vuosina
+                   2017-2018. Alkuperäiset julkisivukatokset on turvallisuussyistä purettu ja korvattu
+                   väliaikaisilla pienemmillä katoksilla.
+
+
+
+
+2 Julkisivun kuntotutkimus
+Julkisivun kuntotutkimuksen kenttätutkimukset tehtiin 17.10.2016 ja tutkimusraportti valmistui
+15.11.2016. Kuntotutkimuksen tarkoituksena oli selvittää julkisivujen kunto, korjaustarve ja korjausten
+kiireellisyys. Alla taulukossa on esitetty kuntotutkimuksen yhteenveto pääpiirteittäin.
+
+Tutkimuksen laatija: Raksystems Insinööritoimisto Oy
+
+On huomioitava, että tutkimuksen tekemisestä on jo useita vuosia aikaa, joten rakennuksen kuntoon on
+voinut tulla muutoksia tutkimuksen tekemisen jälkeen. Suunnitteluryhmän tulee huomioida tämä
+suunnitteluvaiheessa tarkastelemalla tutkimuksessa esitettyjä havaintoja ja toimenpidesuosituksia
+kriittisesti.
+
+ Rakenneosa / Järjestelmä      Havainnot ja tulokset                                 Kuntotutkimuksen johtopäätös ja
+ ja tutkimusmenetelmä                                                                toimenpidesuositukset
+ Julkisivurappaus;             Rappaus on pääasiallisesti hyvin kiinni               Kokonaisuutena julkisivurappauksen
+ kopokartoitus ja rappauksen   alustassaan. Rappauksissa ehjiä kopoalueita           vaurioaste on arviolta noin luokkaa 15 %.
+ näytepalat                    osin räystään alapuolisella osalla ja yksittäisissä   Tutkimushavaintojen perusteella suositellaan
+                               ikkunanylityksien liittymissä.                        julkisivujen paikkarappaamista ja
+                               Rappauskerroksien pehmentymistä/rapautumia            huoltomaalaamista 1-2 vuoden kuluessa.
+                               havaittiin yksittäisinä, pääasiallisesti
+
+
+
+
+          Järvenpään kaupunki • PL 41, 04401 Järvenpää • Vaihde (09) 27 191 • www.jarvenpaa.fi
+
+--- page 5 ---
+18.8.2022               5
+
+
+
+
+                               nurkkakohdissa, ikkunanylityksissä,                 (Huom. Rappauksen paikkakorjauksia tehty
+                               korkkieristeen päälle rapatulla osalla, räystään    2017–2018)
+                               alusien tms. vuotokohdissa ja smyygeissä.
+                               Rappauspusseja länsisivulla räystään
+                               alapuolisella osalla (kahden ikkunanylityksen
+                               osalla).
+                               Pinnoite ohuthien mukaan orgaaninen.
+                               Rappausnäytteen kuntoluokka tyydyttävä,
+                               rappausnäytteessä ei havaittu merkittävää
+                               rapautumaa, rappaukset olivat hyvin kiinni
+                               tartuntapinnoissa ja näytteet pysyivät ehyinä
+                               porattaessa.
+ Julkisivumuuraus,             Julkisivuissa on kokonaisuutena kohtuullisen        Kuntotutkimuksessa ei toimenpidesuosituksia.
+ rappausalusta                 vähäisesti aukkonurkista tms. kohdista lähteviä
+ Silmämääräinen tarkastelu     halkeamia ja viitteitä taustamuurauksien
+                               merkittävistä liikkeistä /vaurioista ei havaittu.
+ Julkisivumuuraus,             Ikkunoiden välisien puhtaaksimuurattujen            Kokonaisuuden hahmottamiseksi suositellaan
+ puhtaaksimuuratut             punatiilimuurauksien vaaleiden                      kohteeseen erillisen hankesuunnitelman
+ julkisivuosuudet,             jälkisaumauksien saumalaastit ovat                  teettämistä.
+ silmämääräinen tarkastelu     huomattavan pehmeitä ja saumauksissa on
+                               halkeilua ja rapautumia. Tiilissä ei merkittäviä
+                               rapautumavaurioita.
+                               Muuraukset ulkonevat osin julkisivusta ja
+                               muurauksien yläpuolien suojapeltien
+                               maalipinnat ovat laajasti kuluneita ja
+                               pellityksissä on osin ruostevaurioita.
+ Liuskekivipinnoitetut         Sokkelien liuskekiviverhouksissa runsaasti          Kokonaisuuden hahmottamiseksi suositellaan
+ betoniset julkisivuosuudet,   taustastaan irronneita ”kopoja” liuskekiviä.        kohteeseen erillisen hankesuunnitelman
+ pistokoemainen vasarointi     Liuskekivien saumauksien paikallisia vaurioita      teettämistä.
+ rapautumisen                  vain yksittäisissä kohdissa, joissa esim.
+ havainnoimiseksi ja           kattovesien ohjauksissa on puutteita.
+ silmämääräinen tarkastelu
+ Maalatut betoniräystäät,      Rakennuksen betoniräystäissä on kohtuullisen        Kokonaisuuden hahmottamiseksi suositellaan
+ pistokoemainen vasarointi     runsaasti räystäsvuotoihin viittaavia jälkiä ja     kohteeseen erillisen hankesuunnitelman
+ rapautumisen                  näkyviä hakateräksien                               teettämistä.
+ havainnoimiseksi ja           betoniteräskorroosiovaurioita. Ei havaittu
+ silmämääräinen tarkastelu     viitteitä räystäsbetonin laajasta rapautumisesta.
+ Ikkunat                       Ikkunoiden liittymäpellityksissä, ulkopintojen      Kokonaisuuden hahmottamiseksi suositellaan
+                               puuosien kunnossa ja puualumiini-ikkunoiden         kohteeseen erillisen hankesuunnitelman
+                               osien kiinnityksissä puutteita/vauriota.            teettämistä.
+
+
+
+
+3 Ulkoseinien eristetilan tutkimukset
+Ulkoseinien eristetilan kenttätutkimukset tehtiin 14.2.2018 ja tutkimusraportti valmistui 31.1.2019.
+
+
+
+
+           Järvenpään kaupunki • PL 41, 04401 Järvenpää • Vaihde (09) 27 191 • www.jarvenpaa.fi
+
+--- page 6 ---
+18.8.2022                6
+
+
+
+
+Tutkimuksen tarkoituksena oli selvittää julkisivuissa esiintyvien eristekerrosten esiintymistä ja niiden
+mikrobivaurioitumista. Tutkimuksessa tehtiin julkisivujen ulkopintaan aukkoja, joiden kautta saatiin
+tarkastettua rakennetta kaikkien julkisivutyyppien alueilta. Tutkimuksessa porattiin 21 aukkoa, joista
+kerättiin 13 mikrobinäytettä rakennusmateriaalien mikrobianalyysiin, 4 tervapaperinäytettä PAH-
+analyysiin ja lisäksi tehtiin asbestianalyysit julkisivupinnoitteille ja eristemateriaalille. Alla taulukossa on
+esitetty kuntotutkimuksen yhteenveto pääpiirteittäin.
+
+Tutkimuksen laatija: Raksystems Insinööritoimisto Oy
+
+ Rakenneosa / Järjestelmä         Havainnot ja tulokset                                Kuntotutkimuksen johtopäätös ja
+                                                                                       toimenpidesuositukset
+ Ulkoseinärakenne, selvitys       Tutkimuksessa havaittiin eristetilan ja              Julkisivun rakenne pääosin:
+                                  tiilimuurauksen alkavan 1. maanpäällisen                  •    Rappaus n. 30 mm
+                                  kerroksen lattiatasosta. Kellarin osalla                  •    Tiili n. 130 mm
+                                  ulkoseinän runkona on betoni. Kellarin osalla ei          •    Kaksinkertainen tervapaperi
+                                  ulkoseinässä havaittu eristekerrosta.                     •    Villa n. 40 mm
+                                  Aiemmassa tutkimuksessa (sisäilmasto,                     •    Kaksinkertainen tervapaperi
+                                  rakennetekniikka 2017–2018) on kellarin osalla            •    Sisäpuolen tiilimuuraus
+                                  todettu sisäpuolen tiilimuurauksen takana
+                                  Tojalevy-eriste.)                                    Ilmavuotojen todennäköisyys suoraan
+                                                                                       seinärakenteen kautta sisäilmaan on vähäinen.
+                                  Liikuntasalin osalla porattiin julkisivuun neljään   Halkeamien ja läpivientien kautta ilmavuodot
+                                  kohtaan n. 400 mm syvyyteen ja rakenteessa           ovat mahdollisia. Suurimmat riskin
+                                  havaittiin vain tiilimuuraus                         ilmavirtausten esiintymiseen sisäilmassa on
+                                  (massiivitiilirakenne).                              ikkunaliittymien vuodot. Tilojen
+                                                                                       ikkunaliittymiä on tiivistetty ikkunoiden
+                                                                                       peilitäyttöjen vuoksi ja siten vuotoriski on
+                                                                                       pienentynyt huomattavasti.
+ Materiaalinäytteet, eristetila   Lähes kaikissa näytteissä havaittiin hyvin           Näytteen bakteeripitoisuus min. 100 000 pmy/g
+ 40 mm                            runsasta bakteerikasvua. Yhdessä näytteessä          viittaa bakteerikasvuun materiaalissa.
+                                  havaittiin asumisterveysasetuksen raja-arvon         Sienikasvusto materiaalissa viittaa
+                                  ylittävää mikrobikasvua. Näyte kerättiin             materiaalissa olevaan kosteus- ja
+                                  rakennuksen päätyseinästä noin 1 m                   mikrobivaurioon. Mikäli materiaalissa
+                                  korkeudelta maanpinnasta. Avauksen toisella          havaitaan vain suuri bakteeripitoisuus, tämä
+                                  puolella on varastohuone. Näytteenottopiste oli      voi johtua myös materiaalin likaisuudesta,
+                                  hyvin lähellä kellarin betonirungon päällä ja on     joten ainoastaan bakteeripitoisuuden
+                                  todennäköistä, että tuolle kohdalle kohdistuu        perusteella ei voida tehdä johtopäätöstä
+                                  paljon kosteusrasitusta. On mahdollista, että        materiaalin vaurioitumisesta.
+                                  julkisivun muurauksen ja betonirakenteen             Näytteen M10 kohdalla havaittiin
+                                  liittymäkohta on hieman epätiivis, jolloin           mikrobikasvua asumisterveysasetuksen
+                                  ilmavuoto voi kylmentää eristetilaa ja näin          toimenpiderajan ylittävän pitoisuutena.
+                                  nostaa suhteellista kosteutta mahdollistaen          Näytteen M10 näytteenottokohdan
+                                  mikrobikasvun.                                       sisäpuolella on varastotila, jossa ei oleskella.
+                                                                                       Eristemateriaalit ovat hyvin vanhoja ja on
+                                  Muiden materiaalinäytteiden osalta ei havaittu       mahdollista, että niissä esiintyy kuollutta
+                                  epätavallista sieni-itiökasvua tai merkittävissä     mikrobikasvustoa. Siksi on tärkeää huolehtia,
+                                  määrin indikaattorilajien esiintymistä.              että sisäilmaa ei kohdistu ilmavirtauksia
+
+
+
+
+           Järvenpään kaupunki • PL 41, 04401 Järvenpää • Vaihde (09) 27 191 • www.jarvenpaa.fi
+
+--- page 7 ---
+18.8.2022                7
+
+
+
+
+                                                                                 ulkoseinien eristetilasta.
+                                                                                 Havaintojen ja näytteenottojen perusteella
+                                                                                 ulkoseinien villatäytöt eivät ole yleisesti
+                                                                                 mikrobivaurioituneita, mutta materiaalit
+                                                                                 aiheuttavat sisäilmanlaadulle melko yhtenevän
+                                                                                 riskin ikkunoiden vanhojen pielitäyttöjen
+                                                                                 kanssa.
+
+                                                                                 Määriteltäessä julkisivujen korjauslaajuutta,
+                                                                                 tulee tämän raportin tulokset ottaa huomioon.
+                                                                                 Julkisivun eristetilan aiheuttamien sisäilman
+                                                                                 laadun heikkenemisen riskien poistamiseksi
+                                                                                 kokonaan, tulee vanhat vaurioituneet eristeet
+                                                                                 poistaa kauttaaltaan ja julkisivurakenne uusia
+                                                                                 kosteusteknisesti toimivaksi tuulettuvaksi
+                                                                                 rakenteeksi. Suunnitteluvaiheessa voidaan
+                                                                                 tutkia myös vaihtoehtoisia kevyempiä
+                                                                                 korjaustoimenpiteitä, mikäli niiden perusteella
+                                                                                 pystytään varmistumaan, että riski sisäilman
+                                                                                 laadun heikkenemiselle jää riittävän
+                                                                                 vähäiseksi.
+ Materiaalinäytteet,         Ulkoseinien eristetilan tervapapereista kerättiin   Mahdollisten purkutöiden yhteydessä
+ ulkoseinärakenteen          4 materiaalinäytettä PAH-analyysiin. Näytteet       eristetilan tervapaperit tulee käsitellä RATU-
+ ilmansulkupaperi            toimitettiin Labroc Oy:n laboratorioon              kortissa 82-0381 (Kivihiilipikeä sisältävien
+                             17.12.2018.                                         rakenteiden purku) kuvattujen ohjeiden
+                             PAH1 näytteen PAH-yhdisteiden                       mukaan. Tervapaperien iästä ja herkästi
+                             kokonaispitoisuus ylittää raja-arvot.               haihtuvien yhdisteiden vähyydestä johtuen ei
+                             Muiden näytteiden pitoisuudet olivat selvästi       ole todennäköistä, että ne vaikuttavat
+                             matalampia. Näytteissä ei havaittu kevyimpiä        sisäilman laatuun. Havaittu korkea PAH-
+                             yhdisteitä kuten Naftaleenia, joka on               pitoisuus vaikuttaa vain mahdollisten
+                             vuosikymmenten aikana haihtunut                     rakenteiden purkutöiden aikana tarvittaviin
+                             materiaalista.                                      suojauksiin ja jätteiden käsittelyyn.
+ Materiaalinäytteet,         Kahdelle julkisivun rappauskerroksen                Näytteissä ei havaittu asbestia, materiaalien
+ asbestianalyysi             pinnoitenäytteelle ja yhdelle                       purkamista ja käsittelyä ei tarvitse tehdä
+                             eristevillanäytteelle tehtiin asbestianalyysi.      asbestityönä.
+                             Näytteet toimitettiin Labroc Oy:n laboratorioon
+                             17.12.2018.
+
+
+
+
+4 Korjattavuusarvio
+Kohteeseen on tehty koko rakennuksen korjattavuusarvio 5.12.2019, jonka perusteella on otettu kantaa
+korjaustarpeisiin ja suunnittelun lähtötietoihin ja niiden osalta tarvittaviin lisäselvityksiin.
+Korjattavuusarviossa on keskitytty aiemmissa tutkimuksissa todettuihin kosteusvaurioituneisiin tai
+sellaisiksi epäiltyihin rakenteisiin sekä muihin sisäilmanlaatuun mahdollisesti vaikuttaviin rakenneosiin,
+
+
+
+
+           Järvenpään kaupunki • PL 41, 04401 Järvenpää • Vaihde (09) 27 191 • www.jarvenpaa.fi
+
+--- page 8 ---
+18.8.2022                8
+
+
+
+
+materiaaleihin sekä mahdollisiin muihin sisäilmanlaatuun vaikuttaviin tekijöihin. Korjattavuusarvion
+lähtökohtana on pidetty, että kaikki vaurioitunut rakennusmateriaali poistetaan rakenteista, mikäli se on
+mahdollista. Korjattavuusarviossa ei ole huomioitu rakennuksen talotekniikkaa.
+
+Alla taulukossa on esitetty korjattavuusarvion yhteenveto pääpiirteittäin.
+
+Korjattavuusarvion laatija: FCG Suunnittelu ja tekniikka Oy
+
+ Rakenneosa / Järjestelmä    Korjattavuusarvio                                  Jatkotoimenpiteet ja
+                                                                                korjaustoimenpidesuositukset,
+                                                                                suunnittelun lähtötiedot
+ Rakennuksen vierustat ja    Piha-alueen korjaaminen kuivatusrakenteiden        Selvitys rakentamisen, ojituksen ja
+ kuivatusrakenteet           korjaamisen yhteydessä. Maapinnan kaltevuus        maankaivuun vaikutuksista pohjaveteen.
+                             muokataan viettämään poispäin rakennuksesta.       Kohteeseen suositellaan salaojajärjestelmän
+                             Salaojat on uusittu vuonna 1997 ja niiden          uusimista ja salaojavesien (pohjaveden)
+                             tekninen käyttöikä on noin 30 vuotta. Salaojien    ohjaamista pois rakenteista toimintavarman
+                             nykykunnosta ei ollut merkintää lähtötiedoissa.    järjestelmän avulla. Alapohja- ja maanvastaiset
+                             Salaojien tarkoitus korkean pohjaveden alueella    rakenteet tulee suunnitella vedenpainetta
+                             on estää veden pinnan nousu täyttömaassa           vastaan. Korjauksien yhteydessä asennetaan
+                             salaojituksen korkeusasemaa ylemmäksi eli          myös sisäpuolinen salaojitus, jonka tarkoitus
+                             käytännössä estää veden pinnan nousun              on estää pohjaveden pinnan nousu
+                             alapohjarakenteisiin. Lähtötietojen mukaan         alapohjarakenteisiin. Tarvittavat
+                             salaojavedet (pohjavesi) on ohjattu ilmeisesti     sadevesijärjestelmän korjaustyöt/uusiminen
+                             sadevesipumppaamoon, jolloin pumppaamon            samanaikaisesti salaojakorjauksien
+                             toiminnan aikana pohjavesi ei pääse nouse-         yhteydessä. Kiinteistöön asennetaan jatkossa
+                             maan kellaritiloihin. Järjestelmä on epävarma,     kaksi sadevesipumppaamoa. Korjaamisessa
+                             sillä yksittäinen toimintahäiriö mahdollistaa      tulee ottaa huomioon asemakaavassa esitetyt
+                             kosteusvaurion rakenteisiin.                       vaatimukset.
+ Perustukset                 Rakennus on paalutettu puupaalujen varaan,         Pohjaveden pysyvä alentaminen vaatii
+                             jotka vaativat toimiakseen hapettoman tilan.       paalutuksen uusimisen sekä mahdollisia
+                             Ympäristön pohjaveden pinnan tason pysyttävä       muutostöitä piha-alueella. Ennen
+                             puupaaluja yläpintaa korkeammalla.                 korjaustoimenpiteisiin ryhtymistä tulee
+                             Asemakaavan mukaan alueen pohjaveden tasoa         selvittää puupaalujen nykytilanne ja niiden
+                             ei saa alentaa. Korkea pohjaveden pinta            käyttökelpoisuus.
+                             aiheuttaa maanvaraisille rakenteille merkittävää
+                             kosteus- ja vedenpaineenrasitusta, joita tulee     Huomio hankesuunnitteluvaiheessa:
+                             vähentää uusilla kuivatusrakenteilla.              Hankkeessa ei ole tarkoitus alentaa
+                                                                                pohjavedenpintaa pysyvästi. Mikäli tällainen
+                                                                                tarve joskus ilmenee, on varmistettava sen
+                                                                                vaikutus myös muuhun ympäristöön.
+ Maanvastaiset rakenteet     Maanvastaisissa rakenteissa (MS1) on todettu       Tojalevyn poistaminen rakenteista tehdään
+                             laajasti mikrobivaurioitunutta Tojalevyä,          purkamalla sisäpuolinen kuorimuuraus ja
+                             rakenteesta tulee ensisijaisesti poistaa           poistamalla vaurioitunut eristekerros.
+                             vaurioitunut materiaali. Maanvastaisten seinien    Sisäpuolelle ei asenneta uutta eristekerrosta,
+                             ulkopuolinen vedeneristys on toteutettu vuonna     vaan rakenteet tulee pinnoittaa sisäpuolelta
+                             1997. Vedeneristyksen käyttöikä on noin 20         hyvin vesihöyryä läpäisevällä pinnoitteella.
+                             vuotta, rakenteen vedeneristys on käyttöikänsä     Rakenteen vedeneristys tulee uusia
+
+
+
+
+          Järvenpään kaupunki • PL 41, 04401 Järvenpää • Vaihde (09) 27 191 • www.jarvenpaa.fi
+
+--- page 9 ---
+18.8.2022                9
+
+
+
+
+                            päässä.                                             huomioiden korkean pohjaveden vaikutus,
+                                                                                rakenteeseen suunnitellaan vedeneristys
+                                                                                vedenpainetta vastaan.
+
+                                                                                B-siiven perusmuurin rakenteiden
+                                                                                selvittäminen. Kantava sisäpuolinen
+                                                                                tiilimuuraus luo haasteita suunnitellessa
+                                                                                rakenteita vedenpainetta vastaan.
+
+                                                                                Putkikanaalit puretaan alapohjarakenteiden
+                                                                                korjaamisen yhteydessä.
+Alapohjat                   Alapohjarakenne on altistunut merkittävälle         Alapohjarakenteen korjaaminen vaatii koko
+                            kosteusrasitukselle sekä kosteusvaurioille.         rakenteen uusimista ja uudet rakenteet tulee
+                            Alapohjarakenteen kosteusvauriot johtuvat           suunnitella huomioiden pohjaveden
+                            korkeasta pohjavedestä. Alapohjarakenne on          aiheuttama vedenpaine. Korjauksien ajaksi
+                            erityisen altis kosteusvaurioille, koska jo         pohjaveden pintaa tulee alentaa korjattavan
+                            yksittäinen sadevesipumppaamon                      pinnan alapuolelle, kunnes uudet rakenteet
+                            toimintahäiriö aiheuttaa pohjaveden pinnan          ovat valmiit. Alapohjarakenteisiin tulee
+                            nousun rakenteisiin.                                kohdistumaan merkittävää kosteusrasitusta ja
+                                                                                vedenpainetta myös tulevaisuudessa
+                                                                                pohjavedentason pysyessä nykyisellään.
+Runko                       Välipohjarakenteista tulee ensisijaisesti poistaa   Rakennuksen ylälaattapalkistoihin ei tarvitse
+                            vaurioitumisherkät materiaalit, kuten               kohdistaa merkittäviä korjaustoimenpiteitä,
+                            kotelorakenteiden olemassa olevat                   koska niissä ei todettu orgaanista tai
+                            muottilaudat sekä kellarin ja 1. kerroksen väli-    vaurioitunutta materiaalia. Rakenteet vaativat
+                            pohjassa todetut Tojalevyt.                         oletettavasti pintamateriaalien uusimista.
+
+                                                                                Kotelopalkiston muottilautojen poistaminen
+                                                                                rakenteesta.
+Julkisivut                  Ulkoseinärakenteen eristekerros on vaurioitunut     Purkutöissä tulee huomioida tervapaperin
+                            osittain aikaisempien kuntotutkimusten              purkaminen voimassa olevien
+                            perusteella. Tällöin korjausvaihtoehtona on         viranomaisohjeiden mukaisesti. Kohteeseen
+                            julkisivumuurauksen ja rappauksen purkaminen        suositellaan lähtökohtaisesti osaksi
+                            ja olemassa olevan eristekerroksen poistaminen      vaurioituneen lämmöneristeen poistamista ja
+                            tai ulkoseinärakenteen kauttaaltaan                 uuden julkisivumuurauksen sekä rappauksen
+                            tiivistäminen sisäpuolelta. Korjaustavan valintaa   toteutusta. Korjauksen yhteydessä korjataan
+                            vaikuttaa merkittävästi myös rakennuksen            myös ikkunaliittymien ja suojapellityksien
+                            julkisivurappauksen vaurioitumisaste. Jos           puutteet. Ulkoseinärakenteen
+                            julkisivurappaus on pahoin vaurioitunutta, on       korjausvaihtoehdot määritellään
+                            perusteltua purkaa julkisivumuuraus ja poistaa      rakennusfysikaalisen mallin perusteella.
+                            osittain vaurioinut lämmöneriste korjauksen         Ikkunoille suositellaan kattavaa korjausta,
+                            yhteydessä. Olemassa olevan eristekerroksen         jonka yhteydessä vanhat, ylimääräiset
+                            säilyttäminen vaatii sisäpuolisten liittymien       tiivistykset poistetaan kauttaaltaan ja
+                            tiivistämistä kauttaaltaan sekä niiden tiiveyden    ikkunoiden käynti sekä kiinnitykset
+                            varmistamisen. Tiivistyskorjauksilla ei             tarkistetaan. Ennen korjauksen toteutusta
+                            kuitenkaan suositella pitkäaikaiseksi ratkaisuksi   tulee selvittää apukarmien kunto ja ikkunoiden
+                            vaan siirtäväksi korjaukseksi. Uusittujen           nykyinen kiinnitystapa. Jos apukarmien
+                            ikkunoiden asennuksessa esiintyy puutteita.         todetaan vaurioituneen, on ikkunat irrotettavat
+                                                                                korjauksen ajaksi. Peruskorjauksen yhteydessä
+
+
+
+
+         Järvenpään kaupunki • PL 41, 04401 Järvenpää • Vaihde (09) 27 191 • www.jarvenpaa.fi
+
+--- page 10 ---
+18.8.2022               10
+
+
+
+
+                                                                                 tulee harkita myös ikkunoiden uusimista
+                                                                                 kauttaaltaan, pois lukien alkuperäiset
+                                                                                 puuikkunat.
+ Yläpohja ja vesikatto       Alkuperäisten suunnitelmien perusteella             Rakenteen korjaaminen vaatii nykyisten
+                             yläpohjarakenteessa on orgaanista materiaalia,      rakenteiden purkamista kantaviin rakenteisiin
+                             johon saattaa muodostua mikrobivaurioita, jos       asti. Kotelopalkiston osalta yläpuolinen
+                             rakenteeseen pääsee kosteutta. Kosteutta voi        betonilaattaa puretaan ja rakenne
+                             rakenteeseen päästä esimerkiksi vesikatteen         puhdistetaan. Vesikate uusitaan ja
+                             epätiiviistä liitoskohdista.                        vaurioituneet puuosat uusitaan korjauksen
+                                                                                 yhteydessä.
+ Räystäät ja syöksytorvet    Jos räystäsrakenteiden vauriot eivät ole            Räystäsrakenteet katselmoidaan julkisivun tai
+                             edenneet merkittävästi vuodesta 2016, voidaan       yläpohjan kuntotutkimuksien yhteydessä
+                             rakenteet korjata oletettavasti                     aistinvaraisesti. Tutkitaan rakenteiden
+                             betonikorjausmenetelmillä.                          nykyinen vaurioitumislaajuus ja määritetään
+                                                                                 niiden perusteella korjaustapa.
+                                                                                 Räystäsrakenteet suositellaan uusittavaksi tai
+                                                                                 korjattavaksi vaurioiden mukaisessa
+                                                                                 laajuudessa.
+
+
+
+
+5 Julkisivun, vesikaton ja ikkunoiden
+  kuntotutkimus
+Julkisivun, vesikaton ja ikkunoiden kuntotutkimus 18.9.2020. Tutkimuksen havainnot, tulokset ja
+johtopäätökset ja toimenpidesuositukset on esitetty pääpiirteittäin alla taulukossa:
+
+Tutkimuksen laatija: Vahanen Rakennusfysiikka Oy
+
+ Rakenneosa / Järjestelmä    Havainnot ja tulokset                               Kuntotutkimuksen johtopäätös ja
+                                                                                 toimenpidesuositukset
+ Betonirakenteet             Perusmuurin, julkisivun ja räystäskourun            Betonirakenteiden ikää voidaan jatkaa.
+                             betonirakenteiden kunto on sekä ulkoisesti
+                             aistinvaraisten arvioiden että                      Sokkelibetonin katsotaan olevan toimivaa eikä
+                             laboratorioanalyysien perusteella tyydyttävä.       itse betonirakenteiden katsota tarvitsevan
+                             Merkittävimmät ulkoisesti näkyvät vauriot ovat      merkittäviä korjaustoimenpiteitä elinkaaren
+                             irtoamassa olevat tai jo irronneet sokkelin         jatkamiseksi. Suositellut korjaustoimenpiteet
+                             liuskekivilaatat sekä betoniräystäässä olevat       ovat esteettisiä eli liuskekivipinnoitteen
+                             lohkeamat ja halkeamat.                             korjaamista.
+                             Ohuthietutkimuksessa aukonylityspalkkien
+                             betoni luokiteltiin tyydyttäväksi / välttäväksi.
+                             Käytetty betoni itsessään on teknisesti
+                             kunnossa, sillä pakkashalkeilua tai kiteytymiä ei
+
+
+
+
+          Järvenpään kaupunki • PL 41, 04401 Järvenpää • Vaihde (09) 27 191 • www.jarvenpaa.fi
+
+--- page 11 ---
+18.8.2022               11
+
+
+
+
+                               todettu olevan merkittävästi.
+Ikkunat                        Ikkunat ovat tarkastushetkellä noin 10–15            Suositellaan ikkunoiden kunnostusta
+                               vuotta vanhoja. Ikkunoiden                           peruskorjauksen yhteydessä.
+                               korjattavuusselvityksessä tarkastettujen
+                               ikkunoiden perusteella rakennuksen MSE-
+                               puuikkunoissa havaittiin tyypillistä
+                               ikääntymiseen liittyvää vaurioitumista.
+                               Tehdyn tarkastuksen perusteella ikkunat ovat
+                               kunnostettavissa, kunnostuksilla ikkunoiden
+                               käyttöikää saadaan jatkettua.
+Betoniräystäät,                Ohuthietutkimuksessa räystäskourun betoni            Räystäskouruihin suositellaan seuraavia
+laboratoriotutkimukset         luokiteltiin tyydyttäväksi. Betonirakenne on yhä     korjaustoimenpiteitä:
+                               toimiva ja sen elinkaarta voidaan jatkaa.            · Alapinnan terästen suojaamien ruostumiselta
+                               Betonisissa räystäskouruissa runsaasti               · Lohkeamien ja halkeamien korjaus
+                               teräskorroosion aiheuttamia lohkeamia kourun         betonikorjausmenetelmin
+                               alapinnassa. Karbonatiosoitumissyvyydet ovat         · Räystään betonirakenteiden pinnoitus
+                               pieniä räystään ulkopinnasta (5–17 mm)               · Peltikourujen ja syöksytorvien uusiminen
+                               Rakenneavauksien perusteella räystään
+                               betonirakenne jatkuu pitkälle seinälinjan sisälle
+                               ja räystään kannatus on tukeva ja riittävä.
+Vesikatto                      Vesikatto yleisesti tyydyttävässä kunnossa.          Haljenneet kattotiilet suositellaan
+                               Merkittäviä rakenteellisia puutteita tai vaurioita   tutkimuksien perusteella uusittavaksi ja
+                               ei ole havaittu tehdyissä tutkimuksissa. Katolla     peltikate huoltomaalaattavaksi.
+                               havaittiin tutkimuksissa yksittäisiä haljenneita     Kattoturvatuotteet uusitaan.
+                               kattotiiliä. Peltikatetun osan pellin pinnoite
+                               todettiin olevan huonossa kunnossa. Vesikaton
+                               kattoturvatuotteissa havaittiin merkittäviä
+                               puutteita lapetikkaiden kiinnityksissä.
+Materiaalinäytteet,            Ulkoseinä- ja ikkunaeristeisiin tehtyjen             Ulkoseinärakenteissa olevan mikrobikasvun
+                               mikrobianalyysien mukaan julkisivujen                vaikutusta sisäilmaan tulee arvioida
+                               lämmöneristeissä on mikrobikasvua. Viidessä          sisäpuolelta tehtyjen havaintojen ja
+                               näytteessä seitsemästä tutkittiin olevan selvää      tutkimusten perusteella liittyen
+                               mikrobikasvua.                                       rakenneliittymien tiiveyteen ja rakennuksen
+                                                                                    painesuhteisiin.
+Ulkoseinän                     Ulkoseinän eristenäytteet 4 kpl on otettu
+lämmöneristekerros             ikkunoiden välittömästä ympäristöstä niiden
+                               alapuolelta. Yhdessä ulkoseinäeristeen
+                               näytteessä todettiin olevan epäily
+                               mikrobikasvussa ja yhdessä ei havaittu
+                               mikrobikasvua. Kahdessa näytteessä oli selkeää
+                               mikrobikasvustoa.
+Ikkunakarmin eriste            Ikkunakarmin eristenäytteissä 3 kpl havaittiin
+                               selkeä mikrobikasvisto materiaalissa.
+
+
+
+
+            Järvenpään kaupunki • PL 41, 04401 Järvenpää • Vaihde (09) 27 191 • www.jarvenpaa.fi
+
+--- page 12 ---
+18.8.2022               12
+
+
+
+
+6 Rakennetekninen kuntotutkimus
+Rakenneteknisen kuntotutkimus 31.8.2020. Tutkimuksen tavoitteena oli selvittää rakenteet ja niiden
+kunto aistinvaraisten menetelmien, rakenneavauksien, sekä materiaalinäytteiden analysoinnin avulla
+tulevan perusparannuksen suunnittelun lähtötiedoiksi aiemmin laaditun tutkimusohjelman (12.5.2020,
+Vahanen Suunnittelupalvelut Oy) pohjalta. Alla taulukossa on esitetty kuntotutkimuksen tulokset
+pääpiirteittäin:
+
+Tutkimuksen laatija: Vahanen Rakennusfysiikka Oy
+
+ Rakenneosa / Järjestelmä   Havainnot ja tulokset                               Kuntotutkimuksen johtopäätös ja
+ / tutkimusmenetelmät                                                           toimenpidesuositukset
+                                                                                kuntotutkimuksen perusteella
+ Perustukset ja alapohja    Rakennuksen alapohjissa on useita                   Mosaiikkibetonisissa, laatoitetuissa ja
+ /rakenneavaukset ja        putkikanaaleja, joissa on huonokuntoisia,           maalatuissa lattioissa korkeat betonilaatan
+ materiaalinäytteet         asbestipitoisia putkieristeitä, joiden takia        kosteudet eivät suoraan aiheuta ongelmia, sillä
+                            kanaaleissa on asbestialtistumisvaara.              rakenteet sietävät hyvin kosteutta ja päästävät
+                            Alapohjarakenteiden kunto pääosin välttävä tai      jonkin verran vesihöyryä läpi. Kosteuden
+                            huono lämmöneristeen puuttumisen ja                 kohotessa liian korkeaksi voi muovimatosta ja
+                            ikääntyneen vedeneristeen takia. Pohjaveden         mattoliimasta voi haihtua kemiallisia
+                            nousee melko lähelle lattiapintaa, joka             emissioita sisäilmaan ja muovimaton alle voi
+                            aiheuttaa voimakasta kosteusrasitusta ala-          muodostua mikrobikasvustoa. Lattioiden
+                            pohjarakenteille. Viiltomittausten perusteella      lisäksi kosteuden noustessa kapillaarisesti
+                            osassa luokkatiloja muovimaton alapuolinen          maanpaine- ja väliseinien alaosiin, se saattaa
+                            suhteellinen kosteus on liian korkea.               aiheuttaa kosteudelle herkkiin rakenteisiin
+                            Suhteellinen kosteus lattianpäällysteen alla,       vaurioita, kuten tasoitteisiin.
+                            liimatilassa ei saa nousta yli 85 %RH.              Alapohjarakenteen korjaussuunnittelussa tulee
+                            Alapohjarakenteissa oleva bitumisively ei sisällä   huomioida nykyisen pohjavedenpinnan taso ja
+                            asbestia, mutta sivelyn PAH-pitoisuudet             sen vaikutus rakennuksen
+                            ylittävät vaarallisen jätteen raja-arvon.           puupaaluperustuksiin. Alapohjan
+                                                                                pintamateriaaleiksi on valittava
+                                                                                vesihöyrynläpäiseviä tuotteita.
+ Maanpaineseinät,           Maanpaineseinien sementtilastuvillalevystä          Rakenteisiin kohdistuva ulkopuolinen
+ materiaalinäytteet         otettiin yhteensä viisi materiaalinäytettä          kosteusrasitus, sekä alapohjasta kapillaarisesti
+                            mikrobianalyysiä varten eri puolilta rakennusta.    seinien alaosiin nouseva kosteus on
+                            Näytteet sisälsivät pääasiassa sädesientä ja        huomioitava rakenne- sekä rakenneliittymien
+                            yksittäisiä kosteusvaurioindikaattorimikrobeja,     suunnittelussa. Korjauksessa on lisäksi
+                            jotka esiintyvät jo matalassakin                    huomioitava sementtilastuvillalevyissä
+                            kosteuspitoisuudessa (75 % RH...80 % RH).           havaitut mikrobivauriot.
+                            Maanpaineseinien sementtilastuvillalevyistä
+                            otettujen materiaalinäytteiden perusteella
+                            rakenteissa on laajoja mikrobivaurioita.
+                            Otetuista näytteistä kahdesta viidessä oli selvä
+                            mikrobikasvu rakenteessa ja kolmessa viidestä
+
+
+
+
+          Järvenpään kaupunki • PL 41, 04401 Järvenpää • Vaihde (09) 27 191 • www.jarvenpaa.fi
+
+--- page 13 ---
+18.8.2022                 13
+
+
+
+
+                             epäily mikrobikasvusta. Kosteusmittausten
+                             perusteella maanpaineseiniin kohdistuu
+                             voimakasta kosteusrasitusta ulkopuolelta.
+Yläpohja, rakenneavaukset,   Yläpohjan rakenteet olivat havaintojen mukaan        Yläpohjarakenteen massiivibetonisen alalaatan
+materiaalinäytteet           hyväkuntoiset. Purueristeestä otetuista              ilmatiiveys on lähtökohtaisesti hyvä, mutta
+                             näytteistä ei havaittu mikrobianalyysin mukaan       rakenteen epätiiveyskohtien (halkeamat,
+                             viitteitä vauriosta eikä rakenneavauksista           läpiviennit, liittymät) kautta yläpohjan
+                             havaittu hajuja. Ullakolla ei havaittu               eristetilan epäpuhtaudet saattavat päästä
+                             kattovuotojen aiheuttamia jälkiä yläpohjan           ainakin paikoitellen kulkeutumaan sisäilmaan
+                             palopermannon päällä. Ullakolle jälkikäteen          heikentäen sen laatua. Rakennuksen
+                             tehdyissä IV-konehuoneissa havaittiin veden          painesuhteiden takia rakennuksen yläosat ovat
+                             lammikoitumisesta aiheutuneita jälkiä ja suoria      vähemmän alipaineisia kuin alaosat, jolloin
+                             vesireittejä vedeneristeenä toimivan                 rakennuksen yläpohjassa olevien vaurioiden
+                             muovimaton läpi yläpohjarakenteeseen. Näille         sisäilmavaikutukset ovat yleensä pienemmät
+                             kohdin ei tehty rakenneavauksia, mutta on            kuin rakennuksen alaosien vaurioiden.
+                             todennäköistä, että alapuolella oleva rakenne        Yläpohjan purueristeiden mahdolliset vauriot
+                             on voinut vaurioitua.                                on huomioitava peruskorjauksen yhteydessä
+                                                                                  rakenneliittymien ilmatiiveyden
+                                                                                  parantamisella tai eristeiden poistolla.
+                                                                                  Palopermannon riittävä tuenta huomioitava
+                                                                                  peruskorjauksessa.
+Välipohjat,                  Välipohjien pintamateriaalit ovat monin paikoin      Rakennuksen peruskorjauksessa tulee
+materiaalinäytteet,          kuluneet ja vinyylilaatat irtoilivat. Osassa         huomioida rakenteen ontelotiloissa olevat
+asbestianalyysi              vinyylilaattoja havaittiin erillisen haitta-         kosteudelle altistuneet muottilaudat ja muu
+                             aineraportin mukaan asbestipitoista mustaa           rakennusjäte, jotka muodostavat riskin
+                             kiinnitysliimaa.                                     nykyisenään sisäilmalle.
+                             Kaksoislaattapalkistojen sisällä ei havaittu puru-
+                             /kutterieristeitä, mutta rakenteeseen jätetyissä     Rakenteeseen ei kohdistu poikkeuksellista
+                             muottilaidoissa havaittiin silminnähtäviä            kosteusrasitusta, joten vaikka tasaushiekan
+                             vaurioita ulkoseinälinjoilla ja wc-tilan             sisällä onkin puujätettä, siitä ei ole sisäilmalle
+                             alapuolella. Ontelossa olleista                      ja rakenteen toimivuudelle haittaa.
+                             rakennusjätteestä otetuissa materiaalinäytteistä
+                             havaittiin lisäksi epäily tai selvä viite
+                             mikrobivauriosta. Poikkeavia hajuja ei
+                             kuitenkaan havaittu.
+                             Ylälaattapalkistojen rakenteissa ei havaittu
+                             merkittäviä puutteita tai ongelmia. Yhdessä
+                             rakenneavauksessa tasaushiekan sisällä oli
+                             puujätettä, joka oli kuitenkin kuivaa eikä
+                             aistinvaraisesti havaittu hajuja.
+
+
+
+
+         Järvenpään kaupunki • PL 41, 04401 Järvenpää • Vaihde (09) 27 191 • www.jarvenpaa.fi

@@ -1,0 +1,250 @@
+--- page 1 ---
+Hankinnan kohteen kuvaus
+Senaatti-kiinteistöjen turvallisuuspalvelukeskuksen
+hälytystenkäsittelyjärjestelmän hankinta
+
+--- page 2 ---
+Hankinnan kohteen
+kuvaus
+
+2/7
+
+7.5.2026
+
+Sisällys
+1
+
+Senaatti-kiinteistöistä ja Turvallisuuspalvelukeskuksesta ............................................................ 3
+
+2
+
+Hankinnan kohde ....................................................................................................................................... 3
+
+2.1
+
+Hankinnan sisällön rajaukset ja täsmennykset ........................................................................ 4
+
+2.2
+
+Järjestelmäarkkitehtuuri ................................................................................................................... 4
+
+2.3
+
+Integraatiot ........................................................................................................................................... 5
+
+2.4
+
+Käyttöönottoprojekti......................................................................................................................... 6
+
+2.5
+
+Ylläpitopalvelut.................................................................................................................................... 6
+
+2.6
+
+Erikseen tilattavat muut palvelut .................................................................................................. 7
+
+Senaatti-kiinteistöt
+Lintulahdenkatu 5 A, PL 237, 00531 Helsinki | Vaihde 0205 8111 | Y-tunnus 1503388-4 | senaatti.fi
+
+--- page 3 ---
+Hankinnan kohteen
+kuvaus
+
+3/7
+
+7.5.2026
+
+1 Senaatti-kiinteistöistä ja Turvallisuuspalvelukeskuksesta
+Senaatti-kiinteistöt on valtionhallinnon työympäristökumppani ja toimitila-asiantuntija.
+Olemme uusien työnteon tapojen ja työympäristöjen suunnannäyttäjä. Keskitetyt
+ratkaisumme auttavat asiakkaitamme tehostamaan toimintaansa ja säästämään
+toimitilakustannuksissa. Senaatin monialaiset ammattilaiset huolehtivat valtion
+kiinteistövarallisuudesta ja sen tehokkaasta käytöstä. Senaatin vastuulla on myös valtion
+käytöstä poistuneiden kiinteistöjen myynti ja kehittäminen. Vastuullisuus on keskeinen osa
+Senaatin kaikkea toimintaa.
+Turvallisuuspalvelut ovat keskeinen osa täyden palvelun työympäristöä. Valtionhallinnossa
+halutaan yhä useammin hankkia turvallisuusjärjestelmät ja -palvelut osana täyden palvelun
+työympäristöä. Käytännössä Senaatti-kiinteistöjen turvallisuusasiantuntijat kartoittavat ja
+analysoivat työympäristön turvallisuutta, kehittävät ja optimoivat turvallisuustasoa.
+Tuotamme turvallisuuspalveluita järjestelmien hankinnasta, toteutuksesta ja ylläpidosta aina
+vartiointi-, pääkäyttö- ja hälytysvalvontapalveluihin. Operatiiviseen palveluiden tuottamiseen
+Senaatilla on oma turvallisuuspalvelukeskus, jossa tuotamme hälytyskeskus- sekä
+turvatekniikan pääkäyttöpalveluita asiakkaillemme omalla henkilöstöllämme 24/7periaatteella. Tukeudumme hälytysvalvonnassa laajasti kohteissamme käytettävissä olevaan
+turvallisuusteknologiaan, ja meillä on kyky valvonnan lisäksi vaikuttaa kohteidemme
+toimintaan kaikkina vuorokauden aikoina. Turvallisuuspalvelukeskuksella on
+hälytyskeskusstandardi EN 50518:2019 kategoria 1:n mukainen sertifikaatti.
+
+2
+
+Hankinnan kohde
+Tämän hankinnan tavoitteena on hankkia Senaatin turvallisuuspalvelukeskuksen käyttöön
+uusi hälytystenkäsittelyjärjestelmä (AMS, alarm monitoring system) seuraavaksi
+sopimuskaudeksi nykyisen hankintasopimuksen tullessa elinkaarensa päähän.
+Hälytystenkäsittelyjärjestelmällä vastaanotetaan, käsitellään ja raportoidaan ensisijaisesti
+murtohälytysjärjestelmien lähettämää informaatiota ja sanomia hälytyskeskusstandardin
+EN50518 mukaisesti. Järjestelmä, säilyttää, järjestää, ohjaa ja hallinnoi asiakasdataa sekä
+mahdollistaa datan noutamisen ilmoituksensiirtojärjestelmästä. Järjestelmä pystyy
+vastaanottamaan tapahtumia erilaisista hälytysvastaanottimista ja protokollista (kuten Alerta,
+SIA IP, Iris SecureApps). Järjestelmällä voidaan vastaanottaa hälytyksiä myös esimerkiksi
+
+Senaatti-kiinteistöt
+Lintulahdenkatu 5 A, PL 237, 00531 Helsinki | Vaihde 0205 8111 | Y-tunnus 1503388-4 | senaatti.fi
+
+--- page 4 ---
+Hankinnan kohteen
+kuvaus
+
+4/7
+
+7.5.2026
+
+sähköpostitse, tekstiviestitse tai esimerkiksi hälyttämiseen käytettävistä ulkopuolisista
+mobiilisovelluksista ohjelmistorajapinnan kautta.
+Hankittavassa järjestelmässä varaudutaan vähintään 20 samanaikaiseen käyttäjään. Käyttäjien
+on voitava tehdä järjestelmässä kaikki tarpeelliset operaattori- ja pääkäyttötasoiset toimet
+käyttäjälle määritetyn käyttöoikeusprofiilin mukaisesti. Järjestelmässä ei tule olla rajoitteita
+valvottavien kohteiden, järjestelmien tai hälytyspisteiden määrän osalta.
+
+2.1 Hankinnan sisällön rajaukset ja täsmennykset
+Hankintaan sisältyy hälytystenkäsittelyjärjestelmä käyttöönottoprojekteineen, järjestelmään
+liittyvät tuki- ja ylläpitopalvelut sekä suoriteperusteisesti hankittavia muita
+asiantuntijapalveluita. Hankintaan ei sisälly:
+-
+
+Konesalipalveluita, alustoja kuten käyttöjärjestelmiä tai tietoliikennepalveluita;
+
+-
+
+Hälytysten vastaanottoon käytettäviä järjestelmiä tai palveluita (kuten Alerta);
+
+-
+
+Integroitavaa puhelinjärjestelmää;
+
+-
+
+Integroitavia kameravalvontajärjestelmiä
+
+2.2 Järjestelmäarkkitehtuuri
+Järjestelmä hankitaan täysin ”on premises”-toteutuksena ja asennetaan Senaatin
+hallinnoimaan tietojenkäsittely-ympäristöön, jonka turvaluokka on TL IV. Hankintaan kuuluu
+tuotantoympäristö ja testausympäristö, minkä lisäksi toimittajalla tulee olla oma kehitys- ja
+koulutusympäristö.
+Ennen käyttöönottoa järjestelmä tarkastetaan Senaatin tietoturvavaatimusten mukaisesti,
+mikä on järjestelmän hyväksytyn käyttöönottopäätöksen edellytys. Senaatti vastaa
+etäyhteysratkaisun toimittamisesta toimittajan palveluun hyväksytylle henkilöstölle ja
+järjestelmässä hyödynnetään 2-vaiheista kirjautumista (MFA). Tarkemmat arkkitehtuuriin
+liittyvät vaatimukset on esitetty liitteessä 2.
+
+Senaatti-kiinteistöt
+Lintulahdenkatu 5 A, PL 237, 00531 Helsinki | Vaihde 0205 8111 | Y-tunnus 1503388-4 | senaatti.fi
+
+--- page 5 ---
+Hankinnan kohteen
+kuvaus
+
+5/7
+
+7.5.2026
+
+2.3 Integraatiot
+Hankittavassa hälytystenkäsittelyjärjestelmässä tulee olla vaatimusmäärittelyn (liite 2)
+mukaiset integraatiorajapinnat, joita käytetään käyttöönottoprojektissa seuraavien
+järjestelmäintegraatioiden toteuttamiseen. Kameravalvontajärjestelmän integrointia lukuun
+ottamatta integrointivaatimukset ovat pakollisia.
+Puhelinjärjestelmä (pakollinen vaatimus)
+Integraation tavoitteena on yksinkertaistaa hälytysvalvontapalvelun yhteystietojen ylläpitoa ja
+hallintaa, ettei yhteystietoja tarvitse ylläpitää erikseen puhelinjärjestelmässä. Toiminnallisesti
+integraatio mahdollistaa järjestelmän operaattorille puhelinjärjestelmän puhelun
+käynnistämisen hälytysvalvonnan kohdetiedoille tallennetuille yhteyshenkilölle. Lisäksi
+hälytysvalvonnan kohdetiedoille merkattu yhteyshenkilö voidaan tunnistaa
+puhelinjärjestelmässä vastaanotetusta puhelusta. Puhelinjärjestelmä on Senaatin
+erillishankinta, joka toteutetaan tämän hankinnan jälkeen. Hankittavan järjestelmän
+vaatimuksiin sisällytetään yleisimmät integraatiorajapinnat integraatiota varten.
+Hälytyskeskusintegraatio (pakollinen vaatimus)
+Integraation tarkoituksena on mahdollistaa tehokas hälytysajovasteen tilaaminen ja
+raportointi valvottavaan kohteeseen. Kyseessä on kaksisuuntainen reaaliaikainen integraatio,
+joka mahdollistaa käsittelyyn otetun hälytyksen tiedot (kohde, osoite, asiakas, hälyttävä piste,
+partio-ohje) siirtäminen Senaatin kumppanina toimivalle vartiointiliikkeelle, joka tuottaa
+hälytysajopalvelua kohteeseen. Vartiointiliikkeeltä takaisin Senaatin
+hälytystenkäsittelyjärjestelmään siirtyy esimerkiksi tilatiedot partion saapumisesta ja
+poistumisesta kohteelta ja toimenpideraportti.
+Kohde- ja sopimustiedot (pakollinen vaatimus)
+Integraation tarkoituksena on vähentää manuaalista tiedon syöttämistä hakemalla tiedot
+automaattisesti Senaatin muihin järjestelmiin integroidusta sopimuksenhallintajärjestelmästä.
+Toiminnallisesti integraatio mahdollistaa toimeksiantosopimustietojen siirtämisen ulkoisesta
+järjestelmästä hälytystenkäsittelyjärjestelmään (sopimuksen alkamis- ja loppumispäivä,
+valvottavan kohteen yksilöintitiedot kuten nimi ja osoite sekä asiakasorganisaation nimi).
+
+Senaatti-kiinteistöt
+Lintulahdenkatu 5 A, PL 237, 00531 Helsinki | Vaihde 0205 8111 | Y-tunnus 1503388-4 | senaatti.fi
+
+--- page 6 ---
+Hankinnan kohteen
+kuvaus
+
+6/7
+
+7.5.2026
+
+Laskutustiedot (pakollinen vaatimus)
+Toiminnallisesti integraatio mahdollistaa asiakkaalta laskutettavan hälytysajon tietojen
+(päivämäärä ja kellonaika, kohde, asiakas ja hälytystapahtuman tiedot) siirtämisen ERPjärjestelmään laskun lähettämistä varten.
+Kameravalvontajärjestelmä (ehdollinen vaatimus)
+Toiminnallisesti integraatio mahdollistaa järjestelmän operaattorille sujuvan tavan suorittaa
+hälytyskuvavalvontaa kohteisiin, joissa on järjestelmän rajapintojen kanssa yhteensopiva
+kameratallenninjärjestelmä (kuvattu tarkemmin liitteessä 2). Integraatio mahdollistaa
+hälyttävään pisteeseen järjestelmässä linkitetyn kameran livekuvan ja tallenteen avaamisen
+ilman kameravalvontajärjestelmän käyttöliittymän avaamista.
+
+2.4 Käyttöönottoprojekti
+Ennen käyttöönottoprojektin aloittamista toimittaja laatii projektisuunnitelman järjestelmän
+käyttöönotosta. Projektisuunnitelmaa aletaan laatia yhteistyössä valitun toimittajan kanssa
+hankinnan päätyttyä. Käyttöönottoprojektiin sisältyy hälytysvalvontaan tarvittavien tietojen
+(kohteet, järjestelmät, asiakkaat ym.) migrointi nykyisestä hälytystenkäsittelyjärjestelmästä.
+Projektisuunnitelman tulee olla sellaisella tasolla, josta alalla toimiva ammattihenkilö saa
+selkeän kuvan projektin toteutuksesta ja sen sisällöstä ja joka ei ole ristiriidassa tai
+puutteellinen tarjouspyynnössä esitettyjen vaatimusten kanssa. Toimittaja täydentää
+projektisuunnitelmaa Senaatin kommenttien perusteella. Senaatti hyväksyy
+projektisuunnitelman ennen toimitusprojektin käynnistämistä. Käyttöönottoprojekti alkaa
+aikaisintaan tammikuussa 2027 ja uuden järjestelmän on oltava käytössä viimeistään
+kesäkuussa 2027. Mikäli järjestelmän käyttöönoton aloittamista Senaatin puolesta
+viivästetään, käyttöönottoprojekti voi kestää enintään 6 kuukautta ja Senaatti ilmoittaa
+projektin aloittamisesta viimeistään 2 kuukautta ennen.
+
+2.5 Ylläpitopalvelut
+Tuki- ja ylläpitopalveluiden tuottaminen käynnistyy, kun järjestelmä on hyväksytysti
+käyttöönotettu käyttöönottoprojektin päätteeksi. Tuki- ja ylläpitopalvelut tuotetaan
+etäyhteyksien ja niillä varmistetaan järjestelmän mahdollisimman häiriötön toiminta,
+
+Senaatti-kiinteistöt
+Lintulahdenkatu 5 A, PL 237, 00531 Helsinki | Vaihde 0205 8111 | Y-tunnus 1503388-4 | senaatti.fi
+
+--- page 7 ---
+Hankinnan kohteen
+kuvaus
+
+7/7
+
+7.5.2026
+
+Hankintaan liittyvän turvallisuussopimuksen luokitellun tiedon käsittelyrajoitteiden vuoksi
+Itsenäinen käyttövaltuus etäyhteyksin toteuttavaan ylläpitopalveluun voidaan myöntää vain
+Suomessa työskentelevälle hyväksytetylle henkilöstölle. Ylläpitopalvelua voidaan tuottaa
+myös Suomen rajojen ulkopuolelta, mutta toimittajan henkilöstölle ei tällöin anneta itsenäistä
+pääsyoikeutta järjestelmään vaan näkymä ja mahdollinen etäkäyttö järjestelmään annetaan
+rajoitetusti Senaatin toimesta esimerkiksi etätapaamisen kautta. Tuki- ja ylläpitopalvelut on
+määritelty tarkemmin liitteissä Vaatimusluettelo ja Palvelutasoehdot. Senaatti tulee
+kehittämään järjestelmää vuosittain koko sopimuksen voimassaolon ajan ja toimittajan tulee
+sitoutua tarjoamaan kehitystyötä Senaatille. Nämä kehitystyöt ja laajennukset toteutetaan
+omina projekteinaan, mikäli kehittäminen edellyttää useampia henkilötyöpäiviä tai useampia
+Senaatin toimittajia.
+
+2.6 Erikseen tilattavat muut palvelut
+Sopimuskauden aikana tehtävien ohjelmistokehitystöiden lisäksi Senaatti voi tilata
+toimittajalta asiantuntijatyötä esimerkiksi uusiin järjestelmäintegraatioihin ja
+ilmoituksensiirtojärjestelmin tai järjestelmän käytön tukeen ja koulutukseen liittyen.
+
+Senaatti-kiinteistöt
+Lintulahdenkatu 5 A, PL 237, 00531 Helsinki | Vaihde 0205 8111 | Y-tunnus 1503388-4 | senaatti.fi

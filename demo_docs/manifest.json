@@ -1,0 +1,738 @@
+[
+ {
+  "file": "no_utenriksdep_sat_market_dialogue.txt",
+  "original_filename": "Invitasjon til markedsdialog SAT.pdf",
+  "buyer": "Utenriksdepartementet",
+  "country": "NO",
+  "doc_date": "2026-10-23",
+  "source_url": "https://eu.eu-supply.com/app/rfq/rwlentrance_s.asp?PID=462351",
+  "procedure": "Markedsdialog om anskaffelse av SAT til Norges utenriksstasjoner",
+  "chars": 9565,
+  "set_label": "2026 procurement documents",
+  "path": "current/no_utenriksdep_sat_market_dialogue.txt",
+  "set": "current",
+  "folder": "Demo · 2026 documents"
+ },
+ {
+  "file": "pl_bpik_kompostownia_swz.txt",
+  "original_filename": "20260804 - BPIK - SWZ - Technologia kompostownia.pdf",
+  "buyer": "Bieruńskie Przedsiębiorstwo Inżynierii Komunalnej",
+  "country": "PL",
+  "doc_date": "2026-08-07",
+  "source_url": "https://platformazakupowa.pl/transakcja/1354011",
+  "procedure": "02/03/2026 „Dostawa i instalacja wyposażenia technologicznego do tlenowego przetwarzania odpadów w systemie membranowym na terenie kompostowni w Bieruniu”",
+  "chars": 80879,
+  "set_label": "2026 procurement documents",
+  "path": "current/pl_bpik_kompostownia_swz.txt",
+  "set": "current",
+  "folder": "Demo · 2026 documents"
+ },
+ {
+  "file": "pl_zakroczym_ice_rink_swz.txt",
+  "original_filename": "RIN.30.2026 SWZ.pdf",
+  "buyer": "Gmina Zakroczym",
+  "country": "PL",
+  "doc_date": "2026-10-07",
+  "source_url": "https://platformazakupowa.pl/transakcja/1387036",
+  "procedure": "RIN.271.30.2026 Dostawa, montaż i uruchomienie mobilnego lodowiska przy ul. Topólki w Zakroczymiu",
+  "chars": 98883,
+  "set_label": "2026 procurement documents",
+  "path": "current/pl_zakroczym_ice_rink_swz.txt",
+  "set": "current",
+  "folder": "Demo · 2026 documents"
+ },
+ {
+  "file": "fi_tekonurmi_urakkaohjelma.txt",
+  "original_filename": "Urakkaohjelma.pdf",
+  "buyer": "Ikaalisten kaupunki",
+  "country": "FI",
+  "doc_date": "2025-09-06",
+  "source_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/15867/enotice/29350/",
+  "procedure": "Valkean ruusun koulun laajennus kvr-urakkana",
+  "chars": 43480,
+  "set_label": "2026 procurement documents",
+  "path": "current/fi_tekonurmi_urakkaohjelma.txt",
+  "set": "current",
+  "folder": "Demo · 2026 documents"
+ },
+ {
+  "file": "en_veikkaus_gitlab_license.txt",
+  "original_filename": "Software Subscription License Agreement.zip",
+  "buyer": "Veikkaus Oy",
+  "country": "FI",
+  "doc_date": "2026-05-02",
+  "source_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/32056/enotice/48069/",
+  "procedure": "GitLab Services and Software Subscription / Licenses",
+  "chars": 73943,
+  "set_label": "2026 procurement documents",
+  "path": "current/en_veikkaus_gitlab_license.txt",
+  "set": "current",
+  "folder": "Demo · 2026 documents"
+ },
+ {
+  "file": "fi_senaatti_kohteen_kuvaus.txt",
+  "original_filename": "Liite 1 Hankinnan kohteen kuvaus.pdf",
+  "buyer": "Senaatti-kiinteistöt",
+  "country": "FI",
+  "doc_date": "2026-05-17",
+  "source_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/32728/enotice/49161/",
+  "procedure": "Senaatti-kiinteistöt - Hälytystenkäsittelyjärjestelmä",
+  "chars": 12025,
+  "set_label": "2026 procurement documents",
+  "path": "current/fi_senaatti_kohteen_kuvaus.txt",
+  "set": "current",
+  "folder": "Demo · 2026 documents"
+ },
+ {
+  "file": "fi_seinajoki_school_furniture_rfi.txt",
+  "original_filename": "Tarjouspyyntöluonnos.pdf",
+  "buyer": "Seinäjoen kaupunki",
+  "country": "FI",
+  "doc_date": "2026-09-16",
+  "source_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/37322/enotice/57241/",
+  "procedure": "TIETOPYYNTÖ: Alakylän koulun irtokalusteet 26086",
+  "chars": 25934,
+  "known_outcome": {
+   "tender_date": "2026-11-06",
+   "title": "26068 Alakylän koulun irtokalusteet",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/39822/enotice/61411/",
+   "subject": "doc",
+   "how_found": "Precursor match (same buyer, CPV, title words), AI-verified: plausible"
+  },
+  "set_label": "Past demo documents",
+  "path": "old_docs/fi_seinajoki_school_furniture_rfi.txt",
+  "set": "old",
+  "folder": "Demo · past documents"
+ },
+ {
+  "file": "en_dfo_air_travel_market_dialogue.txt",
+  "original_filename": "Questions for the Market Dialogue - Re-procurement of Framework Agreements for Air Travel.docx",
+  "buyer": "Statens innkjøpssenter v/DFØ",
+  "country": "NO",
+  "doc_date": "2025-05-05",
+  "source_url": "https://doffin.no/en/Notice/Details/2025-106988",
+  "procedure": "Markedsundersøkelse (RFI) - Statlige fellesavtaler om kjøp av flyreiser",
+  "chars": 12047,
+  "known_outcome": {
+   "tender_date": "2026-02-27",
+   "title": "Government Framework Agreements for Air Travel",
+   "url": "https://doffin.no/en/Notice/Details/2026-104187",
+   "subject": "doc",
+   "how_found": "Precursor match (same buyer, CPV, title words), AI-verified: strong"
+  },
+  "set_label": "Past demo documents",
+  "path": "old_docs/en_dfo_air_travel_market_dialogue.txt",
+  "set": "old",
+  "folder": "Demo · past documents"
+ },
+ {
+  "file": "fi_senaatti_scanned_page.pdf",
+  "original_filename": "image-only copy of a page of Liite 1 Hankinnan kohteen kuvaus.pdf",
+  "buyer": "Senaatti-kiinteistöt",
+  "country": "FI",
+  "doc_date": "2026-05-17",
+  "source_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/32728/enotice/49161/",
+  "procedure": "Senaatti-kiinteistöt - Hälytystenkäsittelyjärjestelmä",
+  "chars": 12025,
+  "note": "scanned test: no text layer",
+  "set_label": "2026 procurement documents",
+  "path": "current/fi_senaatti_scanned_page.pdf",
+  "set": "current",
+  "folder": "Demo · 2026 documents"
+ },
+ {
+  "file": "notice_feed_2026_autumn.csv",
+  "original_filename": "15 real notices (prior information, cancellations, awards with contract end) Sep–Nov 2026",
+  "buyer": "",
+  "country": "",
+  "doc_date": "2026-11-27",
+  "source_url": "Viran dataset notices",
+  "procedure": "notice feed",
+  "note": "table: read by algorithm",
+  "set_label": "2026 procurement documents",
+  "path": "current/notice_feed_2026_autumn.csv",
+  "set": "current",
+  "folder": "Demo · 2026 documents"
+ },
+ {
+  "file": "fi_D01_mankalan_koulu.txt",
+  "path": "facility/fi_D01_mankalan_koulu.txt",
+  "set": "old",
+  "folder": "Demo · past documents",
+  "original_filename": "Liite 1 _ Mankalan koulun peruskorjaus hankesuunnitelma .pdf",
+  "buyer": "Järvenpään kaupunki",
+  "country": "FI",
+  "doc_date": "2025-03-11",
+  "source_url": "https://jarvenpaa.cloudnc.fi/download/noname/{915f6fee-db6d-4619-94ce-b5b34fa9b01e}/69612",
+  "procedure": "Mankalan koulun peruskorjaushankkeen vaiheen 1 hankesuunnitelma",
+  "facility": "Mankalan koulu, Kytötie 73, 04430 Järvenpää",
+  "date_note": "Meeting attachment ('Liite 1') on Järvenpää's meeting-document system. PDF created 2025-03-24. Exact meeting/publication date not verified.",
+  "known_outcome": {
+   "tender_date": "2026-05-10",
+   "title": "Hilma hilma:FI:48597_20260510 - Järvenpään kaupunki: Mankalan koulun peruskorjaus",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/32371/enotice/48597/",
+   "subject": "doc",
+   "how_found": "renovation tender of the same building (address), Hilma / TED",
+   "value_eur": 8500000
+  },
+  "set_label": "Past demo documents"
+ },
+ {
+  "file": "fi_D02_mankalan_koulu.txt",
+  "path": "facility/fi_D02_mankalan_koulu.txt",
+  "set": "old",
+  "folder": "Demo · past documents",
+  "original_filename": "Liite _ Hankesuunnitelma, Mankalan koulun peruskorjaus vaiheet 1 ja 2 (16.06.2025) _ KH 22.9.2025.pdf",
+  "buyer": "Järvenpään kaupunki",
+  "country": "FI",
+  "doc_date": "2025-06-16",
+  "source_url": "https://jarvenpaa.cloudnc.fi/download/noname/{a68011ff-c187-4ef3-aed7-edb973e5d389}/72305",
+  "procedure": "Mankalan koulun peruskorjaushankkeen hankesuunnitelma (vaiheet 1 ja 2)",
+  "facility": "Mankalan koulu, Kytötie 73, 04430 Järvenpää",
+  "date_note": "File name says attachment to city board (KH) meeting 22.9.2025. PDF created 2025-09-15.",
+  "known_outcome": {
+   "tender_date": "2026-05-10",
+   "title": "Hilma hilma:FI:48597_20260510 - Järvenpään kaupunki: Mankalan koulun peruskorjaus",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/32371/enotice/48597/",
+   "subject": "doc",
+   "how_found": "renovation tender of the same building (address), Hilma / TED",
+   "value_eur": 8500000
+  },
+  "set_label": "Past demo documents"
+ },
+ {
+  "file": "fi_D03_mankalan_koulu.txt",
+  "path": "facility/fi_D03_mankalan_koulu.txt",
+  "set": "old",
+  "folder": "Demo · past documents",
+  "original_filename": "mankalan-hankkeen-infotilaisuus-4.3.2025.pdf",
+  "buyer": "Järvenpään kaupunki",
+  "country": "FI",
+  "doc_date": "2025-03-04",
+  "source_url": "https://jarvenpaa.fi/files/68d51f277a8678112a579bd35bafad97da2ac870/mankalan-hankkeen-infotilaisuus-4.3.2025.pdf",
+  "procedure": "Mankalan koulun peruskorjaus - infotilaisuus henkilöstölle, asukkaille ja huoltajille",
+  "facility": "Mankalan koulu, Kytötie 73, 04430 Järvenpää",
+  "date_note": "Presented at a public info session on 4.3.2025. PDF created 2025-03-14.",
+  "known_outcome": {
+   "tender_date": "2026-05-10",
+   "title": "Hilma hilma:FI:48597_20260510 - Järvenpään kaupunki: Mankalan koulun peruskorjaus",
+   "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/32371/enotice/48597/",
+   "subject": "doc",
+   "how_found": "renovation tender of the same building (address), Hilma / TED",
+   "value_eur": 8500000
+  },
+  "set_label": "Past demo documents"
+ },
+ {
+  "file": "fi_D04_kaukajarven_koulu.txt",
+  "path": "facility/fi_D04_kaukajarven_koulu.txt",
+  "set": "facility",
+  "folder": "Kaukajärvi school · Tampere",
+  "original_filename": "8944_sisailmatutkimus_20240628.pdf",
+  "buyer": "Tampereen kaupunki",
+  "country": "FI",
+  "doc_date": "2024-06-28",
+  "source_url": "https://tampere.fi/sites/default/files/2024-10/8944_sisailmatutkimus_20240628.pdf",
+  "procedure": "Kaukajärven koulun sisäilmaan liittyvät jatkotutkimukset ja altistumisolosuhdearvio",
+  "facility": "Kaukajärven koulu, Juvankatu 13, 33710 Tampere",
+  "date_note": "Original report 18.4.2024, updated 28.6.2024. Published as background material for zoning plan 8944; URL upload folder 2024-10. PDF modified 2024-09-30.",
+  "set_label": "Building projects (condition reports, project plans)"
+ },
+ {
+  "file": "fi_D05_kaukajarven_koulu.txt",
+  "path": "facility/fi_D05_kaukajarven_koulu.txt",
+  "set": "facility",
+  "folder": "Kaukajärvi school · Tampere",
+  "original_filename": "8944_LVISA_kuntotutkimus_20240717.pdf",
+  "buyer": "Tampereen kaupunki",
+  "country": "FI",
+  "doc_date": "2024-07-17",
+  "source_url": "https://www.tampere.fi/sites/default/files/2024-10/8944_LVISA_kuntotutkimus_20240717.pdf",
+  "procedure": "Kaukajärven koulu - TATE-kuntotutkimukset (LVISA)",
+  "facility": "Kaukajärven koulu, Juvankatu 13, 33710 Tampere",
+  "date_note": "Original report 5.4.2024, updated 17.7.2024. URL upload folder 2024-10. PDF modified 2024-09-30.",
+  "set_label": "Building projects (condition reports, project plans)"
+ },
+ {
+  "file": "fi_D06_kaukajarven_koulu.txt",
+  "path": "facility/fi_D06_kaukajarven_koulu.txt",
+  "set": "facility",
+  "folder": "Kaukajärvi school · Tampere",
+  "original_filename": "8944_vaihtoehtojen_vertailu_20240918.pdf",
+  "buyer": "Tampereen kaupunki",
+  "country": "FI",
+  "doc_date": "2024-09-18",
+  "source_url": "https://tampere.fi/sites/default/files/2024-12/8944_vaihtoehtojen_vertailu_20240918.pdf",
+  "procedure": "Kaukajärven koulu, päiväkoti, nuorisotilat ja kirjasto - vaihtoehtojen vertailu: 1. perusparannus ja laajennus, 2. uudisrakennus (tarveselvitysvaihe)",
+  "facility": "Kaukajärven koulu, Juvankatu 13, 33710 Tampere",
+  "date_note": "URL upload folder 2024-12. PDF created 2024-09-18.",
+  "set_label": "Building projects (condition reports, project plans)"
+ },
+ {
+  "file": "fi_D07_kaukajarven_koulu.txt",
+  "path": "facility/fi_D07_kaukajarven_koulu.txt",
+  "set": "facility",
+  "folder": "Kaukajärvi school · Tampere",
+  "original_filename": "8944_yhteenvetoraportti_rakennuksen_korjaustarpeesta_20241108.pdf",
+  "buyer": "Tampereen kaupunki",
+  "country": "FI",
+  "doc_date": "2024-11-08",
+  "source_url": "https://tampere.fi/sites/default/files/2024-12/8944_yhteenvetoraportti_rakennuksen_korjaustarpeesta_20241108.pdf",
+  "procedure": "Yhteenvetoraportti sisäilma-, rakenne- ja taloteknisistä tutkimuksista sekä rakennuksen korjaustarpeesta",
+  "facility": "Kaukajärven koulu, Juvankatu 13, 33710 Tampere",
+  "date_note": "URL upload folder 2024-12. PDF created 2024-11-08.",
+  "set_label": "Building projects (condition reports, project plans)"
+ },
+ {
+  "file": "fi_D08_kansakoulunkadun_koulurakennus.txt",
+  "path": "facility/fi_D08_kansakoulunkadun_koulurakennus.txt",
+  "set": "facility",
+  "folder": "Kansakoulunkatu school · Järvenpää",
+  "original_filename": "Liite 6 Kuntotutkimusten yhteenveto.pdf",
+  "buyer": "Järvenpään kaupunki",
+  "country": "FI",
+  "doc_date": "2022-08-18",
+  "source_url": "https://jarvenpaa.cloudnc.fi/download/noname/{f5749d84-7f96-467c-a98d-5db41443714b}/77262",
+  "procedure": "Kansakoulunkadun rakennuksen kuntotutkimusten yhteenveto (hankesuunnitelman liite 6)",
+  "facility": "Kansakoulunkadun koulurakennus, Kansakoulunkatu 1, 04400 Järvenpää",
+  "date_note": "Attachment 6 of a project plan. PDF created 2022-10-26. The document ID (77262) is higher than Mankala's 2025 attachments, so it may have been uploaded with a later meeting (~2026). Publication date NOT verified.",
+  "set_label": "Building projects (condition reports, project plans)"
+ },
+ {
+  "file": "fi_keski_uudenmaan_hyvinvointialu_S000202.txt",
+  "path": "old_docs/fi_keski_uudenmaan_hyvinvointialu_S000202.txt",
+  "set": "old",
+  "folder": "Demo · past documents",
+  "original_filename": "Hankesopimus Hyvinkää.pdf",
+  "buyer": "Keski-Uudenmaan hyvinvointialue",
+  "country": "FI",
+  "doc_date": "2026-03-08",
+  "source_url": "https://www.hankintailmoitukset.fi/fi/public/procedure/25616/enotice/43033/",
+  "procedure": "Hyvinkään ikääntyneiden asumispalveluyksikkö - rakennettavan vuokratilan hankinta",
+  "known_outcome": {
+   "tender_date": "2026-09-16",
+   "title": "Finland – Furniture – Irtokalusteet",
+   "url": "https://ted.europa.eu/en/notice/-/detail/639425-2026",
+   "subject": "item:furniture",
+   "how_found": "Precursor match (carved-out item 'furniture' appears in later tender), AI-verified: plausible"
+  },
+  "set_label": "Past demo documents"
+ },
+ {
+  "file": "nl_gemeente_terneuzen_S000118.txt",
+  "path": "old_docs/nl_gemeente_terneuzen_S000118.txt",
+  "set": "old",
+  "folder": "Demo · past documents",
+  "original_filename": "TN561126 - EF29 Aankondiging gegunde opdracht - algemene richtlijn, standaardregeling 20260415111610.pdf",
+  "buyer": "Gemeente Terneuzen",
+  "country": "NL",
+  "doc_date": "2026-04-15",
+  "source_url": "https://www.tenderned.nl/aankondigingen/overzicht/420179",
+  "procedure": "Vrijwillige transparantie - Tijdelijke Raamovereenkomst broker en intermediaire dienstverlening  boven schaal 8",
+  "known_outcome": {
+   "tender_date": "2026-06-03",
+   "title": "Netherlands – Recruitment services – Broker en Intermediaire dienstverlening vanaf schaal 9",
+   "url": "https://ted.europa.eu/en/notice/-/detail/378114-2026",
+   "subject": "doc",
+   "how_found": "Precursor match (same CPV class 79600; title overlap 0.44 (broker, dienstverlening, intermediaire, schaal)), AI-verified: plausible"
+  },
+  "set_label": "Past demo documents"
+ },
+ {
+  "file": "old_notice_feed_2023_2026.csv",
+  "path": "old_docs/old_notice_feed_2023_2026.csv",
+  "set": "old",
+  "folder": "Demo · past documents",
+  "buyer": "",
+  "country": "",
+  "doc_date": "",
+  "source_url": "Viran dataset notices.parquet",
+  "procedure": "69 finished past notices: 36 led to a tender, 33 did not",
+  "known_outcome": {
+   "by_ref": {
+    "hilma:FI:131205_20230628": {
+     "tender_date": "2025-12-13",
+     "title": "Tulevaisuuden sairaala OYS 2030, 2-vaiheen toteuttamiseen liittyvien optioiden käyttäminen",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procurement/29289/notice/131205/overview",
+     "how_found": "Precursor match: same procedure: PIN/RFI later became a competition notice"
+    },
+    "ted:FI:8513-2026": {
+     "tender_date": "2026-11-07",
+     "title": "KESKEYTETTY: Valtion ICT-laitteiden ja korkean tietoturvan leasingpalvelut 2027 (00882)",
+     "url": "https://ted.europa.eu/en/notice/-/detail/8513-2026",
+     "how_found": "Precursor match: same procedure: PIN/RFI later became a competition notice"
+    },
+    "ted:LT:115086-2026": {
+     "tender_date": "2026-10-13",
+     "title": "ACTIVE PCP Open Market Consultation for the future Pre-Commercial Procurement of R&D services on the security domain",
+     "url": "https://ted.europa.eu/en/notice/-/detail/115086-2026",
+     "how_found": "Precursor match: same procedure: PIN/RFI later became a competition notice"
+    },
+    "eu_ft:INTL:940e7f9c-7beb-4176-a897-45c9030fe815-PIN": {
+     "tender_date": "2026-10-16",
+     "title": "Multiannual FWC on monitoring, research and analysis related to VET and qualifications",
+     "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/tender-details/940e7f9c-7beb-4176-a897-45c9030fe815-PIN",
+     "how_found": "Precursor match: same procedure: PIN/RFI later became a competition notice"
+    },
+    "ted:LT:179087-2026": {
+     "tender_date": "2026-09-25",
+     "title": "Miško kelių su dirbtine danga kiekio didinimo Valstybinės reikšmės miškuose darbai",
+     "url": "https://ted.europa.eu/en/notice/-/detail/179087-2026",
+     "how_found": "Precursor match: same procedure: PIN/RFI later became a competition notice"
+    },
+    "ted:ES:360509-2026": {
+     "tender_date": "2026-11-25",
+     "title": "Servicio integral para la guarda, reeducación e inserción de menores infractores en centros de internamiento. Instalaciones Junta de Andalucía.",
+     "url": "https://ted.europa.eu/en/notice/-/detail/360509-2026",
+     "how_found": "Precursor match: same procedure: PIN/RFI later became a competition notice"
+    },
+    "hilma:FI:22363_20250326": {
+     "tender_date": "2025-09-09",
+     "title": "Hankintakanava ICT-laitteista, -ohjelmistoista ja -palveluista",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/15197/enotice/22363/",
+     "how_found": "Precursor match: same procedure: PIN/RFI later became a competition notice"
+    },
+    "ted:ES:825236-2025": {
+     "tender_date": "2026-05-20",
+     "title": "Servicios de Administración de Sistemas",
+     "url": "https://ted.europa.eu/en/notice/-/detail/825236-2025",
+     "how_found": "Precursor match: same procedure: PIN/RFI later became a competition notice"
+    },
+    "ted:IE:21414-2026": {
+     "tender_date": "2026-06-01",
+     "title": "ISW029F - Prior Information Notice for the establishment of a Multi-Supplier Framework Agreement for the Provision of Microsoft Solutions and Professional Services",
+     "url": "https://ted.europa.eu/en/notice/-/detail/21414-2026",
+     "how_found": "Precursor match: same procedure: PIN/RFI later became a competition notice"
+    },
+    "ted:ES:814132-2025": {
+     "tender_date": "2026-04-23",
+     "title": "Servicio de Gestion de Escuela Infantil Juan Farias",
+     "url": "https://ted.europa.eu/en/notice/-/detail/814132-2025",
+     "how_found": "Precursor match: same procedure: PIN/RFI later became a competition notice"
+    },
+    "ted:ES:106060-2026": {
+     "tender_date": "2026-06-25",
+     "title": "Suministro de vehículos autobomba forestal pesada (BFP) seminuevos (máximo de 22 unidades) con destino al cuerpo de bomberos de la Comunidad de Madrid",
+     "url": "https://ted.europa.eu/en/notice/-/detail/106060-2026",
+     "how_found": "Precursor match: same procedure: PIN/RFI later became a competition notice"
+    },
+    "ted:ES:76026-2026": {
+     "tender_date": "2026-06-10",
+     "title": "CONTRATO DEL SERVICIO DE INTERVENCIÓN SOCIOEDUCATIVA PARA NIÑOS, ADOLESCENTES Y FAMILIAS QUE HACEN USO DEL SERVICIO DE ALOJAMIENTOS TEMPORALES URGENTES DEL IMSS, CON MEDIDAS DE CONTRATACIÓN PÚBLICA SOSTENIBLE",
+     "url": "https://ted.europa.eu/en/notice/-/detail/76026-2026",
+     "how_found": "Precursor match: same procedure: PIN/RFI later became a competition notice"
+    },
+    "ted:ES:222318-2026": {
+     "tender_date": "2026-07-30",
+     "title": "Contrato administrativo de Servicios, que conlleva prestaciones directas para la ciudadanía, de gestión de dos centros de día dirigido a jóvenes en situación de máxima exclusión social de la ciudad de Madrid",
+     "url": "https://ted.europa.eu/en/notice/-/detail/222318-2026",
+     "how_found": "Precursor match: same procedure: PIN/RFI later became a competition notice"
+    },
+    "ted:DK:848293-2025": {
+     "tender_date": "2026-04-17",
+     "title": "Rammeaftale vedrørende leje eller køb af pavilloner",
+     "url": "https://ted.europa.eu/en/notice/-/detail/848293-2025",
+     "how_found": "Precursor match: same procedure: PIN/RFI later became a competition notice"
+    },
+    "ted:IT:119720-2026": {
+     "tender_date": "2026-06-16",
+     "title": "Contratto quadro in 2 lotti per la fornitura di piccola strumentazione e consumabili per laboratori scientifici",
+     "url": "https://ted.europa.eu/en/notice/-/detail/119720-2026",
+     "how_found": "Precursor match: same procedure: PIN/RFI later became a competition notice"
+    },
+    "pvl:IT:6dabf320-72e3-47de-a4e4-cfb4e679157d": {
+     "no_tender": true,
+     "done_date": "2026-03-17",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "pvl:IT:e24707c1-e488-4fea-86c7-4f6d0fbad385": {
+     "no_tender": true,
+     "done_date": "2025-06-10",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "pvl:IT:a534556c-6cfa-4c0d-b428-fc895207b00e": {
+     "no_tender": true,
+     "done_date": "2026-07-08",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "doffin:NO:2025-100312": {
+     "no_tender": true,
+     "done_date": "2026-01-09",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "doffin:NO:2025-114423": {
+     "no_tender": true,
+     "done_date": "2026-10-07",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "hilma:FI:19743_20250129": {
+     "no_tender": true,
+     "done_date": "2026-01-29",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "doffin:NO:2025-110418": {
+     "no_tender": true,
+     "done_date": "2026-06-30",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "pvl:IT:ffe34111-a647-4020-b8bb-62afbc990731": {
+     "no_tender": true,
+     "done_date": "2025-06-27",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "hilma:FI:121184_20230225": {
+     "no_tender": true,
+     "done_date": "2024-02-25",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "doffin:NO:2025-106988": {
+     "no_tender": true,
+     "done_date": "2026-05-05",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "doffin:NO:2025-103484": {
+     "no_tender": true,
+     "done_date": "2026-03-05",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "pvl:IT:0e67df1d-a4a1-4141-8006-65d41af35b00": {
+     "no_tender": true,
+     "done_date": "2025-10-18",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "usp_at:AT:a2c49245-23b2-46e1-acc7-c5a78913a090-7f5076e1-debf-4378-9833-394e1f8cb3e4": {
+     "tender_date": "2026-04-16",
+     "title": "Social Media Agentur zur Unterstützung der Aktivitäten des Wiener Tourismusverbands (WTV)",
+     "url": "https://ted.europa.eu/en/notice/-/detail/259631-2026",
+     "how_found": "Precursor match: same CPV class 79340; title overlap 1.00 (agentur, aktivitaten, media, social)"
+    },
+    "hilma:FI:26112_20250613": {
+     "tender_date": "2026-06-19",
+     "title": "Carbonization and activation unit",
+     "url": "https://ted.europa.eu/en/notice/-/detail/422104-2026",
+     "how_found": "Precursor match: same CPV class 38300; title overlap 1.00 (activation, carbonization, unit)"
+    },
+    "ted:PL:798538-2025": {
+     "tender_date": "2026-09-29",
+     "title": "Usługa odbioru i zagospodarowania odpadów komunalnych od właścicieli nieruchomości zamieszkałych i PSZOK z terenu gminy Gruta w okresie od 1 stycznia 2027 r. do 31 grudnia 2027 r",
+     "url": "https://ted.europa.eu/en/notice/-/detail/670349-2026",
+     "how_found": "Precursor match: same CPV class 90000; title overlap 1.00 (ascicieli, gminy, grudnia, gruta)"
+    },
+    "doffin:NO:2024-110852": {
+     "tender_date": "2025-04-14",
+     "title": "Rammeavtale håndverkertjenester: Elektriker (ny utlysning)",
+     "url": "https://doffin.no/en/Notice/Details/2025-106205",
+     "how_found": "Precursor match: same CPV class 31000; title overlap 0.67 (elektriker, handverkertjenester)"
+    },
+    "doffin:NO:2024-115238": {
+     "tender_date": "2025-06-04",
+     "title": "Ny kunngjøring: Rammeavtale for entreprenørtjenester for Lillestrøm kommune m/flere",
+     "url": "https://doffin.no/en/Notice/Details/2025-108874",
+     "how_found": "Precursor match: same CPV class 45000; title overlap 0.29 (entrepren, rtjenester)"
+    },
+    "doffin:NO:2024-114049": {
+     "tender_date": "2025-04-11",
+     "title": "Rammeavtale for kjøp av utvikling, oppdatering  og vedlikehold av e-læringskurs og opplæringsvideoer",
+     "url": "https://doffin.no/en/Notice/Details/2025-106041",
+     "how_found": "Precursor match: same CPV class 80000; title overlap 1.00 (oppdatering, oppl, ringskurs, ringsvideoer)"
+    },
+    "tenderned:NL:413617": {
+     "tender_date": "2026-08-24",
+     "title": "Licenties, softwarediensten en onderhoudsovereenkomsten voor provincie Flevoland",
+     "url": "https://www.tenderned.nl/aankondigingen/overzicht/437113",
+     "how_found": "Precursor match: same CPV class 48000; title overlap 1.00 (flevoland, licenties, onderhoudsovereenkomsten, provincie)"
+    },
+    "hilma:FI:43599_20260315": {
+     "tender_date": "2026-09-10",
+     "title": "SYK ÅA Vaasa Övningsskola gymnasium, lisärakennuksen purku ja uudisrakennus",
+     "url": "https://ted.europa.eu/en/notice/-/detail/623647-2026",
+     "how_found": "Precursor match: same CPV class 45000; title overlap 1.00 (gymnasium, lisarakennuksen, ovningsskola, purku)"
+    },
+    "boamp:FR:25-118442": {
+     "no_tender": true,
+     "done_date": "2026-10-24",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "euskadi:ES:1232775": {
+     "no_tender": true,
+     "done_date": "2026-04-16",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "doffin:NO:2024-118239": {
+     "no_tender": true,
+     "done_date": "2025-12-17",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "intercenter:IT:d9ffc2d672794ec98a86ad4eff95a131": {
+     "no_tender": true,
+     "done_date": "2025-02-18",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "pvl:IT:631c5bae-393e-4a89-b8c3-c254a0acf0aa": {
+     "no_tender": true,
+     "done_date": "2026-03-03",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "euskadi:ES:1221273": {
+     "no_tender": true,
+     "done_date": "2026-05-30",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "hilma:FI:22041_20250320": {
+     "tender_date": "2026-06-09",
+     "title": "Ennakkoilmoitus: Laajasalon peruskoulun perusparannus ja laajennus, projektinjohtourakka",
+     "url": "https://ted.europa.eu/en/notice/-/detail/392803-2026",
+     "how_found": "Precursor match: same CPV class 45000; title overlap 0.30 (laajennus, peruskoulun, perusparannus)"
+    },
+    "ted:ES:829395-2025": {
+     "tender_date": "2026-11-20",
+     "title": "Servicio de Vigilancia en Estaciones e Instalaciones de ETS",
+     "url": "https://ted.europa.eu/en/notice/-/detail/809229-2026",
+     "how_found": "Precursor match: same CPV class 79714; title overlap 1.00 (estaciones, instalaciones, servicio, vigilancia)"
+    },
+    "hilma:FI:20428_20250213": {
+     "tender_date": "2025-12-05",
+     "title": "Ommelaineet - Pohjois-Karjalan hyvinvointialue Siun sote (osittainen uudelleen kilpailutus)",
+     "url": "https://ted.europa.eu/en/notice/-/detail/807982-2025",
+     "how_found": "Precursor match: same CPV class 33000; title overlap 0.75 (hyvinvointialue, karjalan, ommelaineet, pohjois)"
+    },
+    "hilma:FI:40390_20260208": {
+     "tender_date": "2026-11-12",
+     "title": "Adoben käyttöoikeuksien jakelu- ja hallintapalvelu",
+     "url": "https://ted.europa.eu/en/notice/-/detail/788132-2026",
+     "how_found": "Precursor match: same CPV class 48300; title overlap 1.00 (adoben, hallintapalvelu, jakelu, kayttooikeuksien)"
+    },
+    "ted:HR:164063-2026": {
+     "tender_date": "2026-11-02",
+     "title": "Lijekovi na listama HZZO-a koji imaju generičke paralele V za zdravstvene ustanove u Republici Hrvatskoj",
+     "url": "https://ted.europa.eu/en/notice/-/detail/757585-2026",
+     "how_found": "Precursor match: same CPV class 33600; title overlap 0.35 (hrvatskoj, koji, lijekovi, republici)"
+    },
+    "hilma:FI:128726_20230518": {
+     "no_tender": true,
+     "done_date": "2024-05-17",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "hilma:FI:14355_20240922": {
+     "no_tender": true,
+     "done_date": "2025-09-22",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "hilma:FI:992_20231020": {
+     "no_tender": true,
+     "done_date": "2024-10-19",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "hilma:FI:19009_20250112": {
+     "no_tender": true,
+     "done_date": "2026-01-12",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "hilma:FI:24871_20250518": {
+     "no_tender": true,
+     "done_date": "2026-05-18",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "pvl:IT:1acc48b4-d53f-4809-8084-0ee4fa4d2239": {
+     "no_tender": true,
+     "done_date": "2026-04-07",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "hilma:FI:26788_20250626": {
+     "no_tender": true,
+     "done_date": "2026-06-26",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "pvl:IT:b1637228-1ac3-4aab-8d18-fec20d68f059": {
+     "no_tender": true,
+     "done_date": "2026-05-13",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "hilma:FI:30663_20250926": {
+     "no_tender": true,
+     "done_date": "2026-09-26",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "hilma:FI:2911_20231210": {
+     "no_tender": true,
+     "done_date": "2024-12-09",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "hilma:FI:26343_20250618": {
+     "no_tender": true,
+     "done_date": "2026-06-18",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "hilma:FI:19751_20250129": {
+     "no_tender": true,
+     "done_date": "2026-01-29",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "ted:NO:834970-2025": {
+     "tender_date": "2026-11-17",
+     "title": "Framework agreement, the procurement of legal services (process assignments) for land acquisition in the Norwegian Public Roads Administration.",
+     "url": "https://doffin.no/en/Notice/Details/2026-117886",
+     "how_found": "Precursor match: same CPV class 79100; title overlap 0.56 (administration, legal, norwegian, public)"
+    },
+    "ted:DK:13468-2026": {
+     "tender_date": "2026-11-16",
+     "title": "Microsoft Unified Support",
+     "url": "https://ted.europa.eu/en/notice/-/detail/793500-2026",
+     "how_found": "Precursor match: same CPV class 72000; title overlap 1.00 (microsoft, support, unified)"
+    },
+    "ted:CZ:77341-2026": {
+     "tender_date": "2026-10-19",
+     "title": "Pořízení nového ubytovacího informačního systému pro Správu účelových zařízení VŠE v Praze – opakované řízení",
+     "url": "https://ted.europa.eu/en/notice/-/detail/719134-2026",
+     "how_found": "Precursor match: same CPV class 48810; title overlap 0.82 (informacniho, noveho, porizeni, praze)"
+    },
+    "ted:AT:155830-2026": {
+     "tender_date": "2026-11-10",
+     "title": "WN-3310000123, Rahmenvereinbarung über die Lieferung von Niederspannungsregelsysteme",
+     "url": "https://ausschreibungen.usp.gv.at/at.gv.bmdw.eproc-p/public/notice-detail?object=a2c49245-23b2-46e1-acc7-c5a78913a090-08b5f987-a0b2-4acd-bfb5-55dc954f000a",
+     "how_found": "Precursor match: same CPV class 31300; title overlap 1.00 (niederspannungsregelsysteme, uber)"
+    },
+    "ted:FI:180174-2026": {
+     "tender_date": "2026-11-17",
+     "title": "Suorahankintailmoitus Sisäampumasimulaattorin SAS ylläpito vuodelle 2027 ja 2028",
+     "url": "https://ted.europa.eu/en/notice/-/detail/798598-2026",
+     "how_found": "Precursor match: same CPV class 72250; title overlap 0.60 (sisaampumasimulaattorin, vuodelle, yllapito)"
+    },
+    "ted:FI:17998-2026": {
+     "tender_date": "2026-09-06",
+     "title": "Maanrakennuskiviainesten hankinta",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/36740/enotice/56301/",
+     "how_found": "Precursor match: same CPV class 14210; title overlap 1.00 (maanrakennuskiviainesten)"
+    },
+    "ted:AT:177425-2026": {
+     "tender_date": "2026-11-05",
+     "title": "Museumsaufsicht, Kassadienst und Sicherheitsdienstleistungen für die Stadt Wien Kunst GmbH",
+     "url": "https://ausschreibungen.usp.gv.at/at.gv.bmdw.eproc-p/public/notice-detail?object=a2c49245-23b2-46e1-acc7-c5a78913a090-ace7cbba-8fee-4b96-8dc1-9135ee278937",
+     "how_found": "Precursor match: same CPV class 79710; title overlap 1.00 (gmbh, kassadienst, kunst, museumsaufsicht)"
+    },
+    "ted:FI:80925-2026": {
+     "tender_date": "2026-09-13",
+     "title": "Istutuspalvelujen hankinta 1.1.2027 alkaviin sopimuksiin",
+     "url": "https://www.hankintailmoitukset.fi/fi/public/procedure/37120/enotice/56935/",
+     "how_found": "Precursor match: same CPV class 77200; title overlap 1.00 (alkaviin, istutuspalvelujen, sopimuksiin)"
+    },
+    "ted:IS:201323-2025": {
+     "no_tender": true,
+     "done_date": "2026-03-28",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "ted:IS:398668-2025": {
+     "no_tender": true,
+     "done_date": "2026-06-19",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    },
+    "ted:IS:698525-2025": {
+     "no_tender": true,
+     "done_date": "2026-10-23",
+     "how_found": "no matching tender by this buyer within 12 months (Viran dataset, data to 2026-11-26)"
+    }
+   }
+  },
+  "set_label": "Past demo documents"
+ }
+]

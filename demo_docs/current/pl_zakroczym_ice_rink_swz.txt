@@ -1,0 +1,1573 @@
+--- page 1 ---
+Zamawiający:
+Gmina Zakroczym
+Rynek 5; 05-170 Zakroczym
+NIP: 531 16 64 696, REGON: 013270399
+e – mail: urzad@zakroczym.pl
+www.zakroczym.pl
+https://zakroczym.bip.net.pl/
+
+SPECYFIKACJA WARUNKÓW ZAMÓWIENIA
+Postępowanie o udzielenie zamówienia publicznego o wartości poniżej progów unijnych prowadzone
+w trybie podstawowym z możliwością negocjacji na podstawie
+ustawy Prawo zamówień publicznych
+
+nr referencyjny RIN.271.30.2026
+
+przedmiot zamówienia:
+
+Dostawa, montaż i uruchomienie mobilnego lodowiska przy ul. Topólki
+w Zakroczymiu
+
+ZATWIERDZAM:
+
+Z up. Burmistrza Zakroczymia
+/-/ Agata Januszewska
+Zastępca Burmistrza
+
+Zakroczym, październik 2026 r.
+Strona 1 z 33
+
+--- page 2 ---
+Spis treści
+I.
+Informacje o Zamawiającym .......................................................................................... 3
+II.
+Informacje o środkach komunikacji elektronicznej, przy użyciu których Zamawiający będzie
+komunikował się z Wykonawcami, oraz informacje o wymaganiach technicznych i organizacyjnych
+sporządzania, wysyłania i odbierania korespondencji elektronicznej ....................................... 3
+III.
+Adres strony internetowej, na której udostępnione będą zmiany i wyjaśnienia treści SWZ oraz
+inne dokumenty zamówienia bezpośrednio związane z postępowaniem ................................ 5
+IV.
+Tryb udzielenia zamówienia ........................................................................................... 5
+V.
+Informacje ogólne .......................................................................................................... 5
+VI.
+Procedura z możliwością negocjacji ............................................................................... 7
+VII.
+Opis części zamówienia .................................................................................................. 8
+VIII. Opis przedmiotu zamówienia ........................................................................................ 8
+IX.
+Termin wykonania zamówienia ................................................................................... 10
+X.
+Przedmiotowe środki dowodowe, jakie mają złożyć Wykonawcy wraz z ofertą......... 11
+XI.
+Projektowane postanowienia umowy w sprawie zamówienia publicznego, które zostaną
+wprowadzone do treści tej umowy ......................................................................................... 11
+XII.
+Podstawy wykluczenia ................................................................................................. 11
+XIII. Warunki udziału w postępowaniu oraz opis sposobu dokonywania oceny spełnienia tych
+warunków ................................................................................................................................ 14
+XIV. Wykaz oświadczeń lub dokumentów, jakie mają dostarczyć Wykonawcy w celu potwierdzenia
+spełnienia warunków udziału w postępowaniu oraz braku podstaw wykluczenia (podmiotowe środki
+dowodowe) .............................................................................................................................. 16
+XV.
+Wymagania dotyczące wadium ................................................................................... 19
+XVI. Wymagania dotyczące zabezpieczenia należytego wykonania umowy ...................... 20
+XVII. Opis sposobu przygotowania oferty ............................................................................ 20
+XVIII. Termin związania ofertą ............................................................................................... 24
+XIX. Sposób i termin składania ofert ................................................................................... 24
+XX.
+Termin otwarcia ofert .................................................................................................. 25
+XXI. Sposób obliczenia ceny ................................................................................................ 26
+XXII. Opis kryteriów oceny ofert wraz z podaniem wag tych kryteriów i sposobu oceny ofert 28
+XXIII. Formalności, jakie muszą zostać dopełnione po wyborze oferty w celu zawarcia umowy w
+sprawie zamówienia publicznego ............................................................................................ 29
+XXIV. Środki ochrony prawnej przysługujące Wykonawcy .................................................... 30
+XXV. Klauzula informacyjna dotycząca przetwarzania danych osobowych ......................... 31
+XXVI. Informacje uzupełniające ............................................................................................. 32
+XXVII. Załączniki do SWZ ......................................................................................................... 33
+
+Strona 2 z 33
+
+--- page 3 ---
+I.
+
+Informacje o Zamawiającym
+
+1.
+2.
+3.
+4.
+
+Nazwa i adres: Gmina Zakroczym, Rynek 5, 05-170 Zakroczym.
+Numer telefonu: 22 785 21 45.
+Adres poczty elektronicznej: urzad@zakroczym.pl
+Adres strony prowadzonego postępowania (link prowadzący bezpośrednio do widoku strony
+postępowania na platformie zakupowej):
+https://platformazakupowa.pl/transakcja/1387036
+Postępowania prowadzone są na elektronicznej platformie zakupowej
+https://platformazakupowa.pl/pn/zakroczym Dostęp do platformy możliwy jest również przez
+https://zakroczym.bip.net.pl/ - zakładka po lewej stronie menu pionowego: ZAMÓWIENIA
+PUBLICZNE - ZAMÓWIENIA PUBLICZNE W TRYBACH USTAWY PZP - 2026 R.
+
+II.
+
+Informacje o środkach komunikacji elektronicznej, przy użyciu których
+Zamawiający będzie komunikował się z Wykonawcami, oraz informacje
+o wymaganiach technicznych i organizacyjnych sporządzania, wysyłania
+i odbierania korespondencji elektronicznej
+
+1. Postępowanie prowadzone jest w języku polskim w formie elektronicznej za pośrednictwem
+platformy zakupowej, zwanej dalej platformazakupowa.pl pod adresem:
+https://platformazakupowa.pl/transakcja/1387036
+2. W toku postępowania, zgodnie z art. 61 ust. 2 ustawy Pzp komunikacja ustna dopuszczalna jest
+tylko w odniesieniu do informacji, które nie są istotne, w szczególności nie dotyczą ogłoszenia
+o zamówieniu lub dokumentów zamówienia, potwierdzenia zainteresowania.
+3. Komunikacja między Zamawiającym a Wykonawcami w zakresie:
+1) przesyłania Zamawiającemu pytań do treści SWZ,
+2) przesyłania odpowiedzi na wezwanie Zamawiającego:
+a) do złożenia/uzupełnienia przedmiotowych środków dowodowych,
+b) do złożenia wyjaśnień dotyczących treści przedmiotowych środków dowodowych;
+c) do złożenia/poprawienia/uzupełnienia oświadczenia, o którym mowa w art. 125 ust. 1 ustawy
+Pzp, podmiotowych środków dowodowych, innych dokumentów lub oświadczeń w
+postępowaniu,
+d) do złożenia wyjaśnień dotyczących treści oświadczenia, o którym mowa w art. 125 ust. 1
+ustawy lub złożonych podmiotowych środków dowodowych lub innych dokumentów lub
+oświadczeń składanych w postępowaniu,
+3) przesyłania odpowiedzi na inne wezwania Zamawiającego wynikające z ustawy Pzp,
+4) przesyłania wniosków, informacji, oświadczeń Wykonawcy,
+5) przesyłania odwołania/inne,
+odbywa się za pośrednictwem platformazakupowa.pl i formularza „Wyślij wiadomość
+do Zamawiającego”.
+4. Za datę przekazania (wpływu) oświadczeń, wniosków, zawiadomień oraz informacji przyjmuje się
+datę ich przesłania za pośrednictwem platformazakupowa.pl poprzez kliknięcie przycisku „Wyślij”.
+5. Zamawiający przekazuje Wykonawcom informacje za pośrednictwem platformazakupowa.pl.
+Informacje dotyczące odpowiedzi na pytania, zmiany specyfikacji, zmiany terminu składania
+Strona 3 z 33
+
+--- page 4 ---
+i otwarcia ofert Zamawiający zamieszcza na platformie w sekcji „Komunikaty”. Korespondencja,
+której zgodnie z obowiązującymi przepisami adresatem jest konkretny Wykonawca, przekazywana
+jest za pośrednictwem platformazakupowa.pl do konkretnego Wykonawcy.
+6. Wykonawca jako podmiot profesjonalny, ma obowiązek sprawdzania komunikatów i wiadomości
+bezpośrednio na platformazakupowa.pl przesłanych przez Zamawiającego, gdyż system
+powiadomień może ulec awarii lub powiadomienie może trafić do folderu SPAM.
+7. Zgodnie z § 11 ust. 2 Rozporządzenia Prezesa Rady Ministrów z dnia 30 grudnia 2020 r. w sprawie
+sposobu sporządzania i przekazywania informacji oraz wymagań technicznych dla dokumentów
+elektronicznych oraz środków komunikacji elektronicznej w postępowaniu o udzielenie
+zamówienia publicznego lub konkursie (Dz.U. z 2020 r. poz. 2452), Zamawiający określa
+niezbędne wymagania sprzętowo - aplikacyjne umożliwiające pracę na platformazakupowa.pl, tj.:
+1) stały dostęp do sieci Internet o gwarantowanej przepustowości nie mniejszej niż 2 Mbit/s,
+2) komputer klasy PC lub MAC o następującej konfiguracji: pamięć min. 2 GB Ram, procesor Intel
+IV 2 GHZ lub jego nowsza wersja, jeden z systemów operacyjnych – MS Windows 7, Mac Os x
+10 4, Linux, lub ich nowsze wersje,
+3) zainstalowana przeglądarka internetowa obsługująca Javascript np.: EDGE, Chrome, FireFox,
+w najnowszej dostępnej wersji, z włączoną obsługą języka Javascript, akceptująca pliki typu
+„cookies” lub możliwością korzystania z lokalnej pamięci przeglądarki,
+4) komunikacja z platformazakupowa.pl jest szyfrowana z wykorzystaniem protokołu TLS 1.3.;
+5) czas odbioru danych przez platformę zakupową jest zsynchronizowany z czasem urzędowym
+obowiązującym w Polsce wyznaczonym przez serwery czasu Głównego Urzędu Miar z użyciem
+protokołu NTP.
+8. Wykonawca, przystępując do niniejszego postępowania o udzielenie zamówienia publicznego:
+1) akceptuje warunki korzystania z platformazakupowa.pl określone w Regulaminie
+zamieszczonym na stronie internetowej pod linkiem w zakładce „Regulamin” oraz uznaje go
+za wiążący,
+2) zapoznał i stosuje się do Instrukcji składania ofert dostępnej pod linkiem
+9. Zamawiający informuje, że Instrukcje korzystania z platformazakupowa.pl dotyczące
+w szczególności logowania, składania wniosków o wyjaśnienie treści SWZ, składania ofert oraz
+innych czynności podejmowanych w niniejszym postępowaniu przy użyciu platformazakupowa.pl
+znajdują się w zakładce „Instrukcje użytkownika” na stronie internetowej pod adresem:
+https://platformazakupowa.pl/strona/instrukcje-wykonawca
+10. Zaleca się, aby komunikacja z Wykonawcami odbywała się tylko przez platformazakupowa.pl
+za pośrednictwem formularza “Wyślij wiadomość do zamawiającego”, nie za pośrednictwem
+adresu email.
+11. Maksymalny rozmiar jednego pliku przesyłanego przy komunikacji poprzez przycisk “Wyślij
+wiadomość do zamawiającego” to 500 MB. Maksymalna ilość plików przesyłanych przy
+komunikacji w formularzu “Wyślij wiadomość do zamawiającego” to 10 szt. na raz, przy czym
+możliwe jest ponowne kliknięcie ikony załączników i dodanie kolejnych plików. Przesłanie
+wiadomości do Zamawiającego następuje po kliknięciu przycisku “Wyślij”.
+12. Osobą składającą ofertę powinna być osoba kontaktowa podawana w dokumentacji.
+13. Osobami uprawnionymi do komunikowania się z Wykonawcami są:
+Strona 4 z 33
+
+--- page 5 ---
+1) w zakresie merytorycznym Anna Boniecka – kierownik Referatu Inwestycji, tel. 22 785 21 45
+wew. 106;
+2) w zakresie formalnym Karolina Kabacińska – specjalista w Referacie Inwestycji,
+tel. 22 785 21 45 wew. 105.
+14. W przypadku zaistnienia jednej z sytuacji określonych w art. 65 ust. 1, art. 66 ustawy Pzp,
+Zamawiający nie przewiduje sposobu komunikowania się z Wykonawcami w inny sposób niż przy
+użyciu środków komunikacji elektronicznej, wskazanych w SWZ.
+
+III.
+
+Adres strony internetowej, na której udostępnione będą zmiany
+i wyjaśnienia treści SWZ oraz inne dokumenty zamówienia bezpośrednio
+związane z postępowaniem
+
+1. Wykonawca może zwrócić się do Zamawiającego z wnioskiem o wyjaśnienie treści SWZ.
+Zamawiający jest zobligowany do udzielenia wyjaśnień, rozumianych jako wyjaśnienia
+w odpowiedzi na wnioski o wyjaśnienie treści SWZ złożone w trybie art. 284 ust. 1 Pzp.
+2. Zmiany i wyjaśnienia treści SWZ oraz inne dokumenty zamówienia bezpośrednio związane
+z postępowaniem o udzielenie zamówienia będą udostępniane na stronie internetowej:
+https://platformazakupowa.pl/transakcja/1387036
+3. Komunikacja Wykonawców z Zamawiającym odbywa się za pośrednictwem kanału elektronicznej
+komunikacji:
+https://platformazakupowa.pl/transakcja/1387036
+Wykonawca uzyskuje dostęp do platformy poprzez rejestrację konta lub zalogowanie, jeżeli
+posiada wcześniej zarejestrowane konto. Wykonawca po zalogowaniu ma dostęp do bazy
+postępowań Zamawiającego i wybiera z listy przedmiotowe postępowanie.
+4. Wykonawca zwraca się o wyjaśnienie treści specyfikacji wyłącznie przez platformę. Informacje
+dotyczące odpowiedzi na pytania, zmiany SWZ, zmiany terminu składania i otwarcia ofert
+Zamawiający będzie zamieszczał na platformie w sekcji „Komunikaty”.
+5. Wykonawca winien zapoznać się z całością niniejszej Specyfikacji Warunków Zamówienia.
+Wszystkie załączniki do niniejszej SWZ stanowią jej integralną część. Przygotowując ofertę
+Wykonawca winien dokładnie zapoznać się z zawartością wszystkich dokumentów składających
+się na SWZ, którą należy odczytywać wraz z ewentualnymi modyfikacjami i zmianami wnoszonymi
+przez Zamawiającego.
+
+IV.
+
+Tryb udzielenia zamówienia
+Postępowanie o udzielenie zamówienia publicznego prowadzone jest w trybie podstawowym
+na podstawie art. 275 pkt 2 ustawy z dnia 11 września 2019 r. Prawo zamówień publicznych
+(Dz.U. z 2026 r. poz. 793), zwanej dalej „Pzp” oraz aktów wykonawczych do niej, o wartości
+zamówienia poniżej progu unijnego.
+
+V.
+
+Informacje ogólne
+1. Postępowanie prowadzone jest w języku polskim. Dokumenty sporządzone w języku obcym
+muszą być składane wraz z tłumaczeniem na język polski.
+
+Strona 5 z 33
+
+--- page 6 ---
+2. Wszelkie rozliczenia pomiędzy Wykonawcą a Zamawiającym dotyczące przedmiotu zamówienia
+dokonywane będą w złotych polskich. Zamawiający nie przewiduje rozliczania w walutach obcych.
+3. Wszelkie informacje zawarte w niniejszej Specyfikacji Warunków Zamówienia, zwanej dalej SWZ,
+winny służyć wyłącznie przygotowaniu oferty.
+4. W korespondencji oraz dokumentacji związanej z niniejszym postępowaniem należy powoływać
+się na oznaczenie RIN.271.30.2026.
+5. Podstawa prawna opracowania SWZ:
+1) Ustawa z dnia 11 września 2019 r. Prawo zamówień publicznych;
+2) rozporządzenie Prezesa Rady Ministrów z dnia 30 grudnia 2020 r. w sprawie sposobu
+sporządzania i przekazywania informacji oraz wymagań technicznych dla dokumentów
+elektronicznych oraz środków komunikacji elektronicznej w postępowaniu o udzielenie
+zamówienia publicznego lub konkursie (Dz.U. z 2020 r. poz. 2452);
+3) rozporządzenie Ministra Rozwoju, Pracy i Technologii z dnia 23 grudnia 2020 r. w sprawie
+ogłoszeń zamieszczanych w Biuletynie Zamówień Publicznych (Dz.U. z 2020 r. poz. 2439);
+4) rozporządzenie Ministra Rozwoju, Pracy i Technologii z dnia 18 grudnia 2020 r. w sprawie
+protokołów postępowania oraz dokumentacji postępowania o udzielenie zamówienia
+publicznego (Dz.U. z 2020 r. poz. 2434);
+5) rozporządzenie Ministra Rozwoju, Pracy i Technologii z dnia 23 grudnia 2020 r. w sprawie
+podmiotowych środków dowodowych oraz innych dokumentów lub oświadczeń, jakich może
+żądać zamawiający od wykonawcy (Dz.U. z 2020 r. poz. 2415);
+6) rozporządzenie Ministra Rozwoju, Pracy i Technologii z dnia 21 grudnia 2020 r. w sprawie
+informacji o złożonych wnioskach o dopuszczenie do udziału w postępowaniu lub ofertach
+przekazywanej Prezesowi Urzędu Zamówień Publicznych (Dz.U. z 2020 r. poz. 2406);
+7) rozporządzenie Ministra Rozwoju, Pracy i Technologii z dnia 18 grudnia 2020 r. w sprawie
+wzoru planu postępowań o udzielenie zamówień (Dz.U. z 2020 r. poz. 2362).
+6. Zamawiający nie dopuszcza składania ofert wariantowych.
+7. Zamawiający nie przewiduje udzielenia zaliczek na poczet wykonania zamówienia.
+8. Zamawiający nie przewiduje zawarcia umowy ramowej.
+9. Zamawiający nie przewiduje aukcji elektronicznej.
+10. Zamawiający nie dopuszcza dołączenia katalogu elektronicznego do składanej oferty.
+11. Zamawiający nie zastrzega obowiązku osobistego wykonania przez Wykonawcę kluczowych
+zadań.
+12. Zamawiający nie wymaga złożenia oferty po odbyciu przez Wykonawcę wizji lokalnej lub
+sprawdzeniu dokumentów niezbędnych do realizacji zamówienia dostępnych na miejscu
+u Zamawiającego, o których mowa w art. 131 ust 2 ustawy Pzp.
+13. Zamawiający nie przewiduje zwrotu kosztów udziału w postępowaniu.
+14. Zamawiający nie przewiduje wymagań w zakresie zatrudnienia osób, o których mowa w art. 96
+ust. 2 pkt 2 ustawy Pzp.
+15. Zamawiający nie zastrzega, że o udzielenie zamówienia mogą ubiegać się wyłącznie Wykonawcy,
+o których mowa w art. 94 ustawy Pzp.
+16. Zamawiający nie przewiduje zamówień na podstawie art. 214 ust. 1 pkt 8 ustawy Pzp.
+17. Zamawiający nie przewiduje możliwości opcji i wznowień.
+Strona 6 z 33
+
+--- page 7 ---
+18. Oferty, oświadczenia, o których mowa w art. 125 ust. 1 Pzp, podmiotowe środki dowodowe,
+w tym oświadczenie, o którym mowa w art. 117 ust. 4 Pzp, oraz zobowiązanie podmiotu
+udostępniającego zasoby, o którym mowa w art. 118 ust. 3 ustawy, przedmiotowe środki
+dowodowe, pełnomocnictwo, składa się w formie elektronicznej opatrzonej kwalifikowanym
+podpisem elektronicznym lub w postaci elektronicznej opatrzonej podpisem zaufanym lub
+podpisem osobistym.
+
+VI.
+
+Procedura z możliwością negocjacji
+1. Zamawiający na podstawie art. 275 pkt 2 ustawy Pzp przewiduje możliwość przeprowadzenia
+poufnych negocjacji w celu ulepszenia treści ofert, a po zakończeniu negocjacji Zamawiający
+zaprasza Wykonawców do składania ofert dodatkowych.
+2. Negocjacje nie mogą prowadzić do zmiany treści SWZ oraz będą dotyczyły wyłącznie tych
+elementów treści ofert, które podlegają ocenie w ramach kryteriów oceny ofert.
+3. Zamawiający przewiduje ograniczenie liczby Wykonawców, których zaprosi do negocjacji,
+tj. zaprosi trzech Wykonawców, których oferty otrzymają najwyższą liczbę punktów
+na podstawie kryteriów oceny ofert, zgodnie z zapisami rozdziału XXII SWZ.
+4. Zamawiający poinformuje równocześnie wszystkich Wykonawców, którzy w odpowiedzi
+na ogłoszenie o zamówieniu złożyli oferty, o Wykonawcach:
+1) których oferty nie zostały odrzucone, oraz punktacji przyznanej ofertom w każdym kryterium
+oceny ofert i łącznej punktacji,
+2) których oferty zostały odrzucone,
+3) którzy nie zostali zakwalifikowani do negocjacji, oraz punktacji przyznanej ich ofertom
+w każdym kryterium oceny ofert i łącznej punktacji,
+- podając uzasadnienie faktyczne i prawne.
+5. Zamawiający w zaproszeniu do negocjacji wskazuje miejsce, termin i sposób prowadzenia
+negocjacji, a także kryteria oceny ofert, w ramach których będą prowadzone negocjacje w celu
+ulepszenia treści ofert.
+6. Zamawiający poinformuje równocześnie Wykonawców, których oferty nie zostały odrzucone,
+o zakończeniu negocjacji i zaprosi ich do składania ofert dodatkowych w terminie nie krótszym
+niż 5 dni od dnia przekazania zaproszenia do składania ofert dodatkowych, wskazując m. in.
+sposób i termin składania ofert dodatkowych oraz termin otwarcia tych ofert.
+7. Wykonawca może złożyć ofertę dodatkową, która zawiera nowe propozycje w zakresie treści
+oferty podlegających ocenie w ramach kryteriów oceny ofert wskazanych przez Zamawiającego
+w zaproszeniu do negocjacji. Oferta dodatkowa nie może być mniej korzystna w żadnym
+z kryteriów oceny ofert wskazanych w zaproszeniu do negocjacji niż oferta złożona
+w odpowiedzi na ogłoszenie o zamówieniu. Oferta przestaje wiązać wykonawcę w zakresie,
+w jakim złoży on ofertę dodatkową zawierającą korzystniejsze propozycje w ramach każdego
+z kryteriów oceny ofert wskazanych w zaproszeniu do negocjacji. Oferta dodatkowa, która jest
+mniej korzystna w którymkolwiek z kryteriów oceny ofert wskazanych w zaproszeniu
+do negocjacji niż oferta złożona w odpowiedzi na ogłoszenie o zamówieniu, podlega odrzuceniu.
+8. W przypadku, gdy Zamawiający nie będzie prowadził negocjacji, dokona wyboru
+najkorzystniejszej oferty spośród niepodlegających odrzuceniu ofert złożonych w odpowiedzi
+na ogłoszenie o zamówieniu.
+Strona 7 z 33
+
+--- page 8 ---
+VII.
+
+Opis części zamówienia
+Zamawiający nie dopuszcza składania ofert częściowych. Zamawiający nie dokonał podziału
+zamówienia na części ze względów technicznych, organizacyjnych i celowościowych, ponieważ
+stanowi ono spójną całość, a wszystkie jego elementy są powiązane i wpływają na jakość i
+terminowość przedsięwzięcia. Zamówienie obejmuje kompletny, specjalistyczny zestaw urządzeń
+i elementów wyposażenia, a podział zamówienia na części wymagałby skoordynowania działań
+różnych Wykonawców realizujących poszczególne części zamówienia co mogłoby poważnie
+zagrozić profesjonalnemu i terminowemu wykonaniu zamówienia. Zakres zamówienia i jego
+wartość umożliwia ubieganie się o zamówienie Wykonawcom z sektora małych i średnich
+przedsiębiorców.
+
+VIII.
+
+Opis przedmiotu zamówienia
+
+1. Przedmiotem Zamówienia jest:
+1) zakup, dostawa, montaż i uruchomienie mobilnego lodowiska wraz z infrastrukturą
+towarzyszącą oraz kontenerem technicznym, na istniejącym terenie utwardzonym
+zlokalizowanym przy ul. Topólki
+w Zakroczymiu;
+2) dostawa niezbędnych elementów wyposażenia dodatkowego wypożyczalni lodowiska,
+3) przeszkolenie pracowników Zamawiającego z zakresu obsługi,
+4) demontaż mobilnego lodowiska i kontenera po zakończeniu sezonu zimowego i
+zmagazynowanie jego elementów i wyposażenia w hali w Zakroczymiu.
+2. Lokalizacja przedsięwzięcia: dz. nr 117, 118, 119 obręb ew. 01-08 (Gmina Zakroczym), na obszarze
+administracyjnym województwa mazowieckiego, w powiecie nowodworskim.
+3. Dostawa i montaż kompletnego mobilnego lodowiska sezonowego wraz z infrastrukturą
+towarzyszącą, obejmuje:
+1) dostawę, montaż i demontaż (po sezonie) mobilnej instalacji do mrożenia tafli lodowiska
+o wymiarach 12 x 25 m,
+2) wykonanie izolacji podłoża,
+3) dostawę i montaż agregatu wody lodowej,
+4) dostawę i montaż kontenera technicznego przeznaczonego na wypożyczalnię sprzętu,
+5) dostawę wyposażenia dodatkowego, tj.: łyżew, regału na łyżwy, suszarki do łyżew, ostrzałki
+do łyżew, ławek do zmiany obuwia, chodników gumowych, chodzików do nauki jazdy (delfiny/
+pingwiny), narzędzi i przyrządów do konserwacji lodowiska (skrobaczki do lodu, łopaty
+do śniegu, wąż ogrodowy).
+4. Elementy infrastruktury technicznej lodowiska w postaci agregatu chłodniczego zostaną
+zlokalizowane w bezpośrednim sąsiedztwie płyty lodowiska.
+5. Zamawiający udostępni przyłącze elektryczne oraz dostęp do wody i zapewnia utwardzony teren
+o nawierzchni z kostki brukowej.
+6. Lodowisko będzie niezadaszone.
+7. Szczegółowy opis przedmiotu zamówienia wraz z określeniem przez Zamawiającego
+minimalnych wymagań dla zakupu/dostawy/montażu/uruchomienia/demontażu lodowiska
+
+Strona 8 z 33
+
+--- page 9 ---
+oraz infrastruktury sprzętowej wraz z wyposażeniem dodatkowym na potrzeby wypożyczalni,
+zawiera Załącznik nr 2 do SWZ – Opis Przedmiotu Zamówienia (dalej OPZ).
+8. Zakres i sposób wykonania przedmiotu zamówienia został określony w Projektowanych
+postanowieniach umowy, stanowiących Załącznik nr 1 do SWZ.
+9. Dostawa zamówienia odbędzie się na adres wskazany przez Zamawiającego (ul. Topólki, 05-170
+Zakroczym), transportem własnym Wykonawcy, na jego koszt, ryzyko i odpowiedzialność, wraz
+z dokumentacją i kartami gwarancyjnymi sporządzonymi w języku polskim.
+10. Wszystkie materiały i urządzenia muszą być fabrycznie nowe, tzn. nigdy wcześniej nieużywane,
+kompletne, sprawne technicznie, pochodzące z bieżącej produkcji, wyprodukowane nie wcześniej
+niż w 2026 roku, nieuszkodzone mechanicznie lub elektronicznie oraz w nieuszkodzonych
+opakowaniach producenta.
+11. W przypadku stwierdzenia przez Zamawiającego wadliwej partii dostarczonego towaru,
+reklamacja zostanie zgłoszona telefonicznie lub drogą elektroniczną (e-mailem). Wykonawca
+zobowiązuję się niezwłocznie najpóźniej do 24 godzin do jego wymiany na towar wolny od wad,
+w ilościach zakwestionowanych przez Zamawiającego.
+12. Wszystkie materiały i urządzenia zamówienia muszą posiadać certyfikaty lub deklaracje zgodności
+z Polską Normą albo aprobatę techniczną w odniesieniu do wyrobów nieobjętych certyfikacją.
+Dokumenty potwierdzające wskazane wymagania Wykonawca przedłoży Zamawiającemu przed
+ich montażem lub dostawą pod rygorem demontażu zamontowanych materiałów na koszt
+Wykonawcy lub wymiany.
+13. Prace montażowe muszą być wykonane zgodnie z obowiązującymi przepisami, jak również
+zgodnie z zasadami wiedzy technicznej, a także z należytą starannością, zachowaniem właściwej
+organizacji pracy i zapewnieniem dobrej jakości.
+14. Realizacja przedmiotu zamówienia podlega prawu polskiemu, w tym w szczególności ustawie
+z dnia 11 września 2019 roku Prawo zamówień publicznych (Dz. U. z 2026 r. poz. 793)
+15. Wykonawca winien oznakować i zabezpieczyć teren montażu lodowiska wraz z infrastrukturą
+techniczną.
+16. Gwarancja na LODOWISKO ORAZ INFRASTRUKTURĘ TOWARZYSZĄCĄ: okres gwarancji na
+materiały i urządzenia dostarczone, zamontowane i zdemontowane przez Wykonawcę wynosi 5
+lat od dnia podpisania częściowego protokołu odbioru dostawy bez zastrzeżeń.
+Okres rękojmi za wady zostaje rozszerzony na czas udzielonej gwarancji.
+Wykonawca zobowiązany będzie do wykonywania przeglądów na podstawie gwarancji przez
+okres 5 lat - jeden raz, co roku po zakończeniu funkcjonowania lodowiska - po zakończeniu sezonu
+zimowego, przed zmagazynowaniem.
+18. Gwarancja na WYPOSAŻENIE DODATKOWE NA POTRZEBY WYPOŻYCZALNI SPRZĘTU
+SPORTOWEGO: okres gwarancji na wyposażenie dostarczone i/lub zamontowane przez
+Wykonawcę wynosi 2 lata od dnia podpisania częściowego protokołu odbioru bez zastrzeżeń.
+Okres rękojmi za wady zostaje rozszerzony na czas udzielonej gwarancji.
+19. Zamawiający wymaga zgody Wykonawcy aby czynności związane z montażem, uruchomieniem
+i demontażem lodowiska w okresie grudzień 2027 do zakończenia okresu gwarancji i rękojmi
+mogły być wykonywane także przez innego Wykonawcę, w szczególności przez autoryzowany
+serwis specjalizujący się w tego rodzaju usługach w ramach odrębnego zamówienia.
+Strona 9 z 33
+
+--- page 10 ---
+20. W przypadku, gdy OPZ odnosi się do norm, ocen technicznych, specyfikacji technicznych i
+systemów referencji technicznych, o których mowa w art. 101 ust. 1 pkt 2 oraz ust. 3 ustawy Pzp
+lub opis zawarty w OPZ odnosi się do wymagań dotyczących wydajności lub funkcjonalności, o
+których mowa w art. 101 ust. 1 pkt 1 ustawy Pzp, Zamawiający dopuszcza rozwiązania
+równoważne w rozumieniu ustawy Pzp. Wykonawca, który powołuje się na normy równoważne,
+jest zobowiązany wykazać, że oferowane przez niego rozwiązanie spełnia minimalne wymagania
+określone przez Zamawiającego. W takim przypadku Wykonawca załącza do oferty wykaz
+rozwiązań równoważnych z jego opisem lub normami.
+21. Jeżeli Zamawiający w SWZ, ogłoszeniach związanych z postępowaniem lub innym dokumencie
+stanowiącym OPZ określił przedmiot zamówienia przez wskazanie znaków towarowych, patentów
+lub pochodzenia, źródła lub szczególnego procesu, który charakteryzuje produkty lub usługi
+dostarczane przez konkretnego Wykonawcę, to ma to na celu jedynie określenie cech
+technicznych, czy właściwości określonego sprzętu, urządzeń i materiałów, jakie należy
+zastosować dla wykonania przedmiotu zamówienia. Podane w dokumentach zamówienia
+parametry należy w takim przypadku traktować jako minimalne a znak towarowy został
+zastosowany w celach informacyjnych. Zamawiający dopuszcza zastosowanie w takich
+przypadkach sprzętu, urządzeń, materiałów równoważnych, pod warunkiem, że Wykonawca
+wykaże, że zastosowane materiały posiadają parametry takie same lub lepsze niż określone
+w dokumentach zamówienia, poprzez podanie w ofercie wykazu zastosowanych produktów
+równoważnych z podaniem ich nazwy i dokładnym opisem parametrów oraz załączy kopie
+atestów, certyfikatów, aprobat technicznych lub deklaracji zgodności, jakie dany produkt posiada,
+zgodnie z przepisami obowiązującymi w tym zakresie. Zmiany takie muszą uzyskać akceptację
+Zamawiającego oraz nie mogą stanowić podstawy do zwiększenia wysokości wynagrodzenia.
+22. Wszystkie wskazane z nazwy urządzenia, systemy i przyjęte technologie użyte w Opisie
+Przedmiotu Zamówienia (Załącznik nr 2 do SWZ) należy rozumieć jako określenie wymaganych
+minimalnych parametrów technicznych lub standardów jakościowych.
+23. Wykonawca ponosi odpowiedzialność za jakość dostarczonych i zamontowanych urządzeń oraz
+zastosowanych materiałów.
+24. Wykonawca realizując zamówienie uwzględni wymagania w zakresie dostępności dla osób
+niepełnosprawnych oraz projektowania zgodnie z przeznaczeniem dla wszystkich użytkowników
+zgodnie z art. 100 ust. 1 Pzp.
+25. Kod i nazwa zamówienia według Wspólnego Słownika Zamówień (CPV):
+42513200-7 - Urządzenia chłodnicze,
+44211100-3- Budynki modułowe i przenośne,
+37411200-4 - Sprzęt łyżwiarski i hokejowy.
+
+IX.
+
+Termin wykonania zamówienia
+
+1. Termin realizacji przedmiotu zamówienia obowiązuje od dnia zawarcia Umowy do dnia
+ukończenia realizacji przedmiotu Umowy i uzyskania podpisanego przez Strony protokołu odbioru
+końcowego bez usterek, w tym:
+1) Wykonawca zobowiązany jest wykonać przedmiot zamówienia, o którym mowa
+w Rozdziele VIII ust. 1 pkt 1-3 SWZ w terminie maksymalnie 45 dni od zawarcia Umowy.
+
+Strona 10 z 33
+
+--- page 11 ---
+2) Zaproponowanie w ofercie wykonania przedmiotu zamówienia opisanego w Rozdz. VIII ust. 1
+pkt 1- 3 SWZ w czasie krótszym niż 45 dni kalendarzowych będzie dodatkowo punktowane
+zgodnie z zapisami rozdziału XXII SWZ. Zaproponowanie w ofercie wykonania przedmiotu
+zamówienia w czasie dłuższym niż 45 dni kalendarzowych będzie podstawą odrzucenia oferty
+Wykonawcy jako niezgodnej z SWZ. Zamawiający uzna realizację przedmiotu Umowy
+za wykonany w terminie, o którym mowa w zdaniu pierwszym, jeżeli Wykonawca wykona
+i uzyska podpisany przez Strony protokół odbioru częściowego bez usterek.
+2. Wykonawca zobowiązany jest wykonać przedmiot zamówienia, o którym mowa w Rozdziale VIII
+ust. 1 pkt 4 SWZ w terminie maksymalnie 14 dni od zgłoszenia przez Zamawiającego,
+po zakończeniu sezonu zimowego 2026/2027, który uzależniony jest od warunków pogodowych,
+nie później niż do końca marca 2027 r. Zamawiający uzna wykonanie przedmiotu zamówienia
+w terminie, o którym mowa w zdaniu pierwszym, jeżeli Wykonawca wykona i uzyska podpisany
+przez Strony protokół odbioru końcowego bez usterek.
+
+X.
+
+Przedmiotowe środki dowodowe, jakie mają złożyć Wykonawcy wraz
+z ofertą
+Zamawiający nie wymaga złożenia z ofertą przedmiotowych środków dowodowych.
+
+XI.
+
+Projektowane postanowienia umowy w sprawie zamówienia publicznego,
+które zostaną wprowadzone do treści tej umowy
+
+1. Projektowane postanowienia umowy w sprawie zamówienia publicznego, które zostaną
+wprowadzone do treści tej umowy, określone zostały w Załączniku nr 1 do SWZ.
+2. Wykonawca, którego oferta zostanie wybrana, zobowiązany będzie do podpisania umowy
+na warunkach określonych w Projektowanych postanowieniach umowy.
+3. Wszelkie zmiany umowy dla swej ważności wymagają formy pisemnej pod rygorem nieważności
+w postaci aneksu do umowy, chyba że umowa stanowi inaczej.
+4. Zamawiający przewiduje możliwość dokonania zamian w umowie na zasadach określonych
+w projekcie umowy stanowiącym Załącznik nr 1 do SWZ.
+
+XII.
+
+Podstawy wykluczenia
+
+Zamawiający wykluczy z udziału w postępowaniu Wykonawcę, na podstawie:
+1) przesłanek określonych w art. 108 ust. 1 ustawy Pzp;
+2) przesłanek określonych w art. 109 ust. 1 pkt 4, 5, 7, 10 ustawy Pzp;
+3) art. 7 ust. 1 pkt 1-3 ustawy z dnia 13 kwietnia 2022 r. o szczególnych rozwiązaniach
+w zakresie przeciwdziałania wspieraniu agresji na Ukrainę oraz służących ochronie
+bezpieczeństwa narodowego (Dz.U. z 2025 r. poz. 514).
+2. Na podstawie art. 108 ust. 1 ustawy Pzp z postępowania o udzielenie zamówienia wyklucza się,
+z zastrzeżeniem art. 110 ust. 2 Pzp, Wykonawcę:
+1.
+
+1) będącego osobą fizyczną, którego prawomocnie skazano za przestępstwo:
+a) udziału w zorganizowanej grupie przestępczej albo związku mającym na celu popełnienie
+przestępstwa lub przestępstwa skarbowego, o którym mowa w art. 258 Kodeksu karnego
+(Dz.U. z 2025 r. poz. 383 z późn. zm.),
+Strona 11 z 33
+
+--- page 12 ---
+b) handlu ludźmi, o którym mowa w art. 189a Kodeksu karnego,
+c) o którym mowa w art. 228–230a, art. 250a Kodeksu karnego, w art. 46–48 ustawy z dnia 25
+czerwca 2010 r. o sporcie (Dz.U. z 2026 r. poz. 95) lub w art. 54 ust. 1–4 ustawy z dnia 12 maja
+2011 r. o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego
+oraz wyrobów medycznych (Dz.U. z 2026 r. poz. 253),
+d) finansowania przestępstwa o charakterze terrorystycznym, o którym mowa w art. 165a
+Kodeksu karnego, lub przestępstwo udaremniania lub utrudniania stwierdzenia przestępnego
+pochodzenia pieniędzy lub ukrywania ich pochodzenia, o którym mowa w art. 299 Kodeksu
+karnego,
+e) o charakterze terrorystycznym, o którym mowa w art. 115 § 20 Kodeksu karnego, lub mające
+na celu popełnienie tego przestępstwa,
+f) powierzenia wykonywania pracy małoletniemu cudzoziemcowi, o którym mowa w art. 9 ust. 2
+ustawy z dnia 15 czerwca 2012 r. o skutkach powierzania wykonywania pracy cudzoziemcom
+przebywającym wbrew przepisom na terytorium Rzeczypospolitej Polskiej (Dz.U. z 2025 r. poz.
+1567),
+g) przeciwko obrotowi gospodarczemu, o których mowa w art. 296–307 Kodeksu karnego,
+przestępstwo oszustwa, o którym mowa w art. 286 Kodeksu karnego, przestępstwo przeciwko
+wiarygodności dokumentów, o których mowa w art. 270–277d Kodeksu karnego, lub
+przestępstwo skarbowe,
+h) o którym mowa w art. 9 ust. 1 i 3 lub art. 10 ustawy z dnia 15 czerwca 2012 r. o skutkach
+powierzania wykonywania pracy cudzoziemcom przebywającym wbrew przepisom na
+terytorium Rzeczypospolitej Polskiej
+– lub za odpowiedni czyn zabroniony określony w przepisach prawa obcego;
+2) jeżeli urzędującego członka jego organu zarządzającego lub nadzorczego, wspólnika spółki
+w spółce jawnej lub partnerskiej albo komplementariusza w spółce komandytowej lub
+komandytowo-akcyjnej lub prokurenta prawomocnie skazano za przestępstwo, o którym
+mowa w pkt 1;
+3) wobec którego wydano prawomocny wyrok sądu lub ostateczną decyzję administracyjną
+o zaleganiu z uiszczeniem podatków, opłat lub składek na ubezpieczenie społeczne lub
+zdrowotne, chyba że wykonawca odpowiednio przed upływem terminu do składania
+wniosków o dopuszczenie do udziału w postępowaniu albo przed upływem terminu składania
+ofert dokonał płatności należnych podatków, opłat lub składek na ubezpieczenie społeczne
+lub zdrowotne wraz z odsetkami lub grzywnami lub zawarł wiążące porozumienie w sprawie
+spłaty tych należności;
+4) wobec którego prawomocnie orzeczono zakaz ubiegania się o zamówienia publiczne;
+5) jeżeli zamawiający może stwierdzić, na podstawie wiarygodnych przesłanek, że wykonawca
+zawarł z innymi wykonawcami porozumienie mające na celu zakłócenie konkurencji,
+w szczególności jeżeli należąc do tej samej grupy kapitałowej w rozumieniu ustawy z dnia
+16 lutego 2007 r. o ochronie konkurencji i konsumentów (Dz.U. z 2025 r. poz. 1714), złożyli
+odrębne oferty, oferty częściowe lub wnioski o dopuszczenie do udziału w postępowaniu,
+chyba że wykażą, że przygotowali te oferty lub wnioski niezależnie od siebie;
+6) jeżeli, w przypadkach, o których mowa w art. 85 ust. 1 ustawy Pzp, doszło do zakłócenia
+konkurencji wynikającego z wcześniejszego zaangażowania tego wykonawcy lub podmiotu,
+Strona 12 z 33
+
+--- page 13 ---
+który należy z wykonawcą do tej samej grupy kapitałowej w rozumieniu ustawy z dnia
+16 lutego 2007 r. o ochronie konkurencji i konsumentów, chyba że spowodowane tym
+zakłócenie konkurencji może być wyeliminowane w inny sposób niż przez wykluczenie
+wykonawcy z udziału w postępowaniu o udzielenie zamówienia.
+3. Zamawiający wykluczy Wykonawcę także w przypadkach określonych w art. 109 ust. 1 ustawy
+Pzp, tj. Wykonawcę:
+1) (art. 109 ust. 1 pkt 4) w stosunku, do którego otwarto likwidację, ogłoszono upadłość, którego
+aktywami zarządza likwidator lub sąd, zawarł układ z wierzycielami, którego działalność
+gospodarcza jest zawieszona albo znajduje się on w innej tego rodzaju sytuacji wynikającej
+z podobnej procedury przewidzianej w przepisach miejsca wszczęcia tej procedury;
+2) (art. 109 ust. 1 pkt 5) który w sposób zawiniony poważnie naruszył obowiązki zawodowe,
+co podważa jego uczciwość, w szczególności, gdy wykonawca w wyniku zamierzonego
+działania lub rażącego niedbalstwa nie wykonał lub nienależycie wykonał zamówienie,
+co zamawiający jest w stanie wykazać za pomocą stosownych dowodów;
+3) (art. 109 ust. 1 pkt 7) który, z przyczyn leżących po jego stronie, w znacznym stopniu lub
+zakresie nie wykonał lub nienależycie wykonał albo długotrwale nienależycie wykonywał
+istotne zobowiązanie wynikające z wcześniejszej umowy w sprawie zamówienia publicznego
+lub umowy koncesji, co doprowadziło do wypowiedzenia lub odstąpienia od umowy,
+odszkodowania, wykonania zastępczego lub realizacji uprawnień z tytułu rękojmi za wady;
+4) (art. 109 ust. 1 pkt 10) który w wyniku lekkomyślności lub niedbalstwa przedstawił informacje
+wprowadzające w błąd, co mogło mieć istotny wpływ na decyzje podejmowane przez
+zamawiającego w postępowaniu o udzielenie zamówienia;
+4. Na podstawie art. 7 ust. 1 ustawy z dnia 13 kwietnia 2022 r. o szczególnych rozwiązaniach
+w zakresie przeciwdziałania wspieraniu agresji na Ukrainę oraz służących ochronie
+bezpieczeństwa narodowego Zamawiający wykluczy również z postępowania:
+1) Wykonawcę wymienionego w wykazach określonych w rozporządzeniu 765/2006
+i rozporządzeniu 269/2014 albo wpisanego na listę na podstawie decyzji w sprawie wpisu
+na listę rozstrzygającej o zastosowaniu środka, o którym mowa w art. 1 pkt 3 ustawy;
+2) Wykonawcę, którego beneficjentem rzeczywistym w rozumieniu ustawy z dnia 1 marca
+2018 r. o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu (Dz.U. z 2025 r. poz.
+644) jest osoba wymieniona w wykazach określonych w rozporządzeniu 765/2006
+i rozporządzeniu 269/2014 albo wpisana na listę lub będąca takim beneficjentem
+rzeczywistym od dnia 24 lutego 2022 r., o ile została wpisana na listę na podstawie decyzji
+w sprawie wpisu na listę rozstrzygającej o zastosowaniu środka, o którym mowa w art. 1 pkt 3
+ustawy;
+3) Wykonawcę, którego jednostką dominującą w rozumieniu art. 3 ust. 1 pkt 37 ustawy z dnia
+29 września 1994 r. o rachunkowości (Dz.U. z 2026 r. poz. 522) jest podmiot wymieniony
+w wykazach określonych w rozporządzeniu 765/2006 i rozporządzeniu 269/2014 albo wpisany
+na listę lub będący taką jednostką dominującą od dnia 24 lutego 2022 r., o ile został wpisany
+na listę na podstawie decyzji w sprawie wpisu na listę rozstrzygającej o zastosowaniu środka,
+o którym mowa w art. 1 pkt 3 ustawy.
+5. Wykluczenie Wykonawcy następuje zgodnie z okresami wskazanymi w art. 111 Pzp.
+Strona 13 z 33
+
+--- page 14 ---
+6.
+
+7.
+
+XIII.
+
+Wykonawca nie podlega wykluczeniu na podstawie w art. 108 ust. 1 pkt 1, 2, i 5 lub art. 109 ust.
+1 pkt 4, 5, 7, 10 Pzp, jeżeli udowodni Zamawiającemu, że spełnił łącznie przesłanki określone
+w art. 110 ust. 2 Pzp.
+Zamawiający może wykluczyć Wykonawcę na każdym etapie postępowania o udzielenie
+zamówienia.
+
+Warunki udziału w postępowaniu oraz opis sposobu dokonywania oceny
+spełnienia tych warunków
+
+1. O udzielenie zamówienia mogą ubiegać się Wykonawcy, którzy:
+1) nie podlegają wykluczeniu;
+2) spełniają określone przez Zamawiającego warunki udziału w postępowaniu.
+Ocena spełniania ww. warunków zostanie dokonana w oparciu o oświadczenie, o którym mowa
+w art. 125 ust. 1 Pzp.
+2. Zamawiający wykluczy z postępowania o udzielenie zamówienia Wykonawcę, w stosunku,
+do którego zachodzą przesłanki określone w rozdziale XII SWZ. Ocena spełniania ww. warunku
+udziału w postępowaniu wobec Wykonawcy, którego oferta została najwyżej oceniona zostanie
+dokonana przez Zamawiającego w oparciu o oświadczenie o przynależności do tej samej grupy
+kapitałowej oraz odpis lub informację z Krajowego Rejestru Sądowego lub z Centralnej Ewidencji
+i Informacji o Działalności Gospodarczej.
+3. W celu wykazania spełniania przez Wykonawcę warunków udziału w postępowaniu
+Zamawiający ustala warunki i opisuje sposób dokonywania oceny tych warunków w zakresie
+zdolności technicznej lub zawodowej. O udzielenie zamówienia publicznego mogą ubiegać się
+Wykonawcy, którzy posiadają wiedzę i doświadczenie oraz zdolności zawodowe, zapewniające
+należyte wykonanie zamówienia. Zamawiający uzna warunek za spełniony, jeżeli Wykonawca
+ubiegający się o udzielenie zamówienia publicznego wykaże, że w okresie ostatnich 3 lat przed
+upływem terminu składania ofert, a jeżeli okres prowadzenia działalności jest krótszy - w tym
+okresie wykonał należycie co najmniej jedno zamówienia polegające na dostawie wraz
+z montażem lodowiska o powierzchni min. 250 m².
+Ocena spełniania ww. warunku zostanie dokonana tylko wobec Wykonawcy, którego oferta
+została najwyżej oceniona w oparciu o informacje zawarte w oświadczeniu o spełnianiu
+warunków udziału w postępowaniu i w wykazie dostaw zrealizowanych.
+4. W zakresie zdolności do występowania w obrocie gospodarczym, uprawnień do prowadzenia
+określonej działalności gospodarczej lub zawodowej czy sytuacji ekonomicznej i finansowej Zamawiający nie określa szczególnych warunków.
+5. Wykonawca może, zamiast odpowiednich podmiotowych środków dowodowych wymaganych
+przez Zamawiającego w niniejszym postępowaniu, posłużyć się certyfikatem Wykonawcy
+zamówień publicznych, jeżeli certyfikat ten potwierdza okoliczności wymagane przez
+Zamawiającego w zakresie braku podstaw wykluczenia lub spełniania warunków udziału
+w postępowaniu. Złożenie albo wskazanie certyfikatu jest uprawnieniem Wykonawcy.
+Zamawiający nie wymaga posiadania certyfikatu jako warunku udziału w postępowaniu
+i nie uzależnia możliwości ubiegania się o zamówienie od posiadania certyfikacji.
+6. Jeżeli będzie to niezbędne do zapewnienia odpowiedniego przebiegu postępowania o udzielenie
+zamówienia, Zamawiający może na każdym etapie postępowania, wezwać Wykonawców
+Strona 14 z 33
+
+--- page 15 ---
+do złożenia wszystkich lub niektórych podmiotowych środków dowodowych aktualnych na dzień
+ich złożenia, a jeżeli zachodzą uzasadnione podstawy do uznania, że złożone uprzednio
+podmiotowe środki dowodowe nie są już aktualne, do złożenia aktualnych.
+7. Oceniając zdolność techniczną lub zawodową, Zamawiający może, na każdym etapie
+postępowania, uznać, że Wykonawca nie posiada wymaganych zdolności, jeżeli posiadanie przez
+Wykonawcę sprzecznych interesów, w szczególności zaangażowanie zasobów technicznych lub
+zawodowych Wykonawcy w inne przedsięwzięcia gospodarcze Wykonawcy może mieć negatywny
+wpływ na realizację zamówienia.
+8. Wspólne ubieganie się Wykonawców o udzielenie zamówienia:
+1) Wykonawcy mogą wspólnie ubiegać się o udzielenie zamówienia. W takim przypadku
+Wykonawcy ustanawiają pełnomocnika do reprezentowania ich w postępowaniu o udzielenie
+zamówienia albo reprezentowania w postępowaniu i zawarcia umowy w sprawie zamówienia
+publicznego. Pełnomocnictwo winno być załączone do oferty;
+2) Przepisy dotyczące Wykonawcy stosuje się odpowiednio do Wykonawców wspólnie
+ubiegających się o udzielenie zamówienia;
+3) W przypadku wspólnego ubiegania się o zamówienie przez Wykonawców, oświadczenie
+o niepodleganiu wykluczeniu oraz spełnianiu warunków udziału w postępowaniu, o którym
+mowa w art. 125 ust. 1, składa wraz z ofertą każdy z Wykonawców. Oświadczenia te
+potwierdzają brak podstaw wykluczenia oraz spełnianie warunków udziału w postępowaniu
+w zakresie, w jakim każdy z Wykonawców wykazuje spełnianie warunków udziału
+w postępowaniu;
+4) Jeżeli Wykonawca powołuje się na doświadczenie w realizacji dostaw wykonywanych wspólnie
+z innymi Wykonawcami, wykaz dostaw dotyczy dostaw, w których wykonaniu Wykonawca ten
+bezpośrednio uczestniczył;
+5) Wykonawcy wspólnie ubiegający się o udzielenie zamówienia dołączają do oferty
+oświadczenie z art. 117 ust. 4 Pzp, z którego wynika, który zakres dostawy wykonają
+poszczególni Wykonawcy; W przypadku, gdy ofertę składa spółka cywilna, a pełen zakres
+dostawy wykonają wspólnicy wspólnie w ramach umowy spółki oświadczenie powinno
+potwierdzać ten fakt.
+9. Udostępnienie zasobów/poleganie na zdolnościach innych podmiotów:
+Wykonawca dla spełnienia warunku dotyczącego zdolności technicznej lub zawodowej,
+o którym mowa w ust. 3 nie może polegać na zdolnościach innych podmiotów.
+10. Podwykonawstwo:
+1) Wykonawca może powierzyć wykonanie części zamówienia podwykonawcy.
+2) Zamawiający nie zastrzega obowiązku osobistego wykonania przez Wykonawcę kluczowych
+części zamówienia.
+3) Zamawiający wymaga, aby w przypadku powierzenia części zamówienia podwykonawcom,
+Wykonawca wskazał w ofercie części zamówienia, których wykonanie zamierza powierzyć
+podwykonawcom oraz podał (o ile są mu wiadome na tym etapie) nazwy (firmy) tych
+podwykonawców.
+4) Warunki umowy o podwykonawstwo zostały określone w Projektowanych postanowieniach
+umowy, stanowiących Załącznik nr 1 do SWZ.
+Strona 15 z 33
+
+--- page 16 ---
+XIV.
+
+Wykaz oświadczeń lub dokumentów, jakie mają dostarczyć Wykonawcy
+w celu potwierdzenia spełnienia warunków udziału w postępowaniu oraz
+braku podstaw wykluczenia (podmiotowe środki dowodowe)
+
+1. Wykonawca zobowiązany jest złożyć z ofertą aktualne na dzień składania ofert oświadczenie
+o niepodleganiu wykluczeniu i spełnianiu warunków udziału w postępowaniu, o którym mowa
+w art. 125 ust. 1 Pzp – Załącznik nr 4 do SWZ.
+2. Składając oświadczenie, o którym mowa w art. 125 ust. 1 Pzp Wykonawca zobowiązany jest
+wskazać, czy zamierza posługiwać się certyfikatem Wykonawcy zamówień publicznych. Jeżeli
+Wykonawca zamierza posługiwać się certyfikatem, wskazuje w oświadczeniu dane dotyczące
+certyfikatu zgodnie ze wzorem z Załącznika nr 4 do SWZ. Samo wskazanie zamiaru posłużenia się
+certyfikatem nie zastępuje obowiązku wykazania braku podstaw wykluczenia lub spełniania
+warunków udziału w postępowaniu w zakresie wymaganym przez Zamawiającego. Jeżeli
+certyfikat obejmuje wyłącznie część wymaganych podstaw wykluczenia albo część warunków
+udziału w postępowaniu, Wykonawca składa:
+1) certyfikat – w zakresie objętym certyfikacją;
+2) pozostałe wymagane podmiotowe środki dowodowe – w zakresie nieobjętym certyfikacją.
+Certyfikat nie zastępuje dokumentów, oświadczeń ani informacji, które nie stanowią
+podmiotowych środków dowodowych, w szczególności: formularza ofertowego, pełnomocnictwa,
+zobowiązania podmiotu udostępniającego zasoby, przedmiotowych środków dowodowych,
+dokumentów lub oświadczeń dotyczących treści oferty.
+3. Jeśli ofertę składa pełnomocnik, do oferty należy dołączyć pełnomocnictwo upoważniające do jej
+złożenia.
+4. Zamawiający wezwie Wykonawcę, którego oferta została najwyżej oceniona, do złożenia
+w wyznaczonym terminie, nie krótszym niż 5 dni od dnia wezwania, aktualnych na dzień złożenia
+następujących podmiotowych środków dowodowych potwierdzających, że:
+1) nie podlega wykluczeniu:
+a) oświadczenia Wykonawcy, w zakresie art. 108 ust. 1 pkt 5 ustawy Pzp, o braku
+przynależności do tej samej grupy kapitałowej, w rozumieniu ustawy z dnia 16 lutego
+2007 r. o ochronie konkurencji i konsumentów (Dz.U. z 2025 r. poz. 1714), z innym
+Wykonawcą, który złożył odrębną ofertę, albo oświadczenia o przynależności do tej samej
+grupy kapitałowej wraz z dokumentami lub informacjami potwierdzającymi przygotowanie
+oferty niezależnie od innego Wykonawcy należącego do tej samej grupy kapitałowej (wzór
+– Załącznik nr 6 do SWZ). Zamawiający odstąpi od wezwania do złożenia oświadczenia,
+jeżeli w postępowaniu zostanie złożona jedna oferta;
+b) odpisu lub informacji z Krajowego Rejestru Sądowego lub z Centralnej Ewidencji
+i Informacji o Działalności Gospodarczej, w zakresie art. 109 ust. 1 pkt 4 ustawy Pzp,
+sporządzonej nie wcześniej niż 3 miesiące przed ich złożeniem, jeżeli odrębne przepisy
+wymagają wpisu do rejestru lub ewidencji;
+2) spełnia warunki udziału w postępowaniu wykazu dostaw wykonanych, a w przypadku
+świadczeń powtarzających się lub ciągłych również wykonywanych nie wcześniej niż w okresie
+ostatnich 3 lat przed terminem składania ofert przed terminem składania ofert, a jeżeli okres
+prowadzenia działalności jest krótszy – w tym okresie, zawierającego co najmniej jedno
+Strona 16 z 33
+
+--- page 17 ---
+4.
+
+5.
+
+6.
+
+5.
+
+zamówienia polegające na dostawie i montażu lodowiska o powierzchni min. 250 m² wraz z
+podaniem wartości, przedmiotu (w tym m²), daty wykonania i podmiotów, na rzecz których
+dostawy zostały wykonane lub są wykonywane oraz załączeniem dowodów określających, czy
+te dostawy zostały wykonane lub są wykonywane należycie. Dowodami, o których mowa są
+referencje bądź inne dokumenty sporządzone przez podmiot, na rzecz którego dostawy
+zostały wykonane, a w przypadku świadczeń powtarzających się lub ciągłych są wykonywane,
+a jeżeli Wykonawca z przyczyn niezależnych od niego nie jest w stanie uzyskać tych
+dokumentów – oświadczenie Wykonawcy (sporządzony według wzoru – Załącznik nr 7 do
+SWZ);
+Wykonawca może, zamiast odpowiednich podmiotowych środków dowodowych, złożyć
+certyfikat Wykonawcy zamówień publicznych albo wskazać dane umożliwiające
+Zamawiającemu samodzielne uzyskanie lub weryfikację certyfikatu, o ile certyfikat potwierdza
+okoliczności wymagane w niniejszym postępowaniu. W zakresie nieobjętym certyfikatem
+Wykonawca zobowiązany jest złożyć wymagane przez Zamawiającego podmiotowe środki
+dowodowe.
+W zakresie nieuregulowanym ustawą Pzp lub niniejszą SWZ do oświadczeń i dokumentów
+składanych przez Wykonawcę w postępowaniu zastosowanie mają w szczególności przepisy
+rozporządzenia Ministra Rozwoju Pracy i Technologii z dnia 23 grudnia 2020 r. w sprawie
+podmiotowych środków dowodowych oraz innych dokumentów lub oświadczeń, jakich może
+żądać Zamawiający od Wykonawcy oraz rozporządzenia Prezesa Rady Ministrów z dnia 30 grudnia
+2020 r. w sprawie sposobu sporządzania i przekazywania informacji oraz wymagań technicznych
+dla dokumentów elektronicznych oraz środków komunikacji elektronicznej w postępowaniu
+o udzielenie zamówienia publicznego lub konkursie.
+Jeżeli Wykonawca ma siedzibę lub miejsce zamieszkania poza granicami Rzeczypospolitej Polskiej,
+zamiast:
+1) informacji z Krajowego Rejestru Karnego w zakresie art. 108 ust. 1 pkt 1, 2 i 4 Pzp - składa
+informację z odpowiedniego rejestru, takiego jak rejestr sądowy, albo w przypadku braku
+takiego rejestru, inny równoważny dokument wydany przez właściwy organ sądowy lub
+administracyjny kraju, w którym Wykonawca ma siedzibę lub miejsce zamieszkania lub
+miejsce zamieszkania ma osoba, której dotyczy informacja albo dokument. Dokument
+powinien być wystawiony nie wcześniej niż 6 miesięcy przed jego złożeniem;
+2) odpisu albo informacji z Krajowego Rejestru Sądowego lub z Centralnej Ewidencji i Informacji
+o Działalności Gospodarczej w zakresie art. 109 ust. 1 pkt 4 Pzp - składa dokument lub
+dokumenty wystawione w kraju, w którym Wykonawca ma siedzibę lub miejsce zamieszkania,
+potwierdzające odpowiednio, że nie otwarto jego likwidacji, nie ogłoszono upadłości, jego
+aktywami nie zarządza likwidator lub sąd, nie zawarł układu z wierzycielami, jego działalność
+gospodarcza nie jest zawieszona ani nie znajduje się on w innej tego rodzaju sytuacji
+wynikającej z podobnej procedury przewidzianej w przepisach miejsca wszczęcia tej
+procedury. Dokumenty powinny być wystawione nie wcześniej niż 3 miesiące przed ich
+złożeniem.
+Jeżeli w kraju, w którym Wykonawca ma siedzibę lub miejsce zamieszkania lub miejsce
+zamieszkania ma osoba, której dokument dotyczy, nie wydaje się dokumentów, o których mowa
+w ust. 6, lub gdy dokumenty te nie odnoszą się do wszystkich przypadków, o których mowa w art.
+Strona 17 z 33
+
+--- page 18 ---
+108 ust. 1 pkt 1, 2 i 4, zastępuje się je w całości lub części dokumentem zawierającym
+oświadczenie Wykonawcy, ze wskazaniem osoby albo osób uprawnionych do jego reprezentacji,
+lub oświadczenie osoby, której dokument miał dotyczyć, złożone pod przysięgą, lub jeżeli w kraju,
+w którym Wykonawca ma siedzibę lub miejsce zamieszkania lub miejsce zamieszkania ma osoba,
+której dokument miał dotyczyć, nie ma przepisów o oświadczeniu pod przysięgą, złożone przed
+organem sadowym lub administracyjnym, notariuszem, organem samorządu zawodowego lub
+gospodarczego, właściwym ze względu na siedzibę lub miejsce zamieszkania Wykonawcy lub
+miejsce zamieszkania osoby, której dokument miał dotyczyć. Dokument, o którym mowa w ust. 6
+pkt 1 powinien być wystawiony nie wcześniej niż 6 miesięcy przed jego złożeniem, dokumenty, o
+których mowa w ust. 6 pkt 2 powinny być wystawione nie wcześniej niż 3 miesiące przed ich
+złożeniem.
+7. Podmiotowe środki dowodowe, inne dokumenty lub dokumenty potwierdzające umocowanie do
+reprezentowania (odpowiednio Wykonawcy, wykonawców wspólnie ubiegających się o udzielenie
+zamówienia publicznego, podmiotu udostępniającego zasoby lub podwykonawcy niebędącego
+podmiotem udostępniającym zasoby), które zostały wystawione przez upoważnione podmioty
+(np. KRK, ZUS, US, bank, ubezpieczyciel, organ lub osoba uprawniona do wystawienia dokumentu,
+ale niebędąca jednocześnie wykonawcą, podmiotem udostępniającym lub podwykonawcą):
+− jako dokument elektroniczny - przekazuje się ten dokument;
+− jako dokumenty w postaci papierowej - przekazuje się cyfrowe odwzorowanie dokumentu
+opatrzone kwalifikowanym podpisem elektronicznym, podpisem zaufanym lub podpisem
+osobistym, poświadczające zgodność cyfrowego odwzorowania z dokumentem w postaci
+papierowej. Poświadczenia tego dokonuje w przypadku:
+o podmiotowych środków dowodowych oraz dokumentów potwierdzających
+umocowanie do reprezentowania – odpowiednio Wykonawca, wykonawca wspólnie
+ubiegający się o udzielenie zamówienia, podmiot udostępniający zasoby lub
+podwykonawca, w zakresie podmiotowych środków dowodowych lub dokumentów
+potwierdzających umocowanie do reprezentowania, które każdego z nich dotyczą;
+o innych dokumentów – odpowiednio Wykonawca lub wykonawca wspólnie ubiegający
+się o udzielenie zamówienia, w zakresie dokumentów, które każdego z nich dotyczą;
+a także może dokonać również notariusz.
+8. Podmiotowe środki dowodowe, w tym oświadczenie wykonawców wspólnie ubiegających się
+o udzielenie zamówienia i zobowiązanie podmiotu udostępniającego zasoby oraz
+pełnomocnictwo, które nie zostały wystawione przez upoważnione podmioty (wystawcą jest
+samodzielnie wykonawca, wykonawca wspólnie ubiegający się o zamówienie, podmiot
+udostępniający, podwykonawca):
+− przekazuje się w postaci elektronicznej i opatruje się kwalifikowanym podpisem
+elektronicznym, podpisem zaufanym lub podpisem osobistym;
+− jako dokumenty w postaci papierowej i opatrzone własnoręcznym podpisem, przekazuje się
+cyfrowe odwzorowanie dokumentu opatrzone kwalifikowanym podpisem elektronicznym,
+podpisem zaufanym lub podpisem osobistym, poświadczającym zgodność cyfrowego
+odwzorowania z dokumentem w postaci papierowej. Poświadczenia zgodności cyfrowego
+odwzorowania z dokumentem w postaci papierowej dokonuje w przypadku:
+Strona 18 z 33
+
+--- page 19 ---
+o podmiotowych środków dowodowych – odpowiednio Wykonawca, wykonawca
+wspólnie ubiegający się o udzielenie zamówienia, podmiot udostępniający zasoby lub
+podwykonawca, w zakresie podmiotowych środków dowodowych lub dokumentów
+potwierdzających umocowanie do reprezentowania, które każdego z nich dotyczą;
+o oświadczenie wykonawców wspólnie ubiegających się o udzielenie zamówienia
+i zobowiązanie podmiotu udostępniającego zasoby – odpowiednio Wykonawca lub
+wykonawca wspólnie ubiegający się o udzielenie zamówienia;
+o pełnomocnictwa – mocodawca;
+a także może dokonać również notariusz.
+9. Przez oryginał należy rozumieć dokument podpisany kwalifikowanym podpisem elektronicznym
+lub podpisem zaufanym lub podpisem osobistym przez osobę/osoby upoważnioną/upoważnione.
+Poświadczenie za zgodność z oryginałem następuje w formie elektronicznej podpisane
+kwalifikowanym podpisem elektronicznym lub podpisem zaufanym lub podpisem osobistym przez
+osobę/osoby upoważnioną/upoważnione.
+10. Przez cyfrowe odwzorowanie należy rozumieć dokument elektroniczny będący elektroniczną
+kopią treści zapisanej w postaci papierowej (np. skan).
+11. Wykonawca nie jest zobowiązany do złożenia podmiotowych środków dowodowych, które
+Zamawiający posiada, jeżeli Wykonawca wskaże te środki oraz potwierdzi ich prawidłowość
+i aktualność.
+
+XV.
+
+Wymagania dotyczące wadium
+1. Zamawiający wymaga od Wykonawców wniesienia wadium w wysokości 7 000,00 zł (słownie:
+siedem tysięcy złotych 00/100).
+2. Wadium wnosi się przed upływem terminu składania ofert i utrzymuje nieprzerwanie do dnia
+upływu terminu związania ofertą, z wyjątkiem przypadków, o których mowa w art. 98 ust. 1 pkt 2
+i 3 oraz ust. 2 Pzp.
+3. Wadium może być wnoszone według wyboru Wykonawcy w jednej lub kilku następujących
+formach:
+1) pieniądzu;
+2) gwarancjach bankowych;
+3) gwarancjach ubezpieczeniowych;
+4) poręczeniach udzielanych przez podmioty, o których mowa w art. 6b ust. 5 pkt 2 ustawy
+z 9 listopada 2000r. o utworzeniu Polskiej Agencji Rozwoju Przedsiębiorczości (Dz.U. z 2025 r.
+poz. 98).
+6. Wadium wnoszone w pieniądzu należy wpłacić przelewem na rachunek bankowy Zamawiającego:
+Mazowiecki Bank Spółdzielczy w Łomiankach oddział Zakroczym, numer rachunku: 48 8009 1062
+0016 4887 2007 0027. W przypadku wnoszenia wadium w pieniądzu, Zamawiający uzna je
+za wniesione skutecznie jedynie w przypadku wpływu pieniędzy na rachunek bankowy
+Zamawiającego przed upływem terminu składania ofert.
+7. Jeżeli wadium jest wnoszone w formie gwarancji lub poręczenia, o których mowa w ust. 3 pkt 2–
+4, Wykonawca przekazuje Zamawiającemu oryginał gwarancji lub poręczenia, w postaci
+elektronicznej.
+Strona 19 z 33
+
+--- page 20 ---
+8. Z treści gwarancji (poręczenia) musi jednoznacznie wynikać, jaki jest sposób reprezentacji
+Gwaranta. Gwarancja musi być podpisana przez upoważnionego (upełnomocnionego)
+przedstawiciela Gwaranta. Podpis winien być sporządzony w sposób umożliwiający jego
+identyfikację (z podaniem imienia i nazwiska).
+9. Z treści gwarancji (poręczenia) winno jednoznacznie wynikać nieodwołalne i bezwarunkowe,
+na każde pisemne żądanie zgłoszone przez Zamawiającego w terminie związania ofertą,
+zobowiązanie Gwaranta do wypłaty Zamawiającemu pełnej kwoty wadium w okolicznościach
+określonych w art. 98 ust. 6 Pzp. Ponadto powinien być wskazany termin obowiązywania
+gwarancji (poręczenia), który nie może być krótszy niż termin związania ofertą. Gwarancja musi
+umożliwić skuteczne zaspokojenie roszczeń Zamawiającego w razie spełnienia przesłanek
+zatrzymania wadium.
+10. Zasady zwrotu oraz okoliczności zatrzymania wadium określa art. 98 Pzp.
+
+XVI.
+
+Wymagania dotyczące zabezpieczenia należytego wykonania umowy
+
+1. Zamawiający będzie żądał od Wykonawcy, którego oferta zostanie wybrana jako najkorzystniejsza
+wniesienia najpóźniej w dniu podpisania umowy zabezpieczenia należytego wykonania umowy
+w wysokości 5% ceny całkowitej podanej w ofercie.
+2. Zabezpieczenie może być wniesione, według wyboru Wykonawcy, w jednej lub w kilku
+następujących formach:
+1) pieniądzu;
+2) poręczeniach bankowych lub poręczeniach spółdzielczej kasy oszczędnościowo-kredytowej,
+z tym, że zobowiązanie kasy jest zawsze zobowiązaniem pieniężnym;
+3) gwarancjach bankowych;
+4) gwarancjach ubezpieczeniowych;
+5) poręczeniach udzielanych przez podmioty, o których mowa w art. 6b ust. 5 pkt 2 ustawy
+z 9 listopada 2000 r. o utworzeniu Polskiej Agencji Rozwoju Przedsiębiorczości.
+3. Zabezpieczenie wnoszone w pieniądzu Wykonawca wpłaca przelewem na rachunek bankowy
+Zamawiającego: Mazowiecki Bank Spółdzielczy w Łomiankach oddział Zakroczym numer
+rachunku: 48 8009 1062 0016 4887 2007 0027.
+4. W trakcie realizacji umowy wykonawca może dokonać zmiany formy zabezpieczenia na jedną lub
+kilka form, o których mowa w ust. 2. Zmiana formy zabezpieczenia jest dokonywana
+z zachowaniem ciągłości zabezpieczenia i bez zmniejszenia jego wysokości.
+5. Zamawiający dokona zwrotu zabezpieczenia należytego wykonania umowy w następujący sposób:
+1) 70% wartości zabezpieczenia zostanie zwrócone w terminie 30 dni od dnia wykonania
+zamówienia i uznania przez Zamawiającego za należycie wykonane;
+2) 30% wartości zabezpieczenia Zamawiający pozostawi na zabezpieczenie roszczeń z tytułu
+rękojmi za wady lub gwarancji – kwota ta zostanie zwrócona nie później niż w 15 dniu po dniu
+wygaśnięcia rękojmi i gwarancji.
+
+XVII.
+
+Opis sposobu przygotowania oferty
+
+1. Wykonawca może złożyć tylko jedną ofertę. Złożenie większej liczby ofert lub oferty zawierającej
+propozycje wariantowe podlegać będzie odrzuceniu.
+2. Treść oferty musi być zgodna z warunkami zamówienia.
+Strona 20 z 33
+
+--- page 21 ---
+3. Oferta składana elektronicznie musi zostać podpisane elektronicznym kwalifikowanym podpisem
+lub podpisem zaufanym lub podpisem osobistym. W procesie składania oferty za pośrednictwem
+platformazakupowa.pl, Wykonawca powinien złożyć podpis bezpośrednio na dokumentach
+przesłanych za pośrednictwem platformazakupowa.pl. Zalecamy stosowanie podpisu na każdym
+załączonym pliku osobno, w szczególności wskazanych w art. 63 ust. 1 oraz ust. 2 Pzp, gdzie
+zaznaczono, iż oferty oraz oświadczenie, o którym mowa w art. 125 ust. 1 Pzp sporządza się,
+pod rygorem nieważności, w postaci lub formie elektronicznej i opatruje się kwalifikowanym
+podpisem elektronicznym, podpisem zaufanym lub podpisem osobistym.
+4. Za moment złożenia oferty przyjmuje się chwilę skutecznego przekazania oferty do systemu
+poprzez kliknięcie przycisku „Złóż ofertę” oraz przyjęcie tego żądania przez aplikację/serwer.
+5. Oferta powinna być:
+1) sporządzona na podstawie załączników niniejszej SWZ w języku polskim; w przypadku
+załączenia dokumentów sporządzonych w innym języku niż dopuszczony, Wykonawca
+zobowiązany jest załączyć tłumaczenie na język polski,
+2) złożona przy użyciu środków komunikacji elektronicznej, tzn. za pośrednictwem
+platformazakupowa.pl,
+3) podpisana kwalifikowanym podpisem elektronicznym lub podpisem zaufanym lub podpisem
+osobistym przez osobę/osoby upoważnioną/upoważnione.
+6. Podpisy kwalifikowane wykorzystywane przez Wykonawców do podpisywania wszelkich plików
+muszą spełniać “Rozporządzenie Parlamentu Europejskiego i Rady w sprawie identyfikacji
+elektronicznej i usług zaufania w odniesieniu do transakcji elektronicznych na rynku
+wewnętrznym (eIDAS) (UE) nr 910/2014 - od 1 lipca 2016 roku”.
+7. W przypadku wykorzystania formatu podpisu XAdES zewnętrzny, Zamawiający wymaga
+dołączenia odpowiedniej ilości plików, tj. podpisywanych plików z danymi oraz plików podpisu
+w formacie XAdES.
+8. Wykonawca za pośrednictwem platformazakupowa.pl może przed upływem terminu składania
+ofert wycofać ofertę. Sposób dokonywania wycofania oferty zamieszczono w instrukcji na stronie
+internetowej pod adresem:
+https://platformazakupowa.pl/strona/instrukcje-wykonawca
+9. Zgodnie z definicją dokumentu elektronicznego z art. 3 ust. 2 ustawy z dnia 17 lutego 2005 r.
+o informatyzacji działalności podmiotów realizujących zadania publiczne (Dz.U. z 2025 r. poz. 1703
+z późn. zm.), opatrzenie pliku zawierającego skompresowane dane kwalifikowanym podpisem
+elektronicznym jest jednoznaczne z podpisaniem oryginału dokumentu, z wyjątkiem kopii
+poświadczonych odpowiednio przez innego Wykonawcę ubiegającego się wspólnie z nim
+o udzielenie zamówienia, przez podmiot, na którego zdolnościach lub sytuacji polega Wykonawca,
+albo przez Podwykonawcę.
+10. Maksymalny rozmiar jednego pliku przesyłanego za pośrednictwem dedykowanych formularzy
+do złożenia oferty wynosi 150 MB; maksymalna ilość plików przesyłanych za pośrednictwem
+dedykowanego formularza do złożenia oferty to 10 szt.
+11. Do przygotowania oferty zaleca się skorzystanie z FORMULARZA OFERTY. W przypadku gdy
+Wykonawca nie korzysta z przygotowanego przez Zamawiającego wzoru Formularza oferty, oferta
+powinna zawierać wszystkie informacje wymagane we wzorze.
+Strona 21 z 33
+
+--- page 22 ---
+12. Wykonawca wraz z ofertą zobowiązany jest złożyć także FORMULARZ CENOWY. W przypadku
+niezłożenia Formularza cenowego, oferta Wykonawcy zostanie odrzucona na podstawie art.
+226 ust. 1 pkt 5 ustawy pzp, jako niezgodna z warunkami zamówienia.
+13. Osobą składającą ofertę powinna być osoba kontaktowa podawana w dokumentacji.
+14. Wykonawca dołącza do oferty oświadczenie, o którym mowa w art. 125 ust. 1 Pzp. Oświadczenie
+stanowi dowód potwierdzający brak podstaw wykluczenia i spełniania warunków udziału
+w postępowaniu na dzień składania ofert. W przypadku wspólnego ubiegania się o zamówienie
+przez Wykonawców oświadczenie, o którym mowa w art. 125 ust. 1 Pzp, składa każdy
+z Wykonawców.
+15. Zamawiający żąda wskazania w ofercie części zamówienia, których wykonanie Wykonawca
+zamierza powierzyć podwykonawcom oraz podania nazw ewentualnych podwykonawców, o ile są
+już znani.
+16. Na ofertę składają się dokumenty wypełnione i podpisane kwalifikowanym podpisem
+elektronicznym, podpisem zaufanym lub podpisem osobistym:
+1) FORMULARZ OFERTY – Załącznik nr 3 do SWZ;
+2) Formularz cenowy - załącznik nr 3a do SWZ;
+3) oświadczenie Wykonawcy/ (jeżeli dotyczy) Wykonawców wspólnie ubiegających się
+składane na podstawie art. 125 ust. 1 Pzp - Załącznik nr 4 do SWZ;
+4) w celu potwierdzenia, że osoba działająca w imieniu Wykonawcy jest umocowana do jego
+reprezentowania składa odpis lub informację z Krajowego Rejestru Sądowego, Centralnej
+Ewidencji i Informacji o Działalności Gospodarczej lub innego właściwego rejestru oraz jeżeli
+dotyczy – pełnomocnictwo (w przypadku, w którym dokumenty podpisuje pełnomocnik),
+podpisane przez mocodawcę;
+5) (jeżeli dotyczy) pełnomocnictwo do reprezentowania albo reprezentowania i zawarcia
+umowy Wykonawców składających ofertę wspólnie podpisane kwalifikowanym podpisem
+elektronicznym mocodawcy lub mocodawców.
+17. Pełnomocnictwo do złożenia oferty musi być złożone w oryginale w takiej samej formie,
+jak składana oferta (podpisane kwalifikowanym podpisem elektronicznym, podpisem zaufanym
+lub osobistym).
+18. Dopuszcza się także złożenie elektronicznej kopii (skanu) pełnomocnictw sporządzonych
+uprzednio w formie pisemnej, w formie elektronicznego poświadczenia sporządzonego stosownie
+do art. 97 § 2 ustawy z dnia 14 lutego 1991 r. Prawo o notariacie (Dz.U. z 2024 r. poz. 1001
+ze zm.), które to poświadczenie notariusz opatruje kwalifikowanym podpisem elektronicznym,
+bądź też poprzez opatrzenie skanu pełnomocnictwa sporządzonego uprzednio w formie pisemnej
+kwalifikowanym podpisem mocodawcy. Elektroniczna kopia pełnomocnictwa nie może być
+uwierzytelniona przez upełnomocnionego.
+19. Zgodnie z art. 18 ust. 3 ustawy Pzp, nie ujawnia się informacji stanowiących tajemnicę
+przedsiębiorstwa, w rozumieniu przepisów ustawy z dnia 16 kwietnia 1993 r. o zwalczaniu
+nieuczciwej konkurencji (Dz.U. z 2026 r. poz. 85). Jeżeli wraz z ofertą składane są dokumenty
+zawierające tajemnicę przedsiębiorstwa Wykonawca, w celu utrzymania w poufności tych
+informacji, przekazuje je w wydzielonym i odpowiednio oznaczonym pliku, wraz z jednoczesnym
+zaznaczeniem w nazwie pliku „Dokument stanowiący tajemnicę przedsiębiorstwa”. Na platformie
+Strona 22 z 33
+
+--- page 23 ---
+w formularzu składania oferty znajduje się miejsce wyznaczone do dołączenia części oferty
+stanowiącej tajemnicę przedsiębiorstwa.
+20. Wykonawca zobowiązany jest, wraz z przekazaniem informacji o tajemnicy przedsiębiorstwa,
+wykazać spełnienie przesłanek określonych w art. 11 ust. 2 ustawy o zwalczaniu nieuczciwej
+konkurencji. Wykonawca, nie później niż w terminie składania ofert, w sposób niebudzący
+wątpliwości zastrzega, że nie mogą być one udostępniane oraz wykazuje, załączając stosowne
+wyjaśnienia, iż zastrzeżone informacje stanowią tajemnicę przedsiębiorstwa. Zaleca się, aby
+uzasadnienie zastrzeżenia informacji jako tajemnicy przedsiębiorstwa było sformułowane
+w sposób umożliwiający jego udostępnienie. Zastrzeżenie przez Wykonawcę tajemnicy
+przedsiębiorstwa bez uzasadnienia, będzie traktowane przez Zamawiającego jako bezskuteczne
+ze względu na zaniechanie przez Wykonawcę podjęcia niezbędnych działań w celu zachowania
+poufności objętych klauzulą informacji zgodnie z art. 18 ust. 3 ustawy Pzp.
+21. Zalecenia:
+1) Formaty plików wykorzystywanych przez Wykonawców powinny być zgodne
+z Rozporządzeniem Prezesa Rady Ministrów z dnia 21 maja 2024 r. w sprawie Krajowych Ram
+Interoperacyjności, minimalnych wymagań dla rejestrów publicznych i wymiany informacji
+w postaci elektronicznej oraz minimalnych wymagań dla systemów teleinformatycznych;
+2) Zamawiający rekomenduje wykorzystanie formatów: .pdf .doc .docx .xls .xlsx .jpg (.jpeg)
+ze szczególnym wskazaniem na .pdf;
+3) W celu ewentualnej kompresji danych Zamawiający rekomenduje wykorzystanie jednego
+z formatów: .zip, .7Z. Zamawiający dopuszcza złożenie oferty/dokumentów w formacie .rar.
+4) Wśród formatów powszechnych a NIE występujących w ww. rozporządzeniu występują: .gif
+.bmp .numbers .pages. Dokumenty złożone w takich plikach zostaną uznane za złożone
+nieskutecznie a Zamawiający odrzuci ofertę na podstawie art. 226 ust. 1 pkt 6 ustawy Pzp
+ze względu na złożenie oferty w nieprawidłowym formacie danych.
+5) Zamawiający zwraca uwagę na ograniczenia wielkości plików podpisywanych profilem
+zaufanym, który wynosi max 25MB, oraz na ograniczenie wielkości plików podpisywanych
+w aplikacji eDoApp służącej do składania podpisu osobistego, który wynosi max 5MB;
+6) Ze względu na niskie ryzyko naruszenia integralności pliku oraz łatwiejszą weryfikację
+podpisu, Zamawiający zaleca, w miarę możliwości, przekonwertowanie plików składających
+się na ofertę na format .pdf i opatrzenie ich podpisem kwalifikowanym PAdES;
+7) Pliki w innych formatach niż PDF zaleca się opatrzyć zewnętrznym podpisem XAdES.
+Wykonawca powinien pamiętać, aby plik z podpisem przekazywać łącznie z dokumentem
+podpisywanym;
+8) Zamawiający zaleca, aby w przypadku podpisywania pliku przez kilka osób, stosować format
+PAdES oraz podpisy tego samego rodzaju. Podpisywanie różnymi rodzajami podpisów,
+np. osobistym i kwalifikowanym może doprowadzić do problemów w weryfikacji plików;
+9) Zamawiający zaleca, aby Wykonawca z odpowiednim wyprzedzeniem przetestował możliwość
+prawidłowego wykorzystania wybranej metody podpisania plików oferty i zweryfikował
+podpis przed złożeniem oferty;
+10) Adres email podany przez Wykonawcę w formularzu elektronicznym podczas składania
+oferty na platformazakupowa.pl powinien być tożsamy z adresem e-mail podanym
+w dołączanej dokumentacji (np. w formularzu ofertowym);
+Strona 23 z 33
+
+--- page 24 ---
+11) Ofertę należy przygotować z należytą starannością dla podmiotu ubiegającego się o udzielenie
+zamówienia publicznego i zachowaniem odpowiedniego odstępu czasu do zakończenia
+przyjmowania ofert. Sugerujemy złożenie oferty na 24 godziny przed terminem składania
+ofert;
+12) Podczas podpisywania plików zaleca się stosowanie algorytmu skrótu SHA2 zamiast SHA1.
+13) Jeśli Wykonawca pakuje dokumenty, np. w plik ZIP zalecamy wcześniejsze podpisanie każdego
+ze skompresowanych plików.
+14) Zamawiający rekomenduje wykorzystanie podpisu z kwalifikowanym znacznikiem czasu;
+15) Zamawiający zaleca, aby nie wprowadzać jakichkolwiek zmian w plikach po podpisaniu ich
+podpisem elektronicznym, w tym szczególnie nie łączyć podpisanych wcześniej plików pdf
+do jednego pliku pdf. Może to skutkować naruszeniem integralności plików, co równoważne
+będzie z koniecznością odrzucenia oferty w postępowaniu.
+
+XVIII.
+
+Termin związania ofertą
+
+1. Wykonawca jest związany ofertą przez okres nie dłuższy niż 30 dni, tj. od dnia upływu terminu
+składania ofert do dnia 13.11.2026 r.
+2. Zamawiający wybiera najkorzystniejszą ̨ ofertę w terminie związania ofertą.
+3. W przypadku, gdy wybór najkorzystniejszej oferty nie nastąpi przed upływem terminu związania
+ofertą, Zamawiający przed upływem tego terminu, zwróci się jednokrotnie do Wykonawców
+o wyrażenie zgody na przedłużenie tego terminu o wskazany przez niego okres, nie dłuższy niż 30
+dni. Przedłużenie terminu związania ofertą wymaga złożenia przez Wykonawcę pisemnego
+oświadczenia o wyrażeniu zgody na jego przedłużenie. Przedłużenie terminu związania ofertą
+następuje wraz z przedłużeniem okresu ważności wadium (jeśli wadium było wymagane) albo
+jeżeli nie jest to możliwe, z wniesieniem nowego wadium na przedłużony okres związania z ofertą.
+4. Jeżeli termin związania ofertą upłynie przed wyborem najkorzystniejszej oferty, Zamawiający
+wezwie Wykonawcę, którego oferta otrzymała najwyższą ocenę, do wyrażenia pisemnej zgody,
+w wyznaczonym przez Zamawiającego terminie, na wybór jego oferty. W przypadku braku zgody
+oferta podlega odrzuceniu, a Zamawiający zwraca się o wyrażenie takiej zgody do kolejnego
+Wykonawcy, którego oferta została najwyżej oceniona, chyba że zachodzą przesłanki
+do unieważnienia postępowania.
+5. Zamawiający odrzuci ofertę Wykonawcy, który nie wyrazi pisemnej zgody na przedłużenie
+terminu związania ofertą oraz Wykonawcy, który nie wyrazi pisemnej zgody na wybór jego oferty
+po upływie terminu związania ofertą.
+
+XIX.
+
+Sposób i termin składania ofert
+
+1. Termin składania ofert upływa w dniu 15.10.2026 r. o godz. 10:00.
+2. Ofertę wraz z wymaganymi dokumentami należy umieścić na platformazakupowa.pl pod adresem:
+https://platformazakupowa.pl/transakcja/1387036
+3. Do oferty należy dołączyć wszystkie wymagane w SWZ dokumenty, tj:
+1) formularz cenowy - Załącznik nr 3a do SWZ - podpisany kwalifikowanym podpisem
+elektronicznym, podpisem zaufanym lub podpisem osobistym;
+2) w celu potwierdzenia, że osoba działająca w imieniu Wykonawcy jest umocowana do jego
+reprezentowania składa się odpis lub informację z Krajowego Rejestru Sądowego, Centralnej
+Strona 24 z 33
+
+--- page 25 ---
+Ewidencji i Informacji o Działalności Gospodarczej lub innego właściwego rejestru oraz jeżeli
+dotyczy – pełnomocnictwo (w przypadku, w którym dokumenty podpisuje pełnomocnik);
+3) aktualne na dzień składania ofert oświadczenie Wykonawcy składane na podstawie art. 125
+ust. 1 Pzp o niepodleganiu wykluczeniu i spełnianiu warunków udziału w postępowaniu według wzoru Załącznik nr 4 do SWZ;
+4) w przypadku wspólnego ubiegania się o zamówienie przez Wykonawców:
+a) pełnomocnictwo dla pełnomocnika do reprezentowania albo reprezentowania i zawarcia
+umowy w postępowaniu Wykonawców składających ofertę wspólnie, podpisane przez
+mocodawcę lub mocodawców;
+b) aktualne na dzień składania ofert oświadczenie na podstawie art. 125 ust. 1 Pzp
+o niepodleganiu wykluczeniu i spełnianiu warunków udziału w postępowaniu składa każdy
+z Wykonawców – zgodnie z Załącznikiem nr 4 do SWZ;
+c) oświadczenie, z którego wynika, które roboty budowlane, dostawy lub usługi wykonają
+poszczególni Wykonawcy – zgodnie z załącznikiem nr 5 do SWZ;
+4. Oferta może być złożona tylko do upływu terminu składania ofert.
+5. Oferta złożona po terminie zostanie odrzucona na podstawie art. 226 ust. 1 pkt 1 Pzp.
+6. Zamawiający nie ponosi odpowiedzialności za złożenie oferty w sposób niezgodny z Instrukcją
+korzystania z platformazakupowa.pl, w szczególności za sytuację, gdy Zamawiający zapozna się
+z treścią oferty przed upływem terminu składania ofert (np. złożenie oferty w zakładce „Wyślij
+wiadomość do zamawiającego”). Taka oferta zostanie uznana przez Zamawiającego za ofertę
+handlową i nie będzie brana pod uwagę w przedmiotowym postępowaniu, ponieważ nie został
+spełniony obowiązek narzucony w art. 221 ustawy Pzp.
+7. Po wypełnieniu Formularza składania oferty lub wniosku i dołączenia wszystkich wymaganych
+załączników należy kliknąć przycisk „Przejdź do podsumowania”.
+8. Oferta składana elektronicznie musi zostać podpisana elektronicznym podpisem kwalifikowanym,
+podpisem zaufanym lub podpisem osobistym. W procesie składania oferty za pośrednictwem
+platformazakupowa.pl, Wykonawca powinien złożyć podpis bezpośrednio na dokumentach
+przesłanych za pośrednictwem platformazakupowa.pl. Zalecamy stosowanie podpisu na każdym
+załączonym pliku osobno, w szczególności wskazanych w art. 63 ust. 1 oraz ust. 2 Pzp, gdzie
+zaznaczono, iż oferty oraz oświadczenie, o którym mowa w art. 125 ust.1 sporządza się, pod
+rygorem nieważności, w postaci lub formie elektronicznej i opatruje się odpowiednio
+w odniesieniu do wartości postępowania kwalifikowanym podpisem elektronicznym, podpisem
+zaufanym lub podpisem osobistym.
+9. Za moment złożenia oferty przyjmuje się chwilę skutecznego przekazania oferty do systemu
+poprzez kliknięcie przycisku „Złóż ofertę” oraz przyjęcie tego żądania przez aplikację/serwer.
+10. Szczegółowa instrukcja dla Wykonawców dotycząca złożenia i wycofania oferty znajduje się na
+stronie internetowej pod adresem:
+https://platformazakupowa.pl/strona/instrukcje-wykonawca
+
+XX.
+
+Termin otwarcia ofert
+1. Otwarcie ofert nastąpi w dniu 15.10.2026 r. godz. 10:05. Otwarcie ofert dokonywane jest przez
+odszyfrowanie i otwarcie ofert i nie jest publiczne.
+Strona 25 z 33
+
+--- page 26 ---
+2. Zamawiający, najpóźniej przed otwarciem ofert, udostępnia na stronie internetowej
+prowadzonego postępowania informację o kwocie, jaką zamierza przeznaczyć na sfinansowanie
+zamówienia.
+3. Zamawiający, niezwłocznie po otwarciu ofert, udostępnia na stronie internetowej prowadzonego
+postępowania informacje o:
+1) nazwach albo imionach i nazwiskach oraz siedzibach lub miejscach prowadzonej działalności
+gospodarczej albo miejscach zamieszkania Wykonawców, których oferty zostały otwarte;
+2) cenach lub kosztach zawartych w ofertach.
+Informacja zostanie opublikowana na stronie postępowania na platformazakupowa.pl w sekcji
+,,Komunikaty”.
+4. Zgodnie z ustawą Pzp Zamawiający nie ma obowiązku przeprowadzania jawnej sesji otwarcia
+ofert w sposób jawny z udziałem Wykonawców lub transmitowania sesji otwarcia za
+pośrednictwem elektronicznych narzędzi do przekazu wideo on-line a ma jedynie takie
+uprawnienie.
+5. W przypadku awarii systemu, przy użyciu którego następuje otwarcie ofert, która to awaria
+powoduje brak możliwości otwarcia ofert w terminie określonym przez Zamawiającego, otwarcie
+ofert nastąpi niezwłocznie po usunięciu awarii. Zamawiający poinformuje o zmianie terminu
+otwarcia ofert na stronie internetowej prowadzonego postepowania – o ile będzie to technicznie
+możliwe lub na stronie Zamawiającego https://zakroczym.bip.net.pl/.
+
+XXI.
+
+Sposób obliczenia ceny
+1. Przygotowując ofertę, Wykonawcy powinni zapoznać się z dokumentami zamówienia, terenem
+obiektu, pozyskać dla siebie oraz na swoją odpowiedzialność i ryzyko wszelkie informacje, które
+mogą być niezbędne do wyceny i realizacji zakupu, dostawy, uruchomienia, montażu i
+demontażu. Wyklucza się możliwość roszczeń z tytułu niedoszacowania, pominięcia lub braku
+rozpoznania zakresu przedmiotu zamówienia.
+2. Wykonawca, uwzględniając wszystkie wymogi, o których mowa w dokumentach zamówienia,
+zobowiązany jest w cenie brutto ująć wszelkie koszty niezbędne dla prawidłowego oraz pełnego
+wykonania przedmiotu zamówienia, zgodnie z warunkami wynikającymi z zamówienia.
+3. Wykonawca wypełnia FORMULARZ OFERTY zgodnie z jego treścią według wzoru stanowiącego
+Załącznik nr 3 do SWZ.
+4. Wykonawca wpisuje do Formularza oferty łączną cenę brutto wynikającą z Formularza
+cenowego (wzór w Excel załącznik nr 3 do SWZ). Wykonawca podaje cenę oferty w ust. 1 w
+tabeli, jako ceny jednostkowe brutto (tj. z uwzględnieniem kwoty podatku od towarów i usług
+VAT) za poszczególne pozycje zamówienia. Cenę oferty razem brutto Wykonawca uzyska
+sumując kolumnę D i będzie ona podstawą przy rozpatrywaniu cenowego kryterium oceny
+oferty. W formularzu należy wskazać kwotę i stawkę podatku VAT.
+5. Formularz cenowy zawiera wprowadzone formuły matematyczne do wyliczenia poszczególnych
+wartości. Formuły te mają charakter pomocniczy – Wykonawca może z nich skorzystać przy
+wypełnianiu formularza cenowego, ale nie ma takiego obowiązku. Za poprawność wypełnienia
+formularza cenowego odpowiada Wykonawca.
+6. Wykonawca wpisuje w Formularzu cenowym „ceny jednostkowe brutto”, tj. z uwzględnieniem
+kwoty podatku od towarów i usług VAT za poszczególne pozycje oraz „wartość brutto”
+Strona 26 z 33
+
+--- page 27 ---
+za poszczególne pozycje wynikającą z przemnożenia ceny jednostkowej brutto przez ilość.
+Sumę wszystkich pozycji brutto Formularza cenowego należy wpisać do Formularza oferty.
+7. Cena podana na Formularzu Oferty jest ceną ostateczną (za wyjątkiem procedury z negocjacjami)
+i wyczerpującą wszelkie należności Wykonawcy wobec Zamawiającego związane z realizacją
+przedmiotu zamówienia.
+8. Cena obejmuje wszystkie czynności Wykonawcy niezbędne do uzyskania efektu finalnego
+w postaci wolnej od wad prawnych i technicznych dostawy, montażu i demontażu. Wymaganym
+jest by wszystkie koszty i składniki związane z wykonaniem zamówienia, uwzględniające cały
+zakres przedmiotu zamówienia zawarte były w cenie oferty.
+9. Cena musi zawierać wartość podatku VAT oraz ewentualne upusty i rabaty. Wysokość stawki
+podatku VAT wynika z przepisów ustawy z dnia 11 marca 2004 r. o podatku od towarów i usług dalej „VAT” (Dz.U. z 2025 r. poz. 775 z późn. zm.). W celu zapewnienia porównywalności ofert
+Wykonawcy powinni przyjąć stawkę VAT zgodnie z obowiązująca na dzień składania oferty.
+10. Cena oferty obejmująca podatek od towarów i usług musi być wyrażona w złotych
+z zaokrągleniem do dwóch miejsc po przecinku, stosując zasadę opisaną w art. 106e ust. 11
+ustawy o VAT, zgodnie z którą kwoty zaokrągla się do pełnych groszy, przy czym końcówki poniżej
+0,5 grosza pomija się, a końcówki 0,5 grosza i wyższe zaokrągla się do 1 grosza.
+11. Sposób zapłaty i rozliczenia za realizację niniejszego zamówienia, określone zostały
+w Projektowanych postanowieniach umowy stanowiących Załącznik nr 1 do SWZ.
+12. Jeżeli zaoferowana cena lub koszt, lub ich istotne części składowe, wydają się rażąco niskie
+w stosunku do przedmiotu zamówienia lub budzą wątpliwości Zamawiającego co do możliwości
+wykonania przedmiotu zamówienia zgodnie z wymaganiami określonymi w dokumentach
+zamówienia lub wynikającymi z odrębnych przepisów, Zamawiający żąda od Wykonawcy
+wyjaśnień, w tym złożenia dowodów w zakresie wyliczenia ceny lub kosztu, lub ich istotnych
+części składowych, które mogą dotyczyć w szczególności:
+1) zarządzania procesem produkcji, świadczonych usług;
+2) wybranych rozwiązań technicznych, wyjątkowo korzystnych warunków dostaw i usług;
+3) oryginalności dostaw, usług oferowanych przez Wykonawcę;
+4) zgodności z przepisami dotyczącymi kosztów pracy, których wartość przyjęta do ustalenia ceny
+nie może być niższa od minimalnego wynagrodzenia za pracę albo minimalnej stawki
+godzinowej, ustalonych na podstawie przepisów ustawy z dnia 10 października 2002 r. o
+minimalnym wynagrodzeniu za pracę lub przepisów odrębnych właściwych dla spraw, z
+którymi związane jest realizowane zamówienie;
+5) zgodności z prawem w rozumieniu przepisów o postępowaniu w sprawach dotyczących
+pomocy publicznej;
+6) zgodności z przepisami z zakresu pracy i zabezpieczenia społecznego, obowiązującymi
+w miejscu, w którym realizowane jest zamówienie;
+7) zgodności z przepisami z zakresu ochrony środowiska;
+8) wypełniania obowiązków związanych z powierzeniem wykonania części zamówienia
+Podwykonawcy.
+13. W przypadku, gdy cena całkowita oferty złożonej w terminie jest niższa o co najmniej 30% od:
+1) wartości zamówienia powiększonej o należny podatek od towarów i usług, ustalonej przed
+wszczęciem postępowania lub średniej arytmetycznej cen wszystkich złożonych ofert
+Strona 27 z 33
+
+--- page 28 ---
+niepodlegających odrzuceniu na podstawie art. 226 ust. 1 pkt 1, 5a i 10 Pzp, Zamawiający
+zwraca się o udzielenie wyjaśnień, o których mowa w ust. 12, chyba że rozbieżność wynika
+z okoliczności oczywistych, które nie wymagają wyjaśnienia;
+2) wartości zamówienia powiększonej o należny podatek od towarów i usług, zaktualizowanej
+z uwzględnieniem okoliczności, które nastąpiły po wszczęciu postępowania, w szczególności
+istotnej zmiany cen rynkowych, Zamawiający może zwrócić się o udzielenie wyjaśnień,
+o których mowa w ust. 12.
+14. Obowiązek wykazania, że oferta nie zawiera rażąco niskiej ceny spoczywa na Wykonawcy.
+Zamawiający odrzuci ofertę Wykonawcy, który nie udzieli wyjaśnień w wyznaczonym terminie,
+lub jeżeli złożone wyjaśnienia wraz z dowodami nie uzasadniają podanej w ofercie ceny lub
+kosztu.
+15. Jeżeli została złożona oferta, której wybór prowadziłby do powstania u Zamawiającego
+obowiązku podatkowego zgodnie z ustawą o podatku od towarów i usług, dla celów
+zastosowania kryterium ceny Zamawiający dolicza do przedstawionej w tej ofercie ceny kwotę
+podatku od towarów i usług, którą miałby obowiązek rozliczyć. Zgodnie z art. 225 ust. 2 Pzp
+w takim przypadku Wykonawca ma obowiązek wskazać w ofercie (odpowiednio modyfikując
+formularz oferty):
+1) że wybór jego oferty będzie prowadził do powstania u Zamawiającego obowiązku
+podatkowego;
+2) wskazania nazwy (rodzaju) towaru lub usługi, których dostawa lub świadczenie będą
+prowadziły do powstania obowiązku podatkowego;
+3) wskazania wartości towaru lub usługi objętego obowiązkiem podatkowym Zamawiającego,
+bez kwoty podatku;
+4) wskazania stawki podatku od towarów i usług, która zgodnie z wiedzą Wykonawcy, będzie
+miała zastosowanie.
+
+XXII.
+
+Opis kryteriów oceny ofert wraz z podaniem wag tych kryteriów i sposobu
+oceny ofert
+
+1. Przy wyborze oferty najkorzystniejszej Zamawiający będzie kierował się następującymi kryteriami
+oceny:
+1) Cena oferty brutto – waga 60%. Zamawiający zastosuje ocenę punktową (maksymalnie 60
+pkt). Punktacja (zaokrąglona do dwóch miejsc po przecinku) będzie przyznawana wg
+następującego wzoru:
+C min.
+Kc = ---------------- x 60
+C ocen.
+gdzie:
+Kc - kryterium cenowe
+C min. - cena oferty o najniższej cenie
+C ocen. - cena oferty badanej
+2) Termin realizacji (T) – waga 40%. Zamawiający zastosuje ocenę punktową (maksymalnie 40
+pkt). Maksymalny wymagany termin realizacji zamówienia w zakresie, o którym mowa w
+Strona 28 z 33
+
+--- page 29 ---
+2.
+
+3.
+4.
+5.
+
+XXIII.
+
+Rozdziele VIII ust. 1 pkt 1-3 SWZ wynosi do 45 dni kalendarzowych od dnia zawarcia umowy.
+Punktacja będzie przyznawana zgodnie z poniższym:
+a) do 35 dni - 40 pkt,
+b) do 40 dni - 20 pkt,
+c) do 45 dni - 0 pkt.
+W przypadku, gdy Wykonawca w Formularzu ofertowym nie wskaże żadnego terminu realizacji,
+Zamawiający przyjmie, że Wykonawca wykona zamówienie w zakresie wskazanym w Rozdziale
+VIII ust. 1 pkt 1-3 w terminie maksymalnym, tj. 45 dni kalendarzowych od dnia zawarcia umowy
+i przyzna ofercie 0 punktów.
+W przypadku, gdy Wykonawca w Formularzu ofertowym zadeklaruje termin realizacji dłuższy niż
+wymagane maksymalnie 45 dni kalendarzowych, oferta Wykonawcy będzie podlegała odrzuceniu
+jako niezgodna z SWZ.
+Końcowa ocena oferty to suma punktów uzyskanych za poszczególne kryteria wg wzoru:
+P = Kc + T
+gdzie: P – liczba punktów uzyskanych przez badaną ofertę,
+Kc – liczba punktów uzyskanych w kryterium cena oferty brutto,
+T – liczba punktów uzyskanych w kryterium termin realizacji.
+Zamawiający za najkorzystniejszą uzna ofertę, która otrzyma największą liczbę punktów
+na podstawie kryteriów określonych w SWZ.
+Ocenie będą podlegać wyłącznie oferty niepodlegające odrzuceniu.
+W toku badania i oceny ofert Zamawiający może żądać od Wykonawców wyjaśnień dotyczących
+treści złożonych ofert oraz przedmiotowych środków dowodowych lub innych składanych
+dokumentów lub oświadczeń. Wykonawcy są zobowiązani do przedstawienia wyjaśnień
+w terminie wskazanym przez Zamawiającego.
+
+Formalności, jakie muszą zostać dopełnione po wyborze oferty w celu
+zawarcia umowy w sprawie zamówienia publicznego
+
+1. Wykonawca zobowiązany jest zawrzeć umowę w sprawie zamówienia na warunkach określonych
+w Projektowanych postanowieniach umowy, uzupełnionych o zapisy wynikające ze złożonej
+oferty.
+2. Zamawiający zawiera umowę w sprawie zamówienia publicznego w terminie nie krótszym niż
+5 dni od dnia przesłania zawiadomienia o wyborze najkorzystniejszej oferty. Zamawiający może
+zawrzeć umowę w sprawie zamówienia publicznego przed upływem tego terminu, jeżeli
+w postępowaniu o udzielenie zamówienia złożono tylko jedną ofertę.
+3. Zawarcie umowy nastąpi w miejscu i w terminie wyznaczonym przez Zamawiającego.
+4. Jeżeli Wykonawca, którego oferta została wybrana jako najkorzystniejsza, uchyla się od zawarcia
+umowy lub nie wnosi wymaganego zabezpieczenia należytego wykonania umowy, Zamawiający
+może dokonać ponownego badania i oceny ofert spośród ofert pozostałych w postępowaniu
+Wykonawców oraz wybrać najkorzystniejszą ofertę albo unieważnić postępowanie.
+5. Zamawiający wymaga od Wykonawcy, z którym podpisze umowę, aby przez cały okres
+obowiązywania umowy Wykonawca posiadał opłaconą polisę ubezpieczenia OC,
+potwierdzającą, że Wykonawca jest ubezpieczony od odpowiedzialności cywilnej w zakresie
+realizowanej dostawy, montażu i demontażu wynikających z przedmiotu zamówienia na sumę
+Strona 29 z 33
+
+--- page 30 ---
+gwarancyjną nie mniejszą niż wartość przedmiotu zamówienia wskazana w umowie.
+Wykonawca zobowiązany jest na dzień podpisania umowy przedstawić Zamawiającemu
+opłaconą polisę ubezpieczenia odpowiedzialności cywilnej z tytułu prowadzenia działalności
+gospodarczej wraz z potwierdzeniem opłaty.
+6. Osoby reprezentujące Wykonawcę przy zawarciu umowy powinny posiadać dokumenty
+potwierdzające ich umocowanie do reprezentowania Wykonawcy, jeśli umocowanie to
+nie wynika z dokumentów załączonych do oferty.
+7. Przed podpisaniem umowy wybrany Wykonawca zobowiązany jest do:
+1) wniesienia zabezpieczenia należytego wykonania umowy w formie i wysokości określonej
+w SWZ;
+2) w przypadku wyboru oferty Wykonawców wspólnie ubiegających się o udzielenie zamówienia,
+przedłożenia kopii umowy regulującej współpracę tych Wykonawców.
+
+XXIV.
+
+Środki ochrony prawnej przysługujące Wykonawcy
+
+1. Wykonawcy oraz innemu podmiotowi, jeżeli ma lub miał interes w uzyskaniu zamówienia oraz
+poniósł lub może ponieść szkodę w wyniku naruszenia przez zamawiającego przepisów ustawy,
+przysługują środki ochrony prawnej określone w dziale IX Pzp.
+2. Odwołanie przysługuje na:
+1) niezgodną z przepisami ustawy czynność zamawiającego, podjętą w postępowaniu
+o udzielenie zamówienia, w tym na projektowane postanowienie umowy;
+2) zaniechanie czynności w postępowaniu o udzielenie zamówienia, do której zamawiający był
+obowiązany na podstawie ustawy;
+3) zaniechanie przeprowadzenia postępowania o udzielenie zamówienia na podstawie ustawy,
+mimo że zamawiający był do tego obowiązany.
+3. Odwołanie wnosi się do Prezesa KIO. Odwołujący przekazuje zamawiającemu odwołanie
+wniesione w formie elektronicznej lub w postaci elektronicznej, albo kopię tego odwołania, jeżeli
+zostało ono wniesione w formie pisemnej, przed upływem terminu do wniesienia odwołania w
+taki sposób, aby mógł on zapoznać się z jego treścią przed upływem tego terminu. Domniemywa
+się, że zamawiający mógł zapoznać się z treścią odwołania przed upływem terminu do jego
+wniesienia, jeżeli przekazanie odpowiednio odwołania albo jego kopii nastąpiło przed upływem
+terminu do jego wniesienia przy użyciu środków komunikacji elektronicznej.
+4. Odwołanie wnosi się w terminie:
+1) 5 dni od dnia przekazania informacji o czynności zamawiającego stanowiącej podstawę jego
+wniesienia, jeżeli informacja została przekazana przy użyciu środków komunikacji
+elektronicznej;
+2) 10 dni od dnia przekazania informacji o czynności zamawiającego stanowiącej podstawę jego
+wniesienia, jeżeli informacja została przekazana w sposób inny niż określony w pkt 1.
+5. Odwołanie wobec treści ogłoszenia wszczynającego postępowanie o udzielenie zamówienia lub
+wobec treści dokumentów zamówienia wnosi się w terminie 5 dni od dnia zamieszczenia
+ogłoszenia w Biuletynie Zamówień Publicznych lub zamieszczenia dokumentów zamówienia na
+stronie internetowej.
+
+Strona 30 z 33
+
+--- page 31 ---
+6. Odwołanie w przypadkach innych niż określone w ust. 4 i 5 wnosi się w terminie 5 dni od dnia, w
+którym powzięto lub przy zachowaniu należytej staranności można było powziąć wiadomość o
+okolicznościach stanowiących podstawę jego wniesienia.
+7. Na orzeczenie KIO oraz postanowienie Prezesa KIO stronom oraz uczestnikom postępowania
+odwoławczego przysługuje skarga do Sądu Okręgowego w Warszawie – sądu zamówień
+publicznych.
+
+XXV.
+
+Klauzula informacyjna dotycząca przetwarzania danych osobowych
+
+Jeżeli Zamawiający będzie przetwarzał dane osobowe osób fizycznych w celu realizacji zamówienia,
+zgodnie z art. 13 ust. 1 i 2 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27
+kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i
+w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne
+rozporządzenie o ochronie danych) (Dz. Urz. UE L 119 z 04.05.2016, str. 1), dalej „RODO”,
+Zamawiający informuje, że:
+1) Administratorem Pani/Pana danych osobowych jest Burmistrz Zakroczymia, Rynek 5, 05-170
+Zakroczym, tel. 227852145 e-mail: urzad@zakroczym.pl;
+2) Kontakt do inspektora ochrony danych osobowych w Urzędzie Miejskim w Zakroczymiu: tel. 22
+785 21 45, e-mail: iod@zakroczym.pl;
+3) Pani/Pana dane osobowe przetwarzane będą na podstawie art. 6 ust. 1 lit. c RODO w celu
+związanym z niniejszym postępowaniem o udzielenie zamówienia publicznego;
+4) Odbiorcami Pani/Pana danych osobowych będą osoby lub podmioty, którym udostępniona
+zostanie dokumentacja postępowania w oparciu o przepisy ustawy Pzp i aktów wykonawczych;
+5) Pani/Pana dane osobowe będą przechowywane przez okres 4 lat od dnia zakończenia
+postępowania o udzielenie zamówienia.
+6) Obowiązek podania przez Panią/Pana danych osobowych bezpośrednio Pani/Pana dotyczących
+jest wymogiem ustawowym określonym w przepisach ustawy Pzp, związanym z udziałem w
+postępowaniu o udzielenie zamówienia publicznego; konsekwencje niepodania określonych
+danych wynikają z ustawy Pzp;
+7) W odniesieniu do Pani/Pana danych osobowych decyzje nie będą podejmowane w sposób
+zautomatyzowany, stosowanie do art. 22 RODO;
+8) Posiada Pani/Pan:
+a) na podstawie art. 15 RODO prawo dostępu do danych osobowych Pani/Pana dotyczących;
+b) na podstawie art. 16 RODO prawo do sprostowania Pani/Pana danych osobowych
+(skorzystanie z prawa do sprostowania nie może skutkować zmianą wyniku postępowania o
+udzielenie zamówienia publicznego ani zmianą postanowień umowy w zakresie niezgodnym z
+ustawą Pzp oraz nie może naruszać integralności protokołu oraz jego załączników);
+c) na podstawie art. 18 RODO prawo żądania od administratora ograniczenia przetwarzania
+danych osobowych z zastrzeżeniem przypadków, o których mowa w art. 18 ust. 2 RODO
+(prawo do ograniczenia przetwarzania nie ma zastosowania w odniesieniu do
+przechowywania, w celu zapewnienia korzystania ze środków ochrony prawnej lub w celu
+ochrony praw innej osoby fizycznej lub prawnej, lub z uwagi na ważne względy interesu
+publicznego Unii Europejskiej lub państwa członkowskiego);
+Strona 31 z 33
+
+--- page 32 ---
+d) prawo do wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych, gdy uzna
+Pani/Pan, że przetwarzanie danych osobowych Pani/Pana dotyczących narusza przepisy
+RODO;
+9) Nie przysługuje Pani/Panu:
+a) w związku z art. 17 ust. 3 lit. b, d lub e RODO prawo do usunięcia danych osobowych;
+b) prawo do przenoszenia danych osobowych, o którym mowa w art. 20 RODO;
+c) na podstawie art. 21 RODO prawo sprzeciwu, wobec przetwarzania danych osobowych, gdyż
+podstawą prawną przetwarzania Pani/Pana danych osobowych jest art. 6 ust. 1 lit. c RODO.
+
+XXVI.
+
+Informacje uzupełniające
+
+1. Zgodnie z zapisami ustawy z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz.U. z 2025 r. poz. 1071,
+z późn. zm.):
+1) art. 111 ust. 1 - termin oznaczony w dniach kończy się z upływem ostatniego dnia;
+2) art. 111 ust. 2 - jeżeli początkiem terminu oznaczonego w dniach jest pewne zdarzenie,
+nie uwzględnia się przy obliczaniu terminu dnia, w którym to zdarzenie nastąpiło;
+3) art. 115 - jeżeli koniec terminu do wykonania czynności przypada na dzień uznany ustawowo
+za wolny od pracy lub na sobotę, termin upływa następnego dnia, który nie jest dniem wolnym
+od pracy ani sobotą.
+2. Zgodnie z zapisami art. 8 ust. 2 – 5 ustawy Pzp:
+1) termin oznaczony w godzinach rozpoczyna się z początkiem pierwszej godziny i kończy się
+z upływem ostatniej godziny;
+2) jeżeli początkiem terminu oznaczonego w godzinach jest pewne zdarzenie, nie uwzględnia się
+przy obliczaniu terminu godziny, w której to zdarzenie nastąpiło;
+3) termin obejmujący dwa lub więcej dni zawiera co najmniej dwa dni robocze;
+4) dniem roboczym nie jest dzień uznany ustawowo za wolny od pracy oraz sobota.
+3. Zgodnie z art. 7 ust. 1 pkt 1 ustawy z dnia 6 marca 2018 r. prawo przedsiębiorców (Dz.U. z 2025 r.
+poz. 1480 z późn. zm.) za mikroprzedsiębiorcę uważa się przedsiębiorcę, który w co najmniej
+jednym roku z dwóch ostatnich lat obrotowych spełniał łącznie następujące warunki:
+1) zatrudniał średniorocznie mniej niż 10 pracowników oraz
+2) osiągnął roczny obrót netto ze sprzedaży towarów, wyrobów i usług oraz z operacji finansowych
+nieprzekraczający równowartości w złotych 2 milionów euro, lub sumy aktywów jego bilansu
+sporządzonego na koniec jednego z tych lat nie przekroczyły równowartości w złotych 2 milionów
+euro.
+4. Zgodnie z art. 7 ust. 1 pkt 2 ustawy z dnia 6 marca 2018 r. prawo przedsiębiorców za małego
+przedsiębiorcę uważa się przedsiębiorcę, który w co najmniej jednym roku z dwóch ostatnich lat
+obrotowych spełniał łącznie następujące warunki:
+1) zatrudniał średniorocznie mniej niż 50 pracowników oraz
+2) osiągnął roczny obrót netto ze sprzedaży towarów, wyrobów i usług oraz z operacji finansowych
+nieprzekraczający równowartości w złotych 10 milionów euro, lub sumy aktywów jego bilansu
+sporządzonego na koniec jednego z tych lat nie przekroczyły równowartości w złotych 10
+milionów euro
+- i który nie jest mikroprzedsiębiorcą.
+Strona 32 z 33
+
+--- page 33 ---
+5. Zgodnie z art. 7 ust. 1 pkt 3 ustawy z dnia 6 marca 2018 r. prawo przedsiębiorców za średniego
+przedsiębiorcę uważa się przedsiębiorcę, który w co najmniej jednym roku z dwóch ostatnich lat
+obrotowych spełniał łącznie następujące warunki:
+1) zatrudniał średniorocznie mniej niż 250 pracowników oraz
+2) osiągnął roczny obrót netto ze sprzedaży towarów, wyrobów i usług oraz z operacji finansowych
+nieprzekraczający równowartości w złotych 50 milionów euro, lub sumy aktywów jego bilansu
+sporządzonego na koniec jednego z tych lat nie przekroczyły równowartości w złotych 43
+milionów euro
+- i który nie jest mikroprzedsiębiorcą ani małym przedsiębiorcą.
+6. Zgodnie z art. 4 pkt 6 ustawy z dnia 8 marca 2013 r. o przeciwdziałaniu nadmiernym opóźnieniom
+w transakcjach handlowych (Dz.U. z 2023 r. poz. 1790) duży przedsiębiorca oznacza
+przedsiębiorcę niebędącego mikroprzedsiębiorcą, małym przedsiębiorcą ani średnim
+przedsiębiorcą.
+7. Wyrażone w euro wielkości, o których mowa w pkt 3-5, przelicza się na złote według średniego
+kursu ogłaszanego przez Narodowy Bank Polski w ostatnim dniu roku obrotowego wybranego
+do określenia statusu przedsiębiorcy.
+
+XXVII.
+
+Załączniki do SWZ
+
+Niżej wymienione załączniki stanowią integralną część SWZ:
+ZAŁĄCZNIKI ZWIĄZANE Z PRZETARGIEM:
+1) Załącznik nr 1 – Projektowane postanowienia umowy w sprawie zamówienia publicznego;
+2) Załącznik nr 2 – Opis Przedmiotu Zamówienia;
+ZAŁĄCZNIKI, KTÓRE WYKONAWCA SKŁADA Z OFERTĄ:
+3) Załącznik nr 3 – Formularz Oferty;
+4) Załącznik nr 3a – Formularz cenowy;
+5) Załącznik nr 4 – Oświadczenie Wykonawcy/Wykonawców wspólnie ubiegających się
+o niepodleganiu wykluczeniu i spełnianiu warunków udziału w postępowaniu – wzór;
+6) Załącznik nr 5 – Oświadczenie Wykonawców wspólnie ubiegających się o udzielenie zamówienia wzór;
+ZAŁĄCZNIKI, KTÓRE WYKONAWCA SKŁADA NA WEZWANIE ZAMAWIAJĄCEGO:
+7) Załącznik nr 6 – Oświadczenie o braku przynależności do grupy kapitałowej – wzór;
+8) Załącznik nr 7 – Wykaz dostaw - wzór.
+
+Strona 33 z 33

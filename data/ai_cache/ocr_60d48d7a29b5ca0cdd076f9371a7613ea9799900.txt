@@ -1,0 +1,39 @@
+n hyväksytylle henkilöstölle ja
+järjestelmässä hyödynnetään 2-vaiheista kirjautumista (MFA). Tarkemmat arkkitehtuuriin
+liittyvät vaatimukset on esitetty liitteessä 2.
+
+Senaatti-kiinteistöt
+Lintulahdenkatu 5 A, PL 237, 00531 Helsinki | Vaihde 0205 8111 | Y-tunnus 1503388-4 | senaatti.fi
+
+--- page 5 ---
+Hankinnan kohteen
+kuvaus
+
+5/7
+
+7.5.2026
+
+2.3 Integraatiot
+Hankittavassa hälytystenkäsittelyjärjestelmässä tulee olla vaatimusmäärittelyn (liite 2)
+mukaisest integraatiorajapinnat, joita käytetään käyttöönottoprojektissa seuraavien
+järjestelmäintegraatioiden toteuttamiseen. Kameravalvontajärjestelmän integrointia lukuun
+ottamatta integrointivaatimukset ovat pakollisia.
+Puhelinjärjestelmä (pakollinen vaatimus)
+Integraation tavoitteena on yksinkertaistaa hälytysvalvontapalvelun yhteystietojen ylläpitoa ja
+hallintaa, ettei yhteystietoja tarvitse ylläpitää erikseen puhelinjärjestelmässä. Toiminnallisesti
+integraatio mahdollistaa järjestelmän operaattorille puhelinjärjestelmän puhelun
+käynnistämisen hälytysvalvonnan kohdetiedoille tallennetuille yhteyshenkilölle. Lisäksi
+hälytysvalvonnan kohdetiedoille merkattu yhteyshenkilö voidaan tunnistaa
+puhelinjärjestelmässä vastaanotetusta puhelusta. Puhelinjärjestelmä on Senaatin
+erillishankinta, joka toteutetaan tämän hankinnan jälkeen. Hankittavan järjestelmän
+vaatimuksiin sisällytetään yleisimmät integraatiorajapinnat integraatiota varten.
+Hälytyskeskusintegraatio (pakollinen vaatimus)
+Integraation tarkoituksena on mahdollistaa tehokas hälytysajovasteen tilaaminen ja
+raportointi valvottavaan kohteeseen. Kyseessä on kaksisuuntainen reaaliaikainen integraatio,
+joka mahdollistaa käsittelyyn otetun hälytyksen tiedot (kohde, osoite, asiakas, hälyttävä piste,
+partio-ohje) siirtäminen Senaatin kumppanina toimivalle vartiointiliikkeelle, joka tuottaa
+hälytysajopalvelua kohteeseen. Vartiointiliikkeeltä takaisin Senaatin
+hälytystenkäsittelyjärjestelmään siirtyy esimerkiksi tilatiedot partion saapumisesta ja
+poistumisesta kohteelta ja toimenpideraportti.
+Kohde- ja sopimustiedot (pakollinen vaatimus)
+Integraation tarkoituksena on vähentää ma

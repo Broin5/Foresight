@@ -1,0 +1,36 @@
+{
+  "P6_MARKET_DIALOGUE": {
+    "sampled": 40,
+    "match_fits": 34,
+    "precision": 0.85,
+    "hit_rate": 0.5972762645914397,
+    "ai_verified_rate": 0.5076848249027237,
+    "lift_before": 2.1358296803428063,
+    "lift_after": 3.300827687802518
+  },
+  "P7_SECOND_CHANCE": {
+    "sampled": 40,
+    "match_fits": 34,
+    "precision": 0.85,
+    "hit_rate": 0.5661764705882353,
+    "ai_verified_rate": 0.48124999999999996,
+    "lift_before": 2.0246183916604616,
+    "lift_after": 3.1289556962025307
+  },
+  "P5_DECLARED_INTENT": {
+    "sampled": 6,
+    "match_fits": 6,
+    "precision": 1.0,
+    "hit_rate": 0.5,
+    "ai_verified_rate": 0.5,
+    "lift_before": 1.7879746835443036,
+    "lift_after": 3.2508630609896425
+  },
+  "CONTROL": {
+    "sampled": 40,
+    "match_fits": 22,
+    "precision": 0.55,
+    "hit_rate": 0.27964601769911507,
+    "ai_verified_rate": 0.1538053097345133
+  }
+}
